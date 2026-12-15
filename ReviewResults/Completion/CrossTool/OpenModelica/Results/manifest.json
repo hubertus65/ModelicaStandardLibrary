@@ -1,0 +1,1373 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:52:40+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 19,
+  "cases_this_run": 7,
+  "failed_cases": 0,
+  "bytes": 717570
+ },
+ "cases": [
+  {
+   "name": "DCCompoundPowerBalance",
+   "model": "ModelicaTest.Electrical.Machines.DCCompoundPowerBalance",
+   "variables": [
+    "lossError",
+    "pbCC.lossPowerTotal",
+    "pbCC.powerShuntExcitation",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 3,
+    "time_events": 0,
+    "steps": 2075,
+    "function_evaluations": 2113,
+    "jacobian_evaluations": 36,
+    "error_test_failures": 4,
+    "convergence_failures": 0,
+    "cpu_time": 0.009235,
+    "simulation_time": 0.003023,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08472290000645444,
+    "samples": 2008,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "pbCC.lossPowerTotal": "W",
+    "pbCC.powerShuntExcitation": "W"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 21067,
+   "record": {
+    "schema": 1,
+    "record_id": "dad3fcccaba2632306db236e80a43b698070d28fc3f953a746b6332dc575dd2a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3c7f815f031b5f350fc4c613eb5f6c7f43f2d730ac58be53776b8b26cb42bfea",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.DCCompoundPowerBalance",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 21067,
+     "file": "DCCompoundPowerBalance.npz",
+     "format": "npz",
+     "sha256": "40bdf8a6e18620e01d46a4fc565f57786ca529b20035729d9a327cf762683630"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:40+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "GenerationOfFMUs_3Hz",
+   "model": "ModelicaTest.Translational.GenerationOfFMUs_3Hz",
+   "variables": [
+    "directMass.mass.s",
+    "directMass.mass.v",
+    "mass2a.s",
+    "mass2b.v",
+    "mass3a.s",
+    "mass3b.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1020,
+    "function_evaluations": 1032,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.01113,
+    "simulation_time": 0.003642,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09852639999007806,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-07
+   },
+   "units": {
+    "directMass.mass.s": "m",
+    "directMass.mass.v": "m/s",
+    "mass2a.s": "m",
+    "mass2b.v": "m/s",
+    "mass3a.s": "m",
+    "mass3b.v": "m/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 49095,
+   "record": {
+    "schema": 1,
+    "record_id": "e1664f3241554deb7a7fe40ee661ca5ac6ab3837c80a35d8b3072ab7bbc40d77",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "5d3dbbb354a7aed096929c6a1301cda67aa1ff6892efbd24ddfa9b2bea9188f2",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 1.0
+    },
+    "model": {
+     "class": "ModelicaTest.Translational.GenerationOfFMUs_3Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 49095,
+     "file": "GenerationOfFMUs_3Hz.npz",
+     "format": "npz",
+     "sha256": "8228d384bdd8124909dbb53fa1940ce5246b750c39aac4a281366086c62826c8"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:36+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "HeatTransferGenerationOfFMUs_3Hz",
+   "model": "ModelicaTest.Thermal.HeatTransferGenerationOfFMUs_3Hz",
+   "variables": [
+    "capacitor3a.T",
+    "capacitor3b.T",
+    "directCapacity.heatCapacitor.T",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1003,
+    "function_evaluations": 1007,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0076895,
+    "simulation_time": 0.0028987,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09288900002138689,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "capacitor3a.T": "K",
+    "capacitor3b.T": "K",
+    "directCapacity.heatCapacitor.T": "K"
+   },
+   "display_units": {
+    "capacitor3a.T": "degC",
+    "capacitor3b.T": "degC",
+    "directCapacity.heatCapacitor.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 24555,
+   "record": {
+    "schema": 1,
+    "record_id": "05640dbc32a80e2c810f91aa8c8e93b97b9bc41d7c52a0cb37e20c95e820f8ea",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9ef069967b2c2fb279176488390ff4367773a52eb219d343e95d3ad271e67f90",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.HeatTransferGenerationOfFMUs_3Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 24555,
+     "file": "HeatTransferGenerationOfFMUs_3Hz.npz",
+     "format": "npz",
+     "sha256": "de0ea8babe35eb842eeb1362202f74b378a2d766c2ac6a60e38049c5f1b77760"
+    },
+    "run": {
+     "utc": "2026-12-15T15:24:21+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "LinearInductor_R10",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.LinearInductor_R10",
+   "variables": [
+    "coil.Phi",
+    "coil.i",
+    "r_mLeak.port_p.Phi",
+    "rootMeanSquare.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 10,
+    "steps": 722,
+    "function_evaluations": 805,
+    "jacobian_evaluations": 19,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.0085904,
+    "simulation_time": 0.0030681,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.11562110000522807,
+    "samples": 513,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "coil.Phi": "Wb",
+    "coil.i": "A",
+    "r_mLeak.port_p.Phi": "Wb"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 15205,
+   "record": {
+    "schema": 1,
+    "record_id": "8886d3c60732df35427e41578b2d682c98982d56ffb9c4bea36008d91beea6ed",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ee77cd4af71182ebb09d5dec26234fa829aa88bcc7f3c5afd029b8ea9b3fa27f",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.LinearInductor_R10",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 15205,
+     "file": "LinearInductor_R10.npz",
+     "format": "npz",
+     "sha256": "6fe837278c23aa64b9411f909bd4b6712e91148eec2c7dee98bba279bfaf4135"
+    },
+    "run": {
+     "utc": "2026-12-15T15:25:21+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MagneticPortBase",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.MagneticPortBase",
+   "variables": [
+    "a.port.V_m.im",
+    "a.port.V_m.re",
+    "b.port.Phi.im",
+    "b.port.Phi.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0027311,
+    "simulation_time": 0.0004348,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09634269995149225,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "a.port.V_m.re": "A",
+    "a.port.V_m.im": "A",
+    "b.port.Phi.re": "Wb",
+    "b.port.Phi.im": "Wb"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6609,
+   "record": {
+    "schema": 1,
+    "record_id": "6b5a2a52a4adc6d5e6d0b0b4d84dfe7b847ac8f697f230ea9eb8975f2710a476",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9cf790a35022e912eff269f6d68df816f97feaa5c95ee6112e50d20ee1e04f6e",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.MagneticPortBase",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6609,
+     "file": "MagneticPortBase.npz",
+     "format": "npz",
+     "sha256": "72f665dd56517a4f220650b9d50f68434d6214175520ca08e434944e873cf402"
+    },
+    "run": {
+     "utc": "2026-12-15T15:26:07+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "PrismaticConstraint_StiffSpring",
+   "model": "ModelicaTest.MultiBody.PrismaticConstraint_StiffSpring",
+   "variables": [
+    "bodyOfConstraint.r_0[1]",
+    "bodyOfConstraint.r_0[2]",
+    "bodyOfConstraint.r_0[3]",
+    "bodyOfConstraint.v_0[1]",
+    "bodyOfConstraint.v_0[2]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2007,
+    "function_evaluations": 2010,
+    "jacobian_evaluations": 34,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0712057,
+    "simulation_time": 0.0547181,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1954496999969706,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "bodyOfConstraint.r_0[1]": "m",
+    "bodyOfConstraint.r_0[2]": "m",
+    "bodyOfConstraint.r_0[3]": "m",
+    "bodyOfConstraint.v_0[1]": "m/s",
+    "bodyOfConstraint.v_0[2]": "m/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 81558,
+   "record": {
+    "schema": 1,
+    "record_id": "127b96b352485b3df7164efde389745b9bc0ae4e90adcd9fd034733400d824d6",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "32412dea771000a04615924923f16cf4101fdb2a9ec1a7bf4ae0eaa1830dc14e",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.PrismaticConstraint_StiffSpring",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 81558,
+     "file": "PrismaticConstraint_StiffSpring.npz",
+     "format": "npz",
+     "sha256": "7b62b1f9cc11f3b3f317847502048b17db79435d0a2420045254440ef8169c8a"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:24+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "PumpAndValve_20W",
+   "model": "ModelicaTest.Thermal.PumpAndValve_20W",
+   "variables": [
+    "heatCapacitor.T",
+    "pipe.T",
+    "speed.phi",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 4,
+    "time_events": 0,
+    "steps": 2010,
+    "function_evaluations": 2025,
+    "jacobian_evaluations": 35,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0228643,
+    "simulation_time": 0.0124013,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.15117450000252575,
+    "samples": 2010,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "heatCapacitor.T": "K",
+    "pipe.T": "K",
+    "speed.phi": "rad"
+   },
+   "display_units": {
+    "heatCapacitor.T": "degC",
+    "pipe.T": "degC",
+    "speed.phi": "deg"
+   },
+   "format": "npz",
+   "bytes": 40618,
+   "record": {
+    "schema": 1,
+    "record_id": "1559e43b8aa116c2f66160616ef3e9698cbb1fa7205b7746aa0faacdc324b448",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "b23f601c85cc7587f3e86d980109f3eb36ecbaaae510dffa2cdd373ff72ce111",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.PumpAndValve_20W",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 40618,
+     "file": "PumpAndValve_20W.npz",
+     "format": "npz",
+     "sha256": "7093982430ad2674a62c5c23c90992dcf7724aae0a93176619a06295ee045dcb"
+    },
+    "run": {
+     "utc": "2026-12-15T15:24:03+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "RevoluteConstraint_StiffSpring",
+   "model": "ModelicaTest.MultiBody.RevoluteConstraint_StiffSpring",
+   "variables": [
+    "bodyOfConstraint.body.w_a[1]",
+    "bodyOfConstraint.body.w_a[2]",
+    "bodyOfConstraint.body.w_a[3]",
+    "joint.phi",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2008,
+    "function_evaluations": 2011,
+    "jacobian_evaluations": 34,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.079296,
+    "simulation_time": 0.0622533,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.19983530003810301,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "bodyOfConstraint.body.w_a[1]": "rad/s",
+    "bodyOfConstraint.body.w_a[2]": "rad/s",
+    "bodyOfConstraint.body.w_a[3]": "rad/s",
+    "joint.phi": "rad"
+   },
+   "display_units": {
+    "joint.phi": "deg"
+   },
+   "format": "npz",
+   "bytes": 66858,
+   "record": {
+    "schema": 1,
+    "record_id": "f26872f2ac813211d9f4a2703edfe74d5ffb371f10c84f262d4f06bdf5234018",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d59b53a1072e18b4eb74a8cba574547017c2826ebb424fe7f7df0eb3bce4203a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.RevoluteConstraint_StiffSpring",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 66858,
+     "file": "RevoluteConstraint_StiffSpring.npz",
+     "format": "npz",
+     "sha256": "cfc30ad17b82803d281abedd314f8318ffe521a310e2302784117dcdbf930272"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "RollingWheelSetDriving_HigherTorque",
+   "model": "ModelicaTest.MultiBody.RollingWheelSetDriving_HigherTorque",
+   "variables": [
+    "time",
+    "wheelSet.phi",
+    "wheelSet.theta1",
+    "wheelSet.theta2",
+    "wheelSet.x",
+    "wheelSet.y"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1507,
+    "function_evaluations": 1510,
+    "jacobian_evaluations": 25,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.149464,
+    "simulation_time": 0.115387,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.5345097000245005,
+    "samples": 1502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "wheelSet.x": "m",
+    "wheelSet.y": "m",
+    "wheelSet.phi": "rad",
+    "wheelSet.theta1": "rad",
+    "wheelSet.theta2": "rad"
+   },
+   "display_units": {
+    "wheelSet.phi": "deg",
+    "wheelSet.theta1": "deg",
+    "wheelSet.theta2": "deg"
+   },
+   "format": "npz",
+   "bytes": 61720,
+   "record": {
+    "schema": 1,
+    "record_id": "d2916e27986c40127374a7bd9590145aa720f154a6a121e631401f06b45a47f3",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "08e216f72e3103427b7bf894f669cb9be4d46b31dfa81e80e1396087232e7fb0",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.RollingWheelSetDriving_HigherTorque",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 61720,
+     "file": "RollingWheelSetDriving_HigherTorque.npz",
+     "format": "npz",
+     "sha256": "23f77f4930d25f70c2c849b0212835b7dc53cc5e117c637eba817332814ce761"
+    },
+    "run": {
+     "utc": "2026-12-15T15:23:43+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "RollingWheel_FastSpin",
+   "model": "ModelicaTest.MultiBody.RollingWheel_FastSpin",
+   "variables": [
+    "time",
+    "wheel1.angles[1]",
+    "wheel1.angles[3]",
+    "wheel1.der_angles[2]",
+    "wheel1.x",
+    "wheel1.y"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 3031,
+    "function_evaluations": 3293,
+    "jacobian_evaluations": 54,
+    "error_test_failures": 19,
+    "convergence_failures": 0,
+    "cpu_time": 0.0743358,
+    "simulation_time": 0.057703,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1729728999780491,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-06
+   },
+   "units": {
+    "wheel1.x": "m",
+    "wheel1.y": "m",
+    "wheel1.angles[1]": "rad",
+    "wheel1.angles[3]": "rad",
+    "wheel1.der_angles[2]": "rad/s"
+   },
+   "display_units": {
+    "wheel1.angles[1]": "deg",
+    "wheel1.angles[3]": "deg"
+   },
+   "format": "npz",
+   "bytes": 81894,
+   "record": {
+    "schema": 1,
+    "record_id": "62a6d26da1fc2217c1000b24c4fbe043b3a01ed19f93d19a8c12f723c380eaae",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "331cca9d0eda784e8a03f877d1ca62b313c0ac2c2775403a4664b500019dbee0",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.RollingWheel_FastSpin",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 81894,
+     "file": "RollingWheel_FastSpin.npz",
+     "format": "npz",
+     "sha256": "0627abc8324c8b6e7b343515816492517bb8cb709f2482ede10b85f21bb7b0f4"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:29+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMPM_OpenCircuit_HalfSpeed",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.SMPM_OpenCircuit_HalfSpeed",
+   "variables": [
+    "Vqs",
+    "Vtr",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1033,
+    "function_evaluations": 1076,
+    "jacobian_evaluations": 20,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0362809,
+    "simulation_time": 0.0203539,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.2358951000496745,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "Vtr": "V",
+    "Vqs": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 12768,
+   "record": {
+    "schema": 1,
+    "record_id": "7fa775d0bc0544eb760a5dc5ef45cbacb4008b86a5c4715465f2c8ccc559b87a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3fff2d61eb1db95b97d17f4f384babdadd3e4d607e8b0977b2ac2ce5f53f214a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.SMPM_OpenCircuit_HalfSpeed",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 12768,
+     "file": "SMPM_OpenCircuit_HalfSpeed.npz",
+     "format": "npz",
+     "sha256": "32cb2d1496f8c58241f92178e69d4d2edb92afb2dba33c0b0c101e836153242e"
+    },
+    "run": {
+     "utc": "2026-12-15T15:24:29+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Sensors_20N",
+   "model": "ModelicaTest.Translational.Sensors_20N",
+   "variables": [
+    "mass.s",
+    "mass.v",
+    "positionSensor1.s",
+    "speedSensor1.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1007,
+    "function_evaluations": 1014,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.0036448,
+    "simulation_time": 0.0007394,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06717239995487034,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "mass.s": "m",
+    "mass.v": "m/s",
+    "positionSensor1.s": "m",
+    "speedSensor1.v": "m/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 26904,
+   "record": {
+    "schema": 1,
+    "record_id": "01b58d4e0937d5a3c3617b71251236fa56af15e905cd96e40c471a85527802eb",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "95c6b493e9176b84623f269a5cd0df3606938f6a80927ce40cee2b6a02a204a6",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Translational.Sensors_20N",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 26904,
+     "file": "Sensors_20N.npz",
+     "format": "npz",
+     "sha256": "de6eb5342420e9d44f9c519faaeb70a185b220f425a609bdb6240487801ba20f"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:33+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SolenoidComparisonQuasiStatic_10V",
+   "model": "ModelicaTest.Magnetic.FluxTubes.SolenoidComparisonQuasiStatic_10V",
+   "variables": [
+    "advancedFeed_x.v",
+    "advancedSolenoid.L_statTot",
+    "advancedSolenoid.g_mFeArm.Phi",
+    "comparisonWithFEA.y[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2113,
+    "function_evaluations": 2141,
+    "jacobian_evaluations": 36,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.153838,
+    "simulation_time": 0.128143,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.3584188999957405,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "advancedFeed_x.v": "m/s",
+    "advancedSolenoid.L_statTot": "H",
+    "advancedSolenoid.g_mFeArm.Phi": "Wb"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 55417,
+   "record": {
+    "schema": 1,
+    "record_id": "6cc49debf767984a61e7457387d2351023f504817a9d77e74f3baacda05392f2",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c11646f049618b25a25f1bc19be2dade35d357059e409bc43a3e9d6281bf520f",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.FluxTubes.SolenoidComparisonQuasiStatic_10V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 55417,
+     "file": "SolenoidComparisonQuasiStatic_10V.npz",
+     "format": "npz",
+     "sha256": "5b4fafbc9d26bf83506b13d2b72e46f5e4eb46e9954be9aa619bffdd02b6497c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:25:29+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SphericalConstraint_StiffSpring",
+   "model": "ModelicaTest.MultiBody.SphericalConstraint_StiffSpring",
+   "variables": [
+    "bodyOfConstraint.body.w_a[1]",
+    "bodyOfConstraint.body.w_a[2]",
+    "bodyOfConstraint.body.w_a[3]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2062,
+    "function_evaluations": 2130,
+    "jacobian_evaluations": 37,
+    "error_test_failures": 6,
+    "convergence_failures": 0,
+    "cpu_time": 0.0965071,
+    "simulation_time": 0.0744994,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.22490749997086823,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "bodyOfConstraint.body.w_a[1]": "rad/s",
+    "bodyOfConstraint.body.w_a[2]": "rad/s",
+    "bodyOfConstraint.body.w_a[3]": "rad/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 38750,
+   "record": {
+    "schema": 1,
+    "record_id": "49c96d3fc537226da288566ec02fe1b4fadfbebc31825ccd59b349afee3a30e9",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3cec1a5757e210f0a0b3223592fc8bb2dc3079e5286425b1d39babed3081fd55",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.SphericalConstraint_StiffSpring",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 38750,
+     "file": "SphericalConstraint_StiffSpring.npz",
+     "format": "npz",
+     "sha256": "3da46a866900a00ef91c15e647a9e0706db7092087ffe5fbc10432bc3ed57e73"
+    },
+    "run": {
+     "utc": "2026-12-15T17:52:16+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Spice3InternalRecordsAndFunctions",
+   "model": "ModelicaTest.Electrical.Spice3.Spice3InternalRecordsAndFunctions",
+   "variables": [
+    "dev.m_len",
+    "dev.m_width",
+    "m2.m_vt0",
+    "m2.m_xd",
+    "nPins",
+    "passThroughError",
+    "rootSum",
+    "time",
+    "vDiode.m_activationEnergy",
+    "vDiode.m_conductance",
+    "vDiode.m_depletionCapCoeff",
+    "vDiode.m_gradingCoeff"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0040871,
+    "simulation_time": 0.0004377,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.12712860002648085,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "vDiode.m_conductance": "S",
+    "dev.m_len": "m",
+    "dev.m_width": "m",
+    "m2.m_vt0": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4522,
+   "record": {
+    "schema": 1,
+    "record_id": "edab1ec9cc0e3ee3497137623e24874ec119914a9aac002d32936d9c4ad2c453",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "08073c66c28c9fee25a1584628b31eaf78ec597c26917e58e247e76754fba764",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.Spice3InternalRecordsAndFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4522,
+     "file": "Spice3InternalRecordsAndFunctions.npz",
+     "format": "npz",
+     "sha256": "efea17427407bee84d6f004f1cf487c6af00861706ebaba9a2a0a1655e5b9e51"
+    },
+    "run": {
+     "utc": "2026-12-15T15:25:34+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestCylinder_Mass2",
+   "model": "ModelicaTest.Thermal.TestCylinder_Mass2",
+   "variables": [
+    "cylinder1.flowPort.H_flow",
+    "cylinder1.flowPort.m_flow",
+    "cylinder1.s",
+    "springDamper.s_rel",
+    "springDamper.v_rel",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 3,
+    "time_events": 0,
+    "steps": 2015,
+    "function_evaluations": 2030,
+    "jacobian_evaluations": 36,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0168175,
+    "simulation_time": 0.0034728,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.2202207000227645,
+    "samples": 2008,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "cylinder1.flowPort.H_flow": "W",
+    "cylinder1.s": "m",
+    "cylinder1.flowPort.m_flow": "kg/s",
+    "springDamper.s_rel": "m",
+    "springDamper.v_rel": "m/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 71062,
+   "record": {
+    "schema": 1,
+    "record_id": "596994762ea2e9ab4d12fa1bef9d9826997300ca65502900d9bb7005c7bcbbde",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "edf5e5c72d70d72b2cff382ba4e7bdb55ad0bd7022150f392f7065f7ef577f7d",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.TestCylinder_Mass2",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 71062,
+     "file": "TestCylinder_Mass2.npz",
+     "format": "npz",
+     "sha256": "306ce3f81a7fd2c04b2f19ed7d4320a0dd8972c1ddc659d96820b88baf2ff1fe"
+    },
+    "run": {
+     "utc": "2026-12-15T15:24:16+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ThermoFluidSpecialRecords",
+   "model": "ModelicaTest.Media.ThermoFluidSpecialRecords",
+   "variables": [
+    "bridgmanCheck",
+    "bt.dsT",
+    "bt.dsv",
+    "bt.duT",
+    "bt.dvp",
+    "tbv.h[2]",
+    "time",
+    "tp.h",
+    "tp.kappa"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0301291,
+    "simulation_time": 0.0214886,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1397135000443086,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "tp.h": "J/kg",
+    "tp.kappa": "1",
+    "tbv.h[2]": "J/kg"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 29496,
+   "record": {
+    "schema": 1,
+    "record_id": "428a9fd8a4e1990952860e9e288569cc7971adddfc849ee2b477f589f3c93998",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "61c92375c65290949d939349a416372225eea13d8121c1e2ad11c5ebce2dced3",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Media.ThermoFluidSpecialRecords",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 29496,
+     "file": "ThermoFluidSpecialRecords.npz",
+     "format": "npz",
+     "sha256": "269c2f12e8295de076f0de7f52b6ebe1c2454540792f2806898e679fd3d98188"
+    },
+    "run": {
+     "utc": "2026-12-15T15:25:50+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TwoTanks_Level07",
+   "model": "ModelicaTest.Thermal.TwoTanks_Level07",
+   "variables": [
+    "openTank1.T",
+    "openTank1.level",
+    "openTank2.T",
+    "openTank2.level",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 753,
+    "function_evaluations": 756,
+    "jacobian_evaluations": 13,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0180552,
+    "simulation_time": 0.0086612,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.22147440002299845,
+    "samples": 752,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "openTank1.level": "m",
+    "openTank2.level": "m",
+    "openTank1.T": "K",
+    "openTank2.T": "K"
+   },
+   "display_units": {
+    "openTank1.T": "degC",
+    "openTank2.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 19094,
+   "record": {
+    "schema": 1,
+    "record_id": "9dfbb03dc39544f17b62b22c5ae5d8fa6ec2a38b6d9569323c235214ca5c9d9c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "61c447f6c5c398f9f3b9a67dd7f5f8d026af6d63720d6d3b6608ac8a5d5ca51b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.TwoTanks_Level07",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 19094,
+     "file": "TwoTanks_Level07.npz",
+     "format": "npz",
+     "sha256": "70747a2f7a5e1710ab284c21f43a9ad564296ba07f9f747fc71cfaed37d1246f"
+    },
+    "run": {
+     "utc": "2026-12-15T15:24:10+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "VectorizedPortsFluidAndHeat",
+   "model": "ModelicaTest.Fluid.TestUtilities.VectorizedPortsFluidAndHeat",
+   "variables": [
+    "heatJunction.heatPorts[1].Q_flow",
+    "heatJunction.heatPorts[2].T",
+    "junction.ports[1].m_flow",
+    "junction.ports[2].m_flow",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0071576,
+    "simulation_time": 0.0017026,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.12163770000915974,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "junction.ports[1].m_flow": "kg/s",
+    "junction.ports[2].m_flow": "kg/s",
+    "heatJunction.heatPorts[1].Q_flow": "W",
+    "heatJunction.heatPorts[2].T": "K"
+   },
+   "display_units": {
+    "heatJunction.heatPorts[2].T": "degC"
+   },
+   "format": "npz",
+   "bytes": 10378,
+   "record": {
+    "schema": 1,
+    "record_id": "bb5c7a84573e1b6663c0df163426749f5bcef8c9c51bb4e3ba39773d689d8886",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d03745c44b334b61155d55d24e4057fb6aefbf13ae9ee7a31d356100a5edff5b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestUtilities.VectorizedPortsFluidAndHeat",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 10378,
+     "file": "VectorizedPortsFluidAndHeat.npz",
+     "format": "npz",
+     "sha256": "ec1449303f0c1138d3e286f1ae50463041bcae23e28cbb9ad02f0e810e11531d"
+    },
+    "run": {
+     "utc": "2026-12-15T15:25:56+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

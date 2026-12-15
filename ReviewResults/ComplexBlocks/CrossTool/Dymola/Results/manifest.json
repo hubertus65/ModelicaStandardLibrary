@@ -1,0 +1,386 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:40:35+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 5,
+  "cases_this_run": 5,
+  "failed_cases": 0,
+  "bytes": 196811
+ },
+ "cases": [
+  {
+   "name": "ComplexMathConjugateIfExpressions",
+   "model": "ModelicaTest.ComplexBlocks.ComplexMathConjugateIfExpressions",
+   "variables": [
+    "add3Conjugate.y.im",
+    "add3Conjugate.y.re",
+    "add3Default.y.im",
+    "add3Default.y.re",
+    "division1.y.im",
+    "division1.y.re",
+    "division2.y.im",
+    "division2.y.re",
+    "feedback1.y.im",
+    "feedback1.y.re",
+    "feedback2.y.im",
+    "feedback2.y.re",
+    "gain1.y.im",
+    "gain1.y.re",
+    "gain2.y.im",
+    "gain2.y.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.991919299995061,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 45619,
+   "record": {
+    "schema": 1,
+    "record_id": "430a6a5a16aa55e1cd3b1fa457d99edab7f6433291950358e7f2996b697a7c2f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1a6b160f4edbe2439c3de18aa400e8fda53b9a86c53390624f43cf5278040cff",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexMathConjugateIfExpressions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 45619,
+     "file": "ComplexMathConjugateIfExpressions.npz",
+     "format": "npz",
+     "sha256": "eb5882122214a678e756de0c4adb5e3ec18b61ec8bcadfca30da724e224fe867"
+    },
+    "run": {
+     "utc": "2026-12-15T15:40:35+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexMathFunctions",
+   "model": "ModelicaTest.ComplexBlocks.ComplexMathFunctions",
+   "variables": [
+    "acos1.y.im",
+    "acos1.y.re",
+    "asin1.y.im",
+    "asin1.y.re",
+    "atan1.y.im",
+    "atan1.y.re",
+    "conj1.y.im",
+    "conj1.y.re",
+    "cos1.y.im",
+    "cos1.y.re",
+    "cosh1.y.im",
+    "cosh1.y.re",
+    "exp1.y.im",
+    "exp1.y.re",
+    "log1.y.im",
+    "log1.y.re",
+    "sin1.y.im",
+    "sin1.y.re",
+    "sinConjugate.y.im",
+    "sinConjugate.y.re",
+    "sinh1.y.im",
+    "sinh1.y.re",
+    "sqrt1.y.im",
+    "sqrt1.y.re",
+    "tan1.y.im",
+    "tan1.y.re",
+    "tanh1.y.im",
+    "tanh1.y.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.007,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.713402000023052,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 69967,
+   "record": {
+    "schema": 1,
+    "record_id": "958b8f33ecd0e0cb5d40e506592a2bb144fb065a121693b7a9cd677f25ad5a64",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7f1141906db9c3202a4bdf6f3dcb91b31519491ebe963815c26f9489b2f3d3ba",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexMathFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 69967,
+     "file": "ComplexMathFunctions.npz",
+     "format": "npz",
+     "sha256": "0ef3e0ba308b1dd5e03732d4ee32cdffd17246b50b155d6f5a45e693fd57508a"
+    },
+    "run": {
+     "utc": "2026-12-15T15:39:54+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexMathOperators",
+   "model": "ModelicaTest.ComplexBlocks.ComplexMathOperators",
+   "variables": [
+    "add1.y.im",
+    "add1.y.re",
+    "bode1.abs_y",
+    "bode1.arg_y",
+    "bode1.dB_y",
+    "complexToPolar1.len",
+    "complexToPolar1.phi",
+    "complexToReal1.im",
+    "complexToReal1.re",
+    "polarToComplex1.y.im",
+    "polarToComplex1.y.re",
+    "product1.y.im",
+    "product1.y.re",
+    "time",
+    "transferFunction1.y.im",
+    "transferFunction1.y.re"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 10,
+    "function_evaluations": 16,
+    "jacobian_evaluations": 2,
+    "state_events": 0,
+    "time_events": 2,
+    "result_points": 503,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.560239700018428,
+    "samples": 503,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 54551,
+   "record": {
+    "schema": 1,
+    "record_id": "d2970a93b7a4809beeee9a169724a94febd443fe0877124e1b75485726eb275d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6fcff95547a0fa3876cd05d2f8566e8eab4cebfeefacdf647583dcd9db8b2b7c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexMathOperators",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 54551,
+     "file": "ComplexMathOperators.npz",
+     "format": "npz",
+     "sha256": "35daffb558418519c2f9009f7c125651344209b4d568eb922151a8ae4194cbe1"
+    },
+    "run": {
+     "utc": "2026-12-15T15:40:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexRouting",
+   "model": "ModelicaTest.ComplexBlocks.ComplexRouting",
+   "variables": [
+    "complexPassThrough1.y.im",
+    "complexPassThrough1.y.re",
+    "extractSignal1.y[1].im",
+    "extractSignal1.y[1].re",
+    "extractSignal1.y[2].im",
+    "extractSignal1.y[2].re",
+    "extractor1.y.im",
+    "extractor1.y.re",
+    "extractor2.y.im",
+    "extractor2.y.re",
+    "replicator1.y[3].im",
+    "replicator1.y[3].re",
+    "replicator2.y[1].im",
+    "replicator2.y[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 10,
+    "function_evaluations": 16,
+    "jacobian_evaluations": 2,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.48619799996959,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 23697,
+   "record": {
+    "schema": 1,
+    "record_id": "ec61e86bd6fbc1e711aeb21a0b8925283d25770a0b98eff4c30e2cb0de19513d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "80f344e905ee41297bb4144646f34f4a9c1a9f4a99663ec0c902d311d6f9aa45",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexRouting",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 23697,
+     "file": "ComplexRouting.npz",
+     "format": "npz",
+     "sha256": "97a048924ce92fdc172f053e9dfd8730c13c52f7d04ca4d47aebc13edc7a2bb2"
+    },
+    "run": {
+     "utc": "2026-12-15T15:40:18+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexStep",
+   "model": "ModelicaTest.ComplexBlocks.ComplexStep",
+   "variables": [
+    "complexPassThrough1.y.im",
+    "complexPassThrough1.y.re",
+    "complexStep1.y.im",
+    "complexStep1.y.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 10,
+    "function_evaluations": 16,
+    "jacobian_evaluations": 2,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.466045400011353,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 2977,
+   "record": {
+    "schema": 1,
+    "record_id": "2c6d1012d2fd63c3d43bc29e50da180c4a0f09794ce81bce1e0a3ce7d8b910ba",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d24b145a619422c6537bc14f904b91a6963caaf7c05928080dd60224fe3db42c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexStep",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 2977,
+     "file": "ComplexStep.npz",
+     "format": "npz",
+     "sha256": "418303bad8bf1ceb05080be688b47e2c220c8c8d3126d36a4ab097b70e046480"
+    },
+    "run": {
+     "utc": "2026-12-15T15:40:26+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

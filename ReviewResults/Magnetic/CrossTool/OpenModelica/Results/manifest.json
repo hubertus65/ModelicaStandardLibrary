@@ -1,0 +1,645 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:53:28+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 7,
+  "cases_this_run": 1,
+  "failed_cases": 0,
+  "bytes": 214177
+ },
+ "cases": [
+  {
+   "name": "BasicElementsShapesAndSensors",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.BasicElementsShapesAndSensors",
+   "variables": [
+    "eddyCurrent.Phi.re",
+    "fluxSensor.y.im",
+    "fluxSensor.y.re",
+    "fluxSensor2.y.im",
+    "fluxSensor2.y.re",
+    "frequencySensor.y",
+    "leakageWithCoefficient.Phi.re",
+    "potentialDifferenceSensor.y.im",
+    "potentialDifferenceSensor.y.re",
+    "potentialSensor.y.im",
+    "potentialSensor.y.re",
+    "quarterCylinder.Phi.re",
+    "referenceSensor.y",
+    "resistor.i.im",
+    "resistor.i.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 504,
+    "function_evaluations": 507,
+    "jacobian_evaluations": 9,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0088558,
+    "simulation_time": 0.0027346,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.12717210000846535,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "frequencySensor.y": "Hz",
+    "referenceSensor.y": "rad",
+    "resistor.i.re": "A",
+    "resistor.i.im": "A",
+    "eddyCurrent.Phi.re": "Wb",
+    "quarterCylinder.Phi.re": "Wb",
+    "leakageWithCoefficient.Phi.re": "Wb"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 50737,
+   "record": {
+    "schema": 1,
+    "record_id": "3c19f6803ea980b42db8439f8c194d02929a9d80890da342d6aa0c41c9a2634e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1c74191a0870df9fcfcb96d14536256684207371c7858a4284a39a6be11efe34",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.BasicElementsShapesAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 50737,
+     "file": "BasicElementsShapesAndSensors.npz",
+     "format": "npz",
+     "sha256": "05ddb2331c51a264b810e50ee2b02ccd2c5b9e9ecfe2ffe5908777021fe5fbf1"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:10+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FundamentalWaveComponentsAndSensors",
+   "model": "ModelicaTest.Magnetic.FundamentalWave.FundamentalWaveComponentsAndSensors",
+   "variables": [
+    "fluxSensor.Phi.im",
+    "fluxSensor.Phi.re",
+    "iSalient.d",
+    "iSalient.q",
+    "potentialDifferenceSensor.V_m.im",
+    "potentialDifferenceSensor.V_m.re",
+    "potentialDifferenceSensor3.V_m.im",
+    "potentialDifferenceSensor3.V_m.re",
+    "potentialSensor.V_m.im",
+    "potentialSensor.V_m.re",
+    "reluctanceIm.V_m",
+    "reluctanceRe.V_m",
+    "stateSelector.x0",
+    "stateSelector.xr[1].im",
+    "stateSelector.xr[1].re",
+    "time",
+    "vSalient.d"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0042641,
+    "simulation_time": 0.0010719,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09888429997954518,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "reluctanceRe.V_m": "A",
+    "reluctanceIm.V_m": "A",
+    "iSalient.d": "A",
+    "iSalient.q": "A",
+    "vSalient.d": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 27498,
+   "record": {
+    "schema": 1,
+    "record_id": "f170889bd26240dedaa338d1fd045df0f8c235c16799f51f814a6612d8db4a62",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "e5ddf71c62dd3620c7b8f63e48562cecfe95e20d1daca71bc2dbba45119e9a1c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.FundamentalWave.FundamentalWaveComponentsAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 27498,
+     "file": "FundamentalWaveComponentsAndSensors.npz",
+     "format": "npz",
+     "sha256": "94bb359a650192630ddfde3dcc3f3632c66c44576c7b8f146702ec8ec3418094"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:15+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "IMS_StartLowLoadHighResistance",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
+   "variables": [
+    "Iqs",
+    "Itr",
+    "ims.wMechanical",
+    "imsQS.tauElectrical",
+    "imsQS.wMechanical",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 2,
+    "time_events": 0,
+    "steps": 3916,
+    "function_evaluations": 4472,
+    "jacobian_evaluations": 75,
+    "error_test_failures": 17,
+    "convergence_failures": 0,
+    "cpu_time": 0.202974,
+    "simulation_time": 0.162917,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.5841033000033349,
+    "samples": 756,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "imsQS.wMechanical": "rad/s",
+    "imsQS.tauElectrical": "N.m",
+    "Iqs": "A",
+    "ims.wMechanical": "rad/s",
+    "Itr": "A"
+   },
+   "display_units": {
+    "imsQS.wMechanical": "rev/min",
+    "ims.wMechanical": "rev/min"
+   },
+   "format": "npz",
+   "bytes": 28497,
+   "record": {
+    "schema": 1,
+    "record_id": "16d6e7ce5785403d46a9898e7457e494e5df69ab21d01170a4f7ec93a31ccc16",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "47a241d4e3a94a6963ae5f4a3631d9c0b9327970a2f4019de2399bc527f5d7c9",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 28497,
+     "file": "IMS_StartLowLoadHighResistance.npz",
+     "format": "npz",
+     "sha256": "4a4c91b8e1cf0f5fc322b4259e81a5bb98f518a9f5006935d3849d8ba1b4e6d2"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:34+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MaterialRecords",
+   "model": "ModelicaTest.Magnetic.FluxTubes.MaterialRecords",
+   "variables": [
+    "B",
+    "everett_M270_50A.Hc",
+    "everett_M270_50A.M",
+    "everett_M400_50A.Hc",
+    "everett_M400_50A.M",
+    "everett_M400_50AP.Hc",
+    "everett_M400_50AP.M",
+    "everett_M800_65A.Hc",
+    "everett_M800_65A.M",
+    "everett_Vacodur50.Hc",
+    "everett_Vacodur50.M",
+    "everett_Vacoflux17.Hc",
+    "everett_Vacoflux17.M",
+    "hardFerrite100.B_r",
+    "hardFerrite100.H_cB",
+    "hardFerrite20.B_r",
+    "hardFerrite20.H_cB",
+    "mu_r[10]",
+    "mu_r[11]",
+    "mu_r[12]",
+    "mu_r[13]",
+    "mu_r[14]",
+    "mu_r[1]",
+    "mu_r[2]",
+    "mu_r[3]",
+    "mu_r[4]",
+    "mu_r[5]",
+    "mu_r[6]",
+    "mu_r[7]",
+    "mu_r[8]",
+    "mu_r[9]",
+    "plasticHardFerrite100.B_r",
+    "plasticHardFerrite100.H_cB",
+    "plasticHardFerrite20.B_r",
+    "plasticHardFerrite20.H_cB",
+    "plasticNdFeB100.B_r",
+    "plasticNdFeB100.H_cB",
+    "plasticNdFeB20.B_r",
+    "plasticNdFeB20.H_cB",
+    "plasticSmCo100.B_r",
+    "plasticSmCo100.H_cB",
+    "plasticSmCo20.B_r",
+    "plasticSmCo20.H_cB",
+    "sm2Co17100.B_r",
+    "sm2Co17100.H_cB",
+    "sm2Co1720.B_r",
+    "sm2Co1720.H_cB",
+    "smCo5100.B_r",
+    "smCo5100.H_cB",
+    "smCo520.B_r",
+    "smCo520.H_cB",
+    "tabrisEnd_M270_50A",
+    "tabrisEnd_M400_50A",
+    "tabrisEnd_M400_50AP",
+    "tabrisEnd_M800_65A",
+    "tabrisEnd_Vacodur50",
+    "tabrisEnd_Vacoflux17",
+    "tabrisEnd_Vacoflux48",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0040849,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.13877240003785118,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "B": "T",
+    "mu_r[1]": "1",
+    "mu_r[2]": "1",
+    "mu_r[3]": "1",
+    "mu_r[4]": "1",
+    "mu_r[5]": "1",
+    "mu_r[6]": "1",
+    "mu_r[7]": "1",
+    "mu_r[8]": "1",
+    "mu_r[9]": "1",
+    "mu_r[10]": "1",
+    "mu_r[11]": "1",
+    "mu_r[12]": "1",
+    "mu_r[13]": "1",
+    "mu_r[14]": "1",
+    "hardFerrite20.B_r": "T",
+    "hardFerrite20.H_cB": "A/m",
+    "hardFerrite100.B_r": "T",
+    "hardFerrite100.H_cB": "A/m",
+    "plasticHardFerrite20.B_r": "T",
+    "plasticHardFerrite20.H_cB": "A/m",
+    "plasticHardFerrite100.B_r": "T",
+    "plasticHardFerrite100.H_cB": "A/m",
+    "plasticNdFeB20.B_r": "T",
+    "plasticNdFeB20.H_cB": "A/m",
+    "plasticNdFeB100.B_r": "T",
+    "plasticNdFeB100.H_cB": "A/m",
+    "plasticSmCo20.B_r": "T",
+    "plasticSmCo20.H_cB": "A/m",
+    "plasticSmCo100.B_r": "T",
+    "plasticSmCo100.H_cB": "A/m",
+    "sm2Co1720.B_r": "T",
+    "sm2Co1720.H_cB": "A/m",
+    "sm2Co17100.B_r": "T",
+    "sm2Co17100.H_cB": "A/m",
+    "smCo520.B_r": "T",
+    "smCo520.H_cB": "A/m",
+    "smCo5100.B_r": "T",
+    "smCo5100.H_cB": "A/m",
+    "everett_M270_50A.Hc": "A/m",
+    "everett_M270_50A.M": "1",
+    "everett_M400_50A.Hc": "A/m",
+    "everett_M400_50A.M": "1",
+    "everett_M400_50AP.Hc": "A/m",
+    "everett_M400_50AP.M": "1",
+    "everett_M800_65A.Hc": "A/m",
+    "everett_M800_65A.M": "1",
+    "everett_Vacodur50.Hc": "A/m",
+    "everett_Vacodur50.M": "1",
+    "everett_Vacoflux17.Hc": "A/m",
+    "everett_Vacoflux17.M": "1"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 70160,
+   "record": {
+    "schema": 1,
+    "record_id": "061ca97fc2473b900c3639105cf29d3acad399db90a6296da5c179490e9863a2",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8a718ae1da10cedca76d6115d708eb76e82abbe371396b891e2df854804a4478",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.FluxTubes.MaterialRecords",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 70160,
+     "file": "MaterialRecords.npz",
+     "format": "npz",
+     "sha256": "6421ee3900280b5816cd8029c94093eeb159c1ecf6433bca1bc40c5977f8edab"
+    },
+    "run": {
+     "utc": "2026-12-15T15:30:53+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticFundamentalWaveComponentsAndSensors",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.QuasiStaticFundamentalWaveComponentsAndSensors",
+   "variables": [
+    "fluxSensor.Phi.im",
+    "fluxSensor.Phi.re",
+    "fluxSensor4.Phi.im",
+    "fluxSensor4.Phi.re",
+    "potentialDifferenceSensor.V_m.im",
+    "potentialDifferenceSensor.V_m.re",
+    "potentialDifferenceSensor3.V_m.im",
+    "potentialDifferenceSensor3.V_m.re",
+    "potentialDifferenceSensor5.V_m.im",
+    "potentialDifferenceSensor5.V_m.re",
+    "potentialSensor.V_m.im",
+    "potentialSensor.V_m.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 504,
+    "function_evaluations": 507,
+    "jacobian_evaluations": 9,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0151422,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.3171718000085093,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 11453,
+   "record": {
+    "schema": 1,
+    "record_id": "d0f11d58cdd29cae6a4cb30c03826b644de45eaea32fcc07211a2363b3a835c7",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6719550023af58243cd28d352b5310df5d862dd8dc45f1bc0cfed8126a3f6b41",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.QuasiStaticFundamentalWaveComponentsAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 11453,
+     "file": "QuasiStaticFundamentalWaveComponentsAndSensors.npz",
+     "format": "npz",
+     "sha256": "47e507df1d1b03b4823e53a9f7d9cd20b018b3f6eda03ab77cb7f5f58586936e"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:20+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMR_CurrentSourceLowLoad",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.SMR_CurrentSourceLowLoad",
+   "variables": [
+    "smr.tauElectrical",
+    "smr.wMechanical",
+    "smrQS.tauElectrical",
+    "smrQS.wMechanical",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1005,
+    "function_evaluations": 1008,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0331975,
+    "simulation_time": 0.0193042,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.25505139998858795,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "smrQS.wMechanical": "rad/s",
+    "smrQS.tauElectrical": "N.m",
+    "smr.wMechanical": "rad/s",
+    "smr.tauElectrical": "N.m"
+   },
+   "display_units": {
+    "smrQS.wMechanical": "rev/min",
+    "smr.wMechanical": "rev/min"
+   },
+   "format": "npz",
+   "bytes": 23351,
+   "record": {
+    "schema": 1,
+    "record_id": "e1dd31ea4a2982ec3734e71b62cdf3b6a9eb757dd03eaa4385c5c6675281e94d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3f6ebc0e43a8eb26abeef19a405b77b9054fd44a7d1f90ee6b60af5bdc488ec0",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.SMR_CurrentSourceLowLoad",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 23351,
+     "file": "SMR_CurrentSourceLowLoad.npz",
+     "format": "npz",
+     "sha256": "a9b2d16e1728f58742537059533b3500e2a833ab87d0f5266b2c471de111333d"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:44+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransientShapesAndPermeability",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.TransientShapesAndPermeability",
+   "variables": [
+    "fluxSensor.Phi",
+    "hollowCylinder.mu_r",
+    "permeability.mur",
+    "permeabilitySensor.mur",
+    "potentialSensor.V_m",
+    "time",
+    "toroid.mu_r"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 5,
+    "steps": 647,
+    "function_evaluations": 849,
+    "jacobian_evaluations": 15,
+    "error_test_failures": 29,
+    "convergence_failures": 0,
+    "cpu_time": 0.0047929,
+    "simulation_time": 0.0024067,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.0766797999967821,
+    "samples": 57,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "fluxSensor.Phi": "Wb",
+    "potentialSensor.V_m": "A",
+    "permeability.mur": "1",
+    "permeabilitySensor.mur": "1",
+    "toroid.mu_r": "1",
+    "hollowCylinder.mu_r": "1"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 2481,
+   "record": {
+    "schema": 1,
+    "record_id": "2293690d8ce6399236b0cabe27d02621ce4e469498dd12d5f0335db172f34163",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "824ba46cf6319edf1fb24fcd5e34125cad02c08f2bf55f02d8b08f206a3f6fc4",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.TransientShapesAndPermeability",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 2481,
+     "file": "TransientShapesAndPermeability.npz",
+     "format": "npz",
+     "sha256": "ffd9f917c29036b8dacbd00c706fc884846803f8da400862559389846bde386c"
+    },
+    "run": {
+     "utc": "2026-12-15T17:53:25+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

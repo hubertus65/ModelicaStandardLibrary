@@ -1,0 +1,4093 @@
+{
+ "run": {
+  "utc": "2026-12-15T19:05:19+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 64,
+  "cases_this_run": 1,
+  "failed_cases": 2,
+  "bytes": 2814088
+ },
+ "cases": [
+  {
+   "name": "AD_DA_conversion_N4",
+   "model": "ModelicaTest.Electrical.Analog.AD_DA_conversion_N4",
+   "variables": [
+    "aD_Converter.z",
+    "resistor.i",
+    "resistor.v",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.007,
+    "steps": 1008,
+    "function_evaluations": 2208,
+    "jacobian_evaluations": 400,
+    "state_events": 0,
+    "time_events": 400,
+    "result_points": 2601,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.02113469998585,
+    "samples": 2601,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 27995,
+   "record": {
+    "schema": 1,
+    "record_id": "8644e75c2f377c1687463527301da9f2d7387c6facf93ad91f6fe45e4d39a832",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c79f4fd617f5ef08f9168bc5611e14a462822f77672ce4fd276474545f58ac3a",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AD_DA_conversion_N4",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 27995,
+     "file": "AD_DA_conversion_N4.npz",
+     "format": "npz",
+     "sha256": "e27908d1777f6e63e8cded160585a1b3c2f8c63da1e9ebbac0cdc63ea392d59c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:46:04+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AmplifierWithOpAmpDetailed_SmallSignal",
+   "model": "ModelicaTest.Electrical.Analog.AmplifierWithOpAmpDetailed_SmallSignal",
+   "variables": [
+    "opAmp.q_fp1",
+    "opAmp.v_in",
+    "opAmp.v_source",
+    "opAmp.x",
+    "resistor2.v",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.013,
+    "steps": 227,
+    "function_evaluations": 273,
+    "jacobian_evaluations": 4,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 2501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 12.571029400045518,
+    "samples": 2501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 110305,
+   "record": {
+    "schema": 1,
+    "record_id": "329433c679fb8b6fa9de4f395d42581345b344fae032139c7a0c1e8ab2afa77e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f0f5c81184feae2cf32541c4740036ef7cb58e9dfe5491d8e0a9369ae3fc42a9",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AmplifierWithOpAmpDetailed_SmallSignal",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 110305,
+     "file": "AmplifierWithOpAmpDetailed_SmallSignal.npz",
+     "format": "npz",
+     "sha256": "210773df6576b5035d8549c38e2fb1b512600e0dde7c5e41ec8989f2533814c9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:45:20+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogBasicComponents",
+   "model": "ModelicaTest.Electrical.Analog.AnalogBasicComponents",
+   "variables": [
+    "R_ccc.v",
+    "R_ccv.v",
+    "R_secondary.v",
+    "R_vcc.v",
+    "R_vcv.v",
+    "R_wiper.v",
+    "emf.i",
+    "mass.s",
+    "opAmp.out.v",
+    "time",
+    "variableCapacitor.i",
+    "variableConductor.i",
+    "variableInductor.i"
+   ],
+   "metrics": {
+    "cpu_time": 0.007,
+    "steps": 265,
+    "function_evaluations": 313,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-06,
+    "wall_time": 9.794788600003812,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 38564,
+   "record": {
+    "schema": 1,
+    "record_id": "a420e1f39368e154b6ee3879164d1999265d8635744312785f3614e354f6ce7b",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cb287de4d964ad216263aa42166b31256bd9618c78b28fd3990d8326b16cdfa2",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogBasicComponents",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 38564,
+     "file": "AnalogBasicComponents.npz",
+     "format": "npz",
+     "sha256": "113de40779a76398c974d5cba4cb7ff6a194df3e6c728663e608cae900270c8e"
+    },
+    "run": {
+     "utc": "2026-12-15T17:49:55+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogIdealComponents",
+   "model": "ModelicaTest.Electrical.Analog.AnalogIdealComponents",
+   "variables": [
+    "R_arc.v",
+    "R_cinter1.v",
+    "R_cinter2.v",
+    "R_inter1.v",
+    "R_inter2.v",
+    "R_opening.v",
+    "R_transformer.v",
+    "R_triac.v",
+    "idealOpAmp.p2.v",
+    "idealOpAmp3Pin.out.v",
+    "idealOpAmpLimited.out.v",
+    "idealizedOpAmpLimited.out.v",
+    "idle.i",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.01,
+    "steps": 693,
+    "function_evaluations": 1122,
+    "jacobian_evaluations": 70,
+    "state_events": 40,
+    "time_events": 30,
+    "result_points": 611,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.827425399969798,
+    "samples": 611,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 27810,
+   "record": {
+    "schema": 1,
+    "record_id": "7eb1c14b26a28b214418efb861d06cf0530e3f8c1f3132e93819bbdfecd4f8e6",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c9c1bc033136f366040ad170c60d3fc882260aa6f268d7d8b5ea9df2e3cd1334",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogIdealComponents",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 27810,
+     "file": "AnalogIdealComponents.npz",
+     "format": "npz",
+     "sha256": "442a65f501e2128d770f7cab956ee168e1b32e61963cf7c1fc4155b6f718fabe"
+    },
+    "run": {
+     "utc": "2026-12-15T15:41:07+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogOpAmpLimited",
+   "model": "ModelicaTest.Electrical.Analog.AnalogOpAmpLimited",
+   "variables": [
+    "opAmpFirstOrder.out.v",
+    "opAmpLimited.out.v",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 203,
+    "function_evaluations": 323,
+    "jacobian_evaluations": 16,
+    "state_events": 15,
+    "time_events": 0,
+    "result_points": 531,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 6.497345599986147,
+    "samples": 531,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3577,
+   "record": {
+    "schema": 1,
+    "record_id": "3ac3593a5c25a1fdd4b7ea26d5995a5e9880ad62fc405d33a39b46acaa247403",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "866eb6ae1bae06df11f126bc0344ca416b3358500a62a3f1362ffa0a50b5c6b0",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogOpAmpLimited",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3577,
+     "file": "AnalogOpAmpLimited.npz",
+     "format": "npz",
+     "sha256": "49fecc0dc25b493ee26c2571abc9221fc53652fcb9eec3e1d3a05717fb5badf3"
+    },
+    "run": {
+     "utc": "2026-12-15T15:59:24+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogSemiconductorsAndLines",
+   "model": "ModelicaTest.Electrical.Analog.AnalogSemiconductorsAndLines",
+   "variables": [
+    "C_load.v",
+    "R_diode.v",
+    "R_diode2.v",
+    "R_mOLine1.v",
+    "R_npn.v",
+    "R_oLine.v",
+    "R_pnp.v",
+    "R_tLine.v",
+    "R_tLine1.v",
+    "R_tLine2.v",
+    "R_tLine3.v",
+    "R_thyristor.v",
+    "R_triac.v",
+    "R_uLine.v",
+    "R_zDiode.v",
+    "powerSensor.power",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.273,
+    "steps": 6148,
+    "function_evaluations": 7387,
+    "jacobian_evaluations": 150,
+    "state_events": 55,
+    "time_events": 9,
+    "result_points": 624,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 12.951364899985492,
+    "samples": 624,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 32471,
+   "record": {
+    "schema": 1,
+    "record_id": "b2cc157644da5823fed12d3c25671fb9455e234fff212a40db75601f3b62ef1a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1ab9c96837c42e35c5351a939c1d3030e8abd1d5feafd2ac73ea860a08d072d0",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogSemiconductorsAndLines",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 32471,
+     "file": "AnalogSemiconductorsAndLines.npz",
+     "format": "npz",
+     "sha256": "e625be6ce975f75e039f8b544090855b60d6e8beda616e85fe6b13067fc76983"
+    },
+    "run": {
+     "utc": "2026-12-15T15:41:58+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogSources",
+   "model": "ModelicaTest.Electrical.Analog.AnalogSources",
+   "variables": [
+    "R_cosineCurrent.v",
+    "R_cosineCurrentVF.v",
+    "R_cosineVoltage.v",
+    "R_cosineVoltageVF.v",
+    "R_expSineCurrent.v",
+    "R_expSineVoltage.v",
+    "R_exponentialsCurrent.v",
+    "R_exponentialsVoltage.v",
+    "R_lightningImpulseCurrent.v",
+    "R_lightningImpulseVoltage.v",
+    "R_pulseCurrent.v",
+    "R_pulseVoltage.v",
+    "R_sawToothCurrent.v",
+    "R_sawToothVoltage.v",
+    "R_sineCurrent.v",
+    "R_sineCurrentVF.v",
+    "R_sineVoltageVF.v",
+    "R_stepCurrent.v",
+    "R_supplyN.v",
+    "R_supplyP.v",
+    "R_tableCurrent.v",
+    "R_tableVoltage.v",
+    "R_trapezoidCurrent.v",
+    "R_trapezoidVoltage.v",
+    "time",
+    "variableLoad.i",
+    "variableLoad.v"
+   ],
+   "metrics": {
+    "cpu_time": 0.016,
+    "steps": 153,
+    "function_evaluations": 254,
+    "jacobian_evaluations": 15,
+    "state_events": 1,
+    "time_events": 16,
+    "result_points": 519,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 23.41149560001213,
+    "samples": 519,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 65122,
+   "record": {
+    "schema": 1,
+    "record_id": "aa8415c7a8553c776db68b3faa2aa2034f2fb8a7bf6e6f676c01e5b9efbf5cfd",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7a4c6e94b14bffd7cd7ef753dec448c36a02e617516bfd69f36dcf878f8acbee",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogSources",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 65122,
+     "file": "AnalogSources.npz",
+     "format": "npz",
+     "sha256": "1a615e7941ce3384974478a46b612fa96a81a3aaf62be33afb166c6a27e4fdba"
+    },
+    "run": {
+     "utc": "2026-12-15T15:18:06+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "BrushRampedRheostatAndThermalAmbientDCCE",
+   "model": "ModelicaTest.Electrical.Machines.BrushRampedRheostatAndThermalAmbientDCCE",
+   "variables": [
+    "brush.v[1]",
+    "load.i[1]",
+    "load.i[2]",
+    "qSeries.port.T",
+    "qShunt.port.T",
+    "rheostat.rheostat.R[1]",
+    "thermalAmbient.Q_flowArmature",
+    "thermalAmbient.Q_flowBrush",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.036,
+    "steps": 1544,
+    "function_evaluations": 3353,
+    "jacobian_evaluations": 603,
+    "state_events": 600,
+    "time_events": 2,
+    "result_points": 1703,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.28241030004574,
+    "samples": 1703,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 34490,
+   "record": {
+    "schema": 1,
+    "record_id": "be1f0dec01d89c897fe138049672e601726dfad3b97097603ca89654912192dd",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "b63e358dba37d6a69b1de339570c7309577fa6a1c80d27a6b5812f291ca98348",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.BrushRampedRheostatAndThermalAmbientDCCE",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 34490,
+     "file": "BrushRampedRheostatAndThermalAmbientDCCE.npz",
+     "format": "npz",
+     "sha256": "509d465a3f57eb09beaec5d82c2a5d765ad92bb968f4a34e1cc32dfd349883d5"
+    },
+    "run": {
+     "utc": "2026-12-15T15:58:28+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "CCCV_StackRC_Isc1500",
+   "model": "ModelicaTest.Electrical.Batteries.CCCV_StackRC_Isc1500",
+   "variables": [
+    "energy.y",
+    "stack.cell[1,1].cell.capacitor[1].v",
+    "stack.cell[1,1].cell.limIntegrator.y",
+    "stack.cell[3,2].limIntegrator.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.087,
+    "steps": 189,
+    "function_evaluations": 269,
+    "jacobian_evaluations": 16,
+    "state_events": 14,
+    "time_events": 0,
+    "result_points": 5029,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 7.779610599973239,
+    "samples": 5029,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 148872,
+   "record": {
+    "schema": 1,
+    "record_id": "2ad19a618e9d14f321bb65619c30b9d9a89bea244838ce986d672d362db947c1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a573a0f2debc1a5159b1fd3d8c93c041f720f926b916c2f315a31f991e457006",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Batteries.CCCV_StackRC_Isc1500",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 148872,
+     "file": "CCCV_StackRC_Isc1500.npz",
+     "format": "npz",
+     "sha256": "bb753cb16f90d5fa7f19e76c15d638a255c0f0ebef8055eebf7fbb7923f68168"
+    },
+    "run": {
+     "utc": "2026-12-15T17:51:00+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "CCCV_Stack_Isc1500",
+   "model": "ModelicaTest.Electrical.Batteries.CCCV_Stack_Isc1500",
+   "variables": [
+    "energy.y",
+    "stack.cell[1,1].cell.limIntegrator.y",
+    "stack.cell[3,2].limIntegrator.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.085,
+    "steps": 185,
+    "function_evaluations": 281,
+    "jacobian_evaluations": 14,
+    "state_events": 11,
+    "time_events": 0,
+    "result_points": 5023,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 7.068148000049405,
+    "samples": 5023,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 105190,
+   "record": {
+    "schema": 1,
+    "record_id": "d129a125c7dcf29d482c4a8e1fdc57d83f760bd87b098c3c05ba244eea9f948b",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ba0adb986ccf25d336b85956805a87e58fb19f074dcd83bdb3ca1ea09e595052",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Batteries.CCCV_Stack_Isc1500",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 105190,
+     "file": "CCCV_Stack_Isc1500.npz",
+     "format": "npz",
+     "sha256": "82740ccba4a0efff2cf88d6cd700e3b024837fa621af17d58ef485fb7f253701"
+    },
+    "run": {
+     "utc": "2026-12-15T17:51:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ChopperBuckBoost_DutyCycle_36V",
+   "model": "ModelicaTest.Electrical.PowerConverters.ChopperBuckBoost_DutyCycle_36V",
+   "variables": [
+    "mean_iHV.y",
+    "mean_iLV.y",
+    "mean_vHV.y",
+    "mean_vLV.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 1.2,
+    "steps": 139445,
+    "function_evaluations": 199422,
+    "jacobian_evaluations": 8008,
+    "state_events": 4008,
+    "time_events": 4000,
+    "result_points": 24017,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 11.799003999971319,
+    "samples": 24017,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 175983,
+   "record": {
+    "schema": 1,
+    "record_id": "c0e2a31fcb405f843b93f83298c9e9e1e30d3641cf81018fa7556c9c1daa7616",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "b7045d3562f8db524e34801e25dd893409837b79c5e601e804fc5acf76abf4e9",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.ChopperBuckBoost_DutyCycle_36V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 175983,
+     "file": "ChopperBuckBoost_DutyCycle_36V.npz",
+     "format": "npz",
+     "sha256": "36592e9c5292e8ef320720093f48a24f3a290ce588e2cb3664960e9e82c03df8"
+    },
+    "run": {
+     "utc": "2026-12-15T15:32:06+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ChopperStepDown_R_2kHz",
+   "model": "ModelicaTest.Electrical.PowerConverters.ChopperStepDown_R_2kHz",
+   "variables": [
+    "chopperStepDown.iDC2",
+    "chopperStepDown.vDC2",
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.053,
+    "steps": 3730,
+    "function_evaluations": 6710,
+    "jacobian_evaluations": 349,
+    "state_events": 149,
+    "time_events": 200,
+    "result_points": 10445,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.032498099957593,
+    "samples": 10445,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 170506,
+   "record": {
+    "schema": 1,
+    "record_id": "02fa326be198d02538ca1cf05c3b44c522385ab3e074c71c2782b827e3a1f400",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "376f8f5ad6895fbb1160b3d364eab39f0b3920909bb05ec67d1be4fde5b187cf",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.ChopperStepDown_R_2kHz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 170506,
+     "file": "ChopperStepDown_R_2kHz.npz",
+     "format": "npz",
+     "sha256": "e1d3df0b9df4f85b3381e8627170f043343c2d52c4054d574824650cd96d1f31"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:53+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ChopperStepUp_R_2kHz",
+   "model": "ModelicaTest.Electrical.PowerConverters.ChopperStepUp_R_2kHz",
+   "variables": [
+    "capacitor.v",
+    "inductor.i",
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.059,
+    "steps": 3648,
+    "function_evaluations": 6366,
+    "jacobian_evaluations": 350,
+    "state_events": 150,
+    "time_events": 200,
+    "result_points": 10452,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 13.0080543999793,
+    "samples": 10452,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 189597,
+   "record": {
+    "schema": 1,
+    "record_id": "0fc86efb337d3e04ef019b89a0980fa321769faf10d8b2d4796a2cef63379579",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f9a5ca6c089a49e0e74357e020c40e092cc571a79cd91f66a67137d91e0fc84c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.ChopperStepUp_R_2kHz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 189597,
+     "file": "ChopperStepUp_R_2kHz.npz",
+     "format": "npz",
+     "sha256": "4061b6736c96196c04ff25ff16485982634b7c7eafb9772a6f53f4a5494f9c92"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:43+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ControlledSwitchWithArc_100V",
+   "model": "ModelicaTest.Electrical.Analog.ControlledSwitchWithArc_100V",
+   "variables": [
+    "inductor1.i",
+    "inductor2.i",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.011,
+    "steps": 870,
+    "function_evaluations": 1190,
+    "jacobian_evaluations": 19,
+    "state_events": 12,
+    "time_events": 0,
+    "result_points": 5025,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.957674100005534,
+    "samples": 5025,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 67143,
+   "record": {
+    "schema": 1,
+    "record_id": "9f36577b6dd087fc01a5f3e92d92bef4b2cdb963e6004092a9f04dfb50f9a6ae",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c52f6ce76262c643eb43d86864e3f6a0f75f2e99a0f23e92404fc84c17af053b",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.ControlledSwitchWithArc_100V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 67143,
+     "file": "ControlledSwitchWithArc_100V.npz",
+     "format": "npz",
+     "sha256": "5256ccfc915faf4ddd40861f369fa7db42eb158a14c4073eda333e9cf1403203"
+    },
+    "run": {
+     "utc": "2026-12-15T15:47:27+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DCPM_Drive_FastRamp",
+   "model": "ModelicaTest.Electrical.Machines.DCPM_Drive_FastRamp",
+   "variables": [
+    "coupling.tau",
+    "coupling.w",
+    "multiSensor.i",
+    "multiSensor.v",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.025,
+    "steps": 363,
+    "function_evaluations": 473,
+    "jacobian_evaluations": 10,
+    "state_events": 0,
+    "time_events": 5,
+    "result_points": 4006,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 10.147288499982096,
+    "samples": 4006,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 116886,
+   "record": {
+    "schema": 1,
+    "record_id": "41d3b24213d29b35bb39454c2197c739c388fe81a2071b6d3d9c04746a30cf39",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3ec6f50e9d5807db1f80b964660d89618f1f5b683c3e63867daf4afe369118a4",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.DCPM_Drive_FastRamp",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 116886,
+     "file": "DCPM_Drive_FastRamp.npz",
+     "format": "npz",
+     "sha256": "95cc3f8d680d92bfe86149d30200b08059bd7f8cc94e04b139dc6f90a08e669c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:54:47+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DC_CompareCharacteristics_80V",
+   "model": "ModelicaTest.Electrical.Machines.DC_CompareCharacteristics_80V",
+   "variables": [
+    "dcee.ia",
+    "dcee.tauElectrical",
+    "dcpm.ia",
+    "dcpm.tauElectrical",
+    "dcse.ia",
+    "dcse.tauElectrical",
+    "loadInertia1.w",
+    "loadInertia2.w",
+    "loadInertia3.w",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.02,
+    "steps": 114,
+    "function_evaluations": 159,
+    "jacobian_evaluations": 4,
+    "state_events": 1,
+    "time_events": 2,
+    "result_points": 5007,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 7.950458800012711,
+    "samples": 5007,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 331724,
+   "record": {
+    "schema": 1,
+    "record_id": "ff8d1add05c24c6eecf6979fba676cf58dfcddafd5f5950acefeb4c7720d597c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c5257df6a2e21340892b70ea4f03946feba96ac8fd3444068d99242c21d600d8",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.DC_CompareCharacteristics_80V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 331724,
+     "file": "DC_CompareCharacteristics_80V.npz",
+     "format": "npz",
+     "sha256": "6fdec97f39f5d8d975913ce10610ad076affb4d9b8efacd5a694d3e8be7bb4ed"
+    },
+    "run": {
+     "utc": "2026-12-15T17:51:17+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DFFREGL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DFFREGL_Delays",
+   "variables": [
+    "dFFREGL.dataOut[1]",
+    "dFFREGL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.009,
+    "steps": 44,
+    "function_evaluations": 74,
+    "jacobian_evaluations": 10,
+    "state_events": 0,
+    "time_events": 10,
+    "result_points": 2011,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.678354000032414,
+    "samples": 2011,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4580,
+   "record": {
+    "schema": 1,
+    "record_id": "440709120ad61fb0195e74dc6c3d6ae22e862392fee10df4643b0d5bfd9d9992",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "711fa1d08284cd0e73a08cbd4957a7dc06a5d1303ca0ecddd9feb505f61f3ffc",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DFFREGL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4580,
+     "file": "DFFREGL_Delays.npz",
+     "format": "npz",
+     "sha256": "9a2341c6c457ae9360cbf7567170de786f6f15478282da927ec87f9e9becf93b"
+    },
+    "run": {
+     "utc": "2026-12-15T15:49:01+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DFFREGSRL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DFFREGSRL_Delays",
+   "variables": [
+    "dFFREGSRL.dataOut[1]",
+    "dFFREGSRL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.006,
+    "steps": 34,
+    "function_evaluations": 55,
+    "jacobian_evaluations": 7,
+    "state_events": 0,
+    "time_events": 7,
+    "result_points": 2014,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.643428999988828,
+    "samples": 2014,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5979,
+   "record": {
+    "schema": 1,
+    "record_id": "cbc3fd833007fcc1bf7629660793815cd5de1e720e99948ddf2e98ab0d3cc129",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8872d9d9fc6c0ede63ae39de27d24845629be9eaaf3ab88bb3118fba524d8bdb",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DFFREGSRL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5979,
+     "file": "DFFREGSRL_Delays.npz",
+     "format": "npz",
+     "sha256": "e3b01218f2e789d227eaf09481cce7960c54b4a8383cadeff976e5e1f15acc12"
+    },
+    "run": {
+     "utc": "2026-12-15T15:49:55+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DLATREGL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DLATREGL_Delays",
+   "variables": [
+    "dLATREGL.dataOut[1]",
+    "dLATREGL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.009,
+    "steps": 40,
+    "function_evaluations": 67,
+    "jacobian_evaluations": 9,
+    "state_events": 0,
+    "time_events": 10,
+    "result_points": 2011,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.116914800019003,
+    "samples": 2011,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4592,
+   "record": {
+    "schema": 1,
+    "record_id": "34469f230022d97629bfb60e8d2aa6a4b99469a7fec6761b1d0cc20925c942cd",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "65c2353fe9e34769c1c2dfe36cc8d4bd7faa1aee4a3a09fd06df629b3f04ca68",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DLATREGL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4592,
+     "file": "DLATREGL_Delays.npz",
+     "format": "npz",
+     "sha256": "4a04da879c88df6754b1d7dc1afce9297338c28b2d6af4ebe1e85ab492b4bf5d"
+    },
+    "run": {
+     "utc": "2026-12-15T15:49:27+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DLATREGSRL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DLATREGSRL_Delays",
+   "variables": [
+    "dLATREGSRL.dataOut[1]",
+    "dLATREGSRL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.012,
+    "steps": 49,
+    "function_evaluations": 82,
+    "jacobian_evaluations": 11,
+    "state_events": 0,
+    "time_events": 13,
+    "result_points": 2014,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.80659029999515,
+    "samples": 2014,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4624,
+   "record": {
+    "schema": 1,
+    "record_id": "54454b472b0d488ab9b27e028a617b83d3be237e866c55b4f23cd81c0f54a4ee",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "bbeaaa311f821861861b16173ddfcc04d4bdc0133358f6514f303286f881fe9c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DLATREGSRL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4624,
+     "file": "DLATREGSRL_Delays.npz",
+     "format": "npz",
+     "sha256": "5ecbfdcdcd78c5d62214bf39d1a673387deca15daaa9ebc76e0af435a71dd375"
+    },
+    "run": {
+     "utc": "2026-12-15T15:50:21+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DigitalGatesConvertersAndMemory",
+   "model": "ModelicaTest.Electrical.Digital.DigitalGatesConvertersAndMemory",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  },
+  {
+   "name": "DiodeBridge2Pulse_60Hz",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeBridge2Pulse_60Hz",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.005,
+    "steps": 529,
+    "function_evaluations": 759,
+    "jacobian_evaluations": 25,
+    "state_events": 12,
+    "time_events": 12,
+    "result_points": 546,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.858005899994168,
+    "samples": 546,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5798,
+   "record": {
+    "schema": 1,
+    "record_id": "f4e8133499d966caff76902d28c7ed6abfa2d08e494536b8b5d6c462d8c2d6cf",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0cef822935871d81de5634bd1d0da802cd22937a66628abcf600adfc2268a640",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeBridge2Pulse_60Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5798,
+     "file": "DiodeBridge2Pulse_60Hz.npz",
+     "format": "npz",
+     "sha256": "12cc693eaf9f6f73e97b0e3512b013c742dc4531c1f575a788fc622bb76d28f7"
+    },
+    "run": {
+     "utc": "2026-12-15T15:56:03+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeCenterTap2Pulse_60Hz",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2Pulse_60Hz",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 529,
+    "function_evaluations": 759,
+    "jacobian_evaluations": 25,
+    "state_events": 12,
+    "time_events": 12,
+    "result_points": 546,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.946333699976094,
+    "samples": 546,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5713,
+   "record": {
+    "schema": 1,
+    "record_id": "96b69f3e743efb944621bb85956274fcb84f345f6f3b2a889c0f2dcfd60dae52",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "be8c6c28beda0ca9048ec82c31f81306dae509c919ae149f960f668f717156fc",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2Pulse_60Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5713,
+     "file": "DiodeCenterTap2Pulse_60Hz.npz",
+     "format": "npz",
+     "sha256": "f356593bee28e13ec52356d52dc9d68b2844f0353d87b1f1b1e07004f3683fee"
+    },
+    "run": {
+     "utc": "2026-12-15T15:56:26+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeCenterTap2mPulse_5Phase",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2mPulse_5Phase",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.018,
+    "steps": 1154,
+    "function_evaluations": 1947,
+    "jacobian_evaluations": 158,
+    "state_events": 108,
+    "time_events": 50,
+    "result_points": 767,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.578658699989319,
+    "samples": 767,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6845,
+   "record": {
+    "schema": 1,
+    "record_id": "d67ccbae64a0ac138faf6b491f8f15eeb6430f64b850186fa7c3744da1fa2a1c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cfdc18df938d8dc927b21c20a59a4d0f796f5e7ab75328cb11ad2a6721b57fa4",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2mPulse_5Phase",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6845,
+     "file": "DiodeCenterTap2mPulse_5Phase.npz",
+     "format": "npz",
+     "sha256": "7e54ae9e5f5502c184b2c3cc563189e384b36c7bec40bf71fc10f6964e790d62"
+    },
+    "run": {
+     "utc": "2026-12-15T15:57:13+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeCenterTapmPulse_5Phase",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTapmPulse_5Phase",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.011,
+    "steps": 831,
+    "function_evaluations": 1476,
+    "jacobian_evaluations": 74,
+    "state_events": 49,
+    "time_events": 25,
+    "result_points": 624,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.864481199998409,
+    "samples": 624,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4143,
+   "record": {
+    "schema": 1,
+    "record_id": "05dcded08316102c6807d373a93f2e3886f842ef8504debd7b21687718665dda",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0314976998b4b0be2250c360d0eac67e9e9f2920be8a8854617be4355830fa4c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTapmPulse_5Phase",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4143,
+     "file": "DiodeCenterTapmPulse_5Phase.npz",
+     "format": "npz",
+     "sha256": "a900f8399225a629c9ce7e9008e4fa64d5357a50f06d9f624502a8f059893ac4"
+    },
+    "run": {
+     "utc": "2026-12-15T15:56:50+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FourInverters_4V",
+   "model": "ModelicaTest.Electrical.Spice3.FourInverters_4V",
+   "variables": [
+    "mp1.S.v",
+    "mp2.S.v",
+    "mp3.S.v",
+    "mp4.S.v",
+    "time",
+    "v.p.v"
+   ],
+   "metrics": {
+    "cpu_time": 0.03,
+    "steps": 227,
+    "function_evaluations": 308,
+    "jacobian_evaluations": 6,
+    "state_events": 0,
+    "time_events": 3,
+    "result_points": 2004,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 8.715369200042915,
+    "samples": 2004,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 65719,
+   "record": {
+    "schema": 1,
+    "record_id": "8174a1bd118cda441704663b22c943b7af05b8012fd525d48871cc0a5cfab099",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d02666ed2207726ed18bff7da37ebfdadc08bb0b8c8ccf96aec2f6581be6f613",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.FourInverters_4V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 65719,
+     "file": "FourInverters_4V.npz",
+     "format": "npz",
+     "sha256": "7e2d471622f7e74d515c2110e64fabbeeedab8c155f6622e907e8cf3d940e07c"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:46+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FullAdder_SlowClock",
+   "model": "ModelicaTest.Electrical.Digital.FullAdder_SlowClock",
+   "variables": [
+    "c_out.y[1]",
+    "s.y[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.014,
+    "steps": 51,
+    "function_evaluations": 84,
+    "jacobian_evaluations": 11,
+    "state_events": 5,
+    "time_events": 18,
+    "result_points": 2037,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.277527300000656,
+    "samples": 2037,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5445,
+   "record": {
+    "schema": 1,
+    "record_id": "b33811f688a32c43f721a00da62814973463664ec9a632f9eba8c9ffb076989b",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "e28e091c3650aecda109d01c2cc1b00eba0aa755ca389dea86e8f2287dce193b",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.FullAdder_SlowClock",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5445,
+     "file": "FullAdder_SlowClock.npz",
+     "format": "npz",
+     "sha256": "8088b485db2286c4034528233bd978bdadb4df8de6a34b03dad604b646d703b3"
+    },
+    "run": {
+     "utc": "2026-12-15T15:48:31+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "GenerationOfFMUs_5Hz",
+   "model": "ModelicaTest.Electrical.Analog.GenerationOfFMUs_5Hz",
+   "variables": [
+    "capacitor2a.v",
+    "capacitor2b.v",
+    "directInductor3.inductor.i",
+    "inductor4a.i",
+    "inductor4b.i",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 222,
+    "function_evaluations": 270,
+    "jacobian_evaluations": 4,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 11.741539000009652,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 41604,
+   "record": {
+    "schema": 1,
+    "record_id": "2e8e6850978a9201e62059eebf1415548dc818dff879c1854fd230b144979779",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8666ba9791875d65fb3b1e40e8f587b4d5492d393b94a2a2ab61e346fa48bbfb",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.GenerationOfFMUs_5Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 41604,
+     "file": "GenerationOfFMUs_5Hz.npz",
+     "format": "npz",
+     "sha256": "90ac82f2664840b173ade1668a2580e3bd48c638ad66c89a1c1bd1009eeb9458"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:37+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "HalfControlledBridge2Pulse_Alpha60",
+   "model": "ModelicaTest.Electrical.PowerConverters.HalfControlledBridge2Pulse_Alpha60",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.006,
+    "steps": 353,
+    "function_evaluations": 509,
+    "jacobian_evaluations": 29,
+    "state_events": 18,
+    "time_events": 10,
+    "result_points": 548,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 20.23074019997148,
+    "samples": 548,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5497,
+   "record": {
+    "schema": 1,
+    "record_id": "ddff59a0d490d0977994cdbaa241c03695218dc92f18746ecc566f473f765444",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "98780c661be272e8141b01acc2002cf4b6657574a9ad643c17a51f27897a4641",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.HalfControlledBridge2Pulse_Alpha60",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5497,
+     "file": "HalfControlledBridge2Pulse_Alpha60.npz",
+     "format": "npz",
+     "sha256": "487e6eb4ee580275829a7ba9c93fbd83507bbf598de9108e4d6e89c9f61077b0"
+    },
+    "run": {
+     "utc": "2026-12-15T15:31:22+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "INV3S_Delays",
+   "model": "ModelicaTest.Electrical.Digital.INV3S_Delays",
+   "variables": [
+    "iNV3S.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 26,
+    "function_evaluations": 41,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 6,
+    "result_points": 2011,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.465853600006085,
+    "samples": 2011,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6256,
+   "record": {
+    "schema": 1,
+    "record_id": "8128a6336f3123749c8767d2262ba3ae949863a8a63ed6b33bd31b7bea9d25ce",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "4718ce62a2fbc527ab7ac2b30b025f93add7131e8b35e1c56de627c9bf24ca1b",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.INV3S_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6256,
+     "file": "INV3S_Delays.npz",
+     "format": "npz",
+     "sha256": "c0c2d041f525c1fa7e90a2822b2ca7183b2272fb05bc2b95c214451b66068287"
+    },
+    "run": {
+     "utc": "2026-12-15T15:51:46+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MUX2x1_Delays",
+   "model": "ModelicaTest.Electrical.Digital.MUX2x1_Delays",
+   "variables": [
+    "Mux2x1.out",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 38,
+    "function_evaluations": 62,
+    "jacobian_evaluations": 8,
+    "state_events": 0,
+    "time_events": 9,
+    "result_points": 2016,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.609933500003535,
+    "samples": 2016,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5672,
+   "record": {
+    "schema": 1,
+    "record_id": "4acabba818e87b8fc82b5065b2f91dca1cb3572c7a2b7d63d644818eda6b2bc1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d7c36db14b50ad00b42a22a50dd92c68b54ed5d91b60b90e9d4b929f14db7178",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.MUX2x1_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5672,
+     "file": "MUX2x1_Delays.npz",
+     "format": "npz",
+     "sha256": "a17b2c239251b38c01aa964cec616bc40c047a556157cabeeaa4dd27bb114a7b"
+    },
+    "run": {
+     "utc": "2026-12-15T15:52:06+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MultipleResonance_k08",
+   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.MultipleResonance_k08",
+   "variables": [
+    "currentSensor.abs_i",
+    "currentSensor.arg_i",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.09,
+    "steps": 27,
+    "function_evaluations": 37,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 2002,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 14.960680000018328,
+    "samples": 2002,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 34049,
+   "record": {
+    "schema": 1,
+    "record_id": "8ca54ca74561f6a42b7769b77d0776a7c9954d49d4f48de591724259d3668db4",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7b6161c27b16b3b955708cd681f5204dfb1ffb7fcaa86a5452d3f1cf455cf1d1",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.MultipleResonance_k08",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 34049,
+     "file": "MultipleResonance_k08.npz",
+     "format": "npz",
+     "sha256": "efdc45947535f072b322188007596fb411cb8f7e4665421a2d746182e56fac0e"
+    },
+    "run": {
+     "utc": "2026-12-15T15:32:55+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MutualInductor",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.MutualInductor",
+   "variables": [
+    "load.v[3].im",
+    "mutualInductor.i[1].im",
+    "mutualInductor.i[1].re",
+    "mutualInductor.i[2].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 8,
+    "function_evaluations": 11,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 11.507654900022317,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 2978,
+   "record": {
+    "schema": 1,
+    "record_id": "c27372142602d1bc53973ce22bb988a58a677add672b2ae68b6a8d25757cff8d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ba3b1caaaea261999ce4d79c31fe26a04a5156e290caad8906ec56dde1645266",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.MutualInductor",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 2978,
+     "file": "MutualInductor.npz",
+     "format": "npz",
+     "sha256": "cca305a479eae70563384200c343ca458ca9c190f69a477515c854dbd897e45b"
+    },
+    "run": {
+     "utc": "2026-12-15T15:59:55+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "NRXFER_Delays",
+   "model": "ModelicaTest.Electrical.Digital.NRXFER_Delays",
+   "variables": [
+    "nRXFERGATE.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 26,
+    "function_evaluations": 41,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 6,
+    "result_points": 2012,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.024011100002099,
+    "samples": 2012,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6272,
+   "record": {
+    "schema": 1,
+    "record_id": "1baa20e196e2bf29a79e1fa107ebab9a9432f69c990967524bf0a4cb6ad07667",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "352668095b537ff646c5ff74b00a03162b884266123efbdbd3c213002dac754f",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.NRXFER_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6272,
+     "file": "NRXFER_Delays.npz",
+     "format": "npz",
+     "sha256": "a4b9ab1ea090250273406af4a3198f891849c1cdb4976b15f47f5598b43426a7"
+    },
+    "run": {
+     "utc": "2026-12-15T15:51:25+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "NXFER_Delays",
+   "model": "ModelicaTest.Electrical.Digital.NXFER_Delays",
+   "variables": [
+    "nXFERGATE.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 26,
+    "function_evaluations": 41,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 6,
+    "result_points": 2012,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.440879500005394,
+    "samples": 2012,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6270,
+   "record": {
+    "schema": 1,
+    "record_id": "ee77e72a3405f724d92104e6f325c776bf7a29f33c4c162abd27560615d09908",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1822e40bcdfa412c89d91381c8c649fd38d3f4b349c836129cb00bdea173e8e4",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.NXFER_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6270,
+     "file": "NXFER_Delays.npz",
+     "format": "npz",
+     "sha256": "dc7a044a067135bdd5d47a878634e1f590ffd5218f5ec4210ad11e336bf0201a"
+    },
+    "run": {
+     "utc": "2026-12-15T15:51:05+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "PolyphaseBasicSourcesAndSensors",
+   "model": "ModelicaTest.Electrical.Polyphase.PolyphaseBasicSourcesAndSensors",
+   "variables": [
+    "R_6.i[1]",
+    "R_6.i[5]",
+    "R_cc.v[2]",
+    "R_cosc.v[1]",
+    "R_cv.v[3]",
+    "R_i1.i[1]",
+    "R_i2.i[1]",
+    "R_itr.i[1]",
+    "R_pin.v",
+    "R_sc.v[1]",
+    "R_tr.i[1]",
+    "aron.power",
+    "backTransformation[2,1].re",
+    "capacitor.i[1]",
+    "reactive.reactivePower",
+    "saturating.i[1]",
+    "time",
+    "varC.i[1]",
+    "varG.i[1]",
+    "varL.i[1]",
+    "varR.i[1]"
+   ],
+   "metrics": {
+    "cpu_time": 0.014,
+    "steps": 350,
+    "function_evaluations": 423,
+    "jacobian_evaluations": 9,
+    "state_events": 0,
+    "time_events": 5,
+    "result_points": 506,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 15.973918400006369,
+    "samples": 506,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 41786,
+   "record": {
+    "schema": 1,
+    "record_id": "e1ad234ff18ff7fe2d211fe05bad1c75723d8b4dddea68cb1ee2f5c704205f8f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "2976aa9fb6dad96bbf32338d3e8ab3345bf7cbf89c80c7f6cadc7a9516a83a19",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Polyphase.PolyphaseBasicSourcesAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 41786,
+     "file": "PolyphaseBasicSourcesAndSensors.npz",
+     "format": "npz",
+     "sha256": "57c38046190588c8ddfa6a2f663365b848804dbc64316cac355b038e25f83d4f"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:25+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersDd",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDd",
+   "variables": [
+    "loadDd00.i[2].re",
+    "loadDd00.v[1].im",
+    "loadDd00.v[1].re",
+    "loadDd02.v[1].im",
+    "loadDd02.v[1].re",
+    "loadDd04.v[1].im",
+    "loadDd04.v[1].re",
+    "loadDd06.v[1].im",
+    "loadDd06.v[1].re",
+    "loadDd08.v[1].im",
+    "loadDd08.v[1].re",
+    "loadDd10.v[1].im",
+    "loadDd10.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.129,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 101,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 25.920736900006887,
+    "samples": 101,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3596,
+   "record": {
+    "schema": 1,
+    "record_id": "fc7b589bfc8fe597695ee245a4424a194457d2c07ce5125776099e8818df0971",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "05856732268228ab77f5fa2114af2d01ceec1eeb5a7f2c3c6945a46ad2795c10",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3596,
+     "file": "QuasiStaticTransformersDd.npz",
+     "format": "npz",
+     "sha256": "432b3c7b401c9bb33069607b32905802c442007193eb272bb4c49849c0c0485a"
+    },
+    "run": {
+     "utc": "2026-12-15T15:36:34+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersDy",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDy",
+   "variables": [
+    "loadDy01.i[2].re",
+    "loadDy01.v[1].im",
+    "loadDy01.v[1].re",
+    "loadDy03.v[1].im",
+    "loadDy03.v[1].re",
+    "loadDy05.v[1].im",
+    "loadDy05.v[1].re",
+    "loadDy07.v[1].im",
+    "loadDy07.v[1].re",
+    "loadDy09.v[1].im",
+    "loadDy09.v[1].re",
+    "loadDy11.v[1].im",
+    "loadDy11.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.023,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 101,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 18.9234953999985,
+    "samples": 101,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3596,
+   "record": {
+    "schema": 1,
+    "record_id": "2769623cce3e77ba36774a973cf99323cade7e84f0581baddcc60a643aee7555",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0ab3335b0fe53137707db00a842ba3564d1cc8a1592c5c5a8eda879c83860cf8",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3596,
+     "file": "QuasiStaticTransformersDy.npz",
+     "format": "npz",
+     "sha256": "a55f232e99eff62f9a8e1e18929309a5f2dc07d909202844313441541209266c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:36:59+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersDz",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDz",
+   "variables": [
+    "loadDz00.i[2].re",
+    "loadDz00.v[1].im",
+    "loadDz00.v[1].re",
+    "loadDz02.v[1].im",
+    "loadDz02.v[1].re",
+    "loadDz04.v[1].im",
+    "loadDz04.v[1].re",
+    "loadDz06.v[1].im",
+    "loadDz06.v[1].re",
+    "loadDz08.v[1].im",
+    "loadDz08.v[1].re",
+    "loadDz10.v[1].im",
+    "loadDz10.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.221,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 101,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 20.337486699980218,
+    "samples": 101,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3596,
+   "record": {
+    "schema": 1,
+    "record_id": "02af11a1ae438eedac6cc56ce2e034b3c8dade898b59e647370d690a1327327e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ef77e5b2c36e7f45b0bc247ca1b93d2a78f4a2a309d4fe8bf176473d8f5234d6",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3596,
+     "file": "QuasiStaticTransformersDz.npz",
+     "format": "npz",
+     "sha256": "baaa5c7ac4953aa1488dc578f1a541a6abc5e185883114aa45eb6ad1b7f241cb"
+    },
+    "run": {
+     "utc": "2026-12-15T15:37:22+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersYd",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYd",
+   "variables": [
+    "loadYd01.i[2].re",
+    "loadYd01.v[1].im",
+    "loadYd01.v[1].re",
+    "loadYd03.v[1].im",
+    "loadYd03.v[1].re",
+    "loadYd05.v[1].im",
+    "loadYd05.v[1].re",
+    "loadYd07.v[1].im",
+    "loadYd07.v[1].re",
+    "loadYd09.v[1].im",
+    "loadYd09.v[1].re",
+    "loadYd11.v[1].im",
+    "loadYd11.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.036,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 101,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 14.194626600015908,
+    "samples": 101,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3594,
+   "record": {
+    "schema": 1,
+    "record_id": "68f15ac22a9bbaaebcd67d6fa9d174e65c68235e00c214760dd26a9dc52cafd2",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ba876c6b7835590ca4346cb7f6a2c0f3e64b9d433efbadcc2834c5a073eeee4c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3594,
+     "file": "QuasiStaticTransformersYd.npz",
+     "format": "npz",
+     "sha256": "5bb4a85da331be387bae6165ed570edf44fccad3f183eae1ee8f38cb1aa8a673"
+    },
+    "run": {
+     "utc": "2026-12-15T15:37:38+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersYy",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYy",
+   "variables": [
+    "loadYy00.i[2].re",
+    "loadYy00.v[1].im",
+    "loadYy00.v[1].re",
+    "loadYy02.v[1].im",
+    "loadYy02.v[1].re",
+    "loadYy04.v[1].im",
+    "loadYy04.v[1].re",
+    "loadYy06.v[1].im",
+    "loadYy06.v[1].re",
+    "loadYy08.v[1].im",
+    "loadYy08.v[1].re",
+    "loadYy10.v[1].im",
+    "loadYy10.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.027,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 101,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 15.135081299988087,
+    "samples": 101,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3595,
+   "record": {
+    "schema": 1,
+    "record_id": "73e49b25cab6398d0039d89d6cb701eaec9bc2c58c60fb800899cbd63d258f6f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "eb90c1969ea418db8a2aa99be1a5ccd4eaf40340a5a7b89757c30556a19dcf76",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3595,
+     "file": "QuasiStaticTransformersYy.npz",
+     "format": "npz",
+     "sha256": "d7bf34e53bb5d92e478c89f08c2ba777787924ca41278d042e4936b2e3d5cf0c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:37:55+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersYz",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYz",
+   "variables": [
+    "loadYz01.i[2].re",
+    "loadYz01.v[1].im",
+    "loadYz01.v[1].re",
+    "loadYz03.v[1].im",
+    "loadYz03.v[1].re",
+    "loadYz05.v[1].im",
+    "loadYz05.v[1].re",
+    "loadYz07.v[1].im",
+    "loadYz07.v[1].re",
+    "loadYz09.v[1].im",
+    "loadYz09.v[1].re",
+    "loadYz11.v[1].im",
+    "loadYz11.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.067,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 101,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 18.081486999988556,
+    "samples": 101,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3595,
+   "record": {
+    "schema": 1,
+    "record_id": "79313f7650d570c56f45c8411eddfe42a672b3d8bf4ef419ec4ee708998198d0",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a8b9c3267791169659e94c4ead7ad4bb730632946307c9490f5ae984de769ea9",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3595,
+     "file": "QuasiStaticTransformersYz.npz",
+     "format": "npz",
+     "sha256": "14d2d37741cc13e0d35c080f18cd632a264f500420fb106378d9e6e2fd92823b"
+    },
+    "run": {
+     "utc": "2026-12-15T15:38:16+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "RAM_Delays",
+   "model": "ModelicaTest.Electrical.Digital.RAM_Delays",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  },
+  {
+   "name": "Rectifier_230V",
+   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Rectifier_230V",
+   "variables": [
+    "iAC.mean1.y",
+    "iAC.mean2.y",
+    "iDC2.mean.y",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.223,
+    "steps": 6521,
+    "function_evaluations": 8360,
+    "jacobian_evaluations": 168,
+    "state_events": 100,
+    "time_events": 50,
+    "result_points": 2227,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-06,
+    "wall_time": 13.914007399987895,
+    "samples": 2227,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 8052,
+   "record": {
+    "schema": 1,
+    "record_id": "336a21d11b9394f765ac366834acbec0bc60319356f72c4dd3ad1867f5eca925",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "050fb05872d378bf600c7eb462ff1a28b19380732a4e0825eda3eaa2a8baa974",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 1.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Rectifier_230V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 8052,
+     "file": "Rectifier_230V.npz",
+     "format": "npz",
+     "sha256": "9519c26cbce26c0301f7df4c1f8a607e4656653af13a5f75cb888ce57134abc4"
+    },
+    "run": {
+     "utc": "2026-12-15T15:32:24+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ReferenceSourceAndSensors",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.ReferenceSourceAndSensors",
+   "variables": [
+    "frequencySensor.f",
+    "frequencySensor1.f",
+    "inductor.i[1].im",
+    "inductor.i[1].re",
+    "load.v[2].re",
+    "load2.v[1].im",
+    "load2.v[1].re",
+    "referenceSensor.gamma",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.007,
+    "steps": 8,
+    "function_evaluations": 11,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.919489800056908,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6539,
+   "record": {
+    "schema": 1,
+    "record_id": "bb2798c6125a4bde683aba44adbe64094dff6b45e46c0c57e2a55a7a705e733c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "5bfd2fdd9ca8409bfcbe65337f2d72695b003759ca3e74af945698f7228c815a",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.ReferenceSourceAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6539,
+     "file": "ReferenceSourceAndSensors.npz",
+     "format": "npz",
+     "sha256": "102fff77449a7d9f22de2e6a7e45670ebdd54219dc5b998c56c4af95925469d9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:58:06+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMPM_NoLoad_FastRamp",
+   "model": "ModelicaTest.Electrical.Machines.SMPM_NoLoad_FastRamp",
+   "variables": [
+    "hallSensor.y",
+    "time",
+    "toSpacePhasor.y[1]",
+    "toSpacePhasor.y[2]"
+   ],
+   "metrics": {
+    "cpu_time": 0.021,
+    "steps": 86,
+    "function_evaluations": 141,
+    "jacobian_evaluations": 17,
+    "state_events": 14,
+    "time_events": 2,
+    "result_points": 3231,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 9.393333800020628,
+    "samples": 3231,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 55060,
+   "record": {
+    "schema": 1,
+    "record_id": "a46d32b188eb28b6b59054c63cf5834c58c6db79a820c5d78e79783f42fb3eda",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9a093171282908eed5b4f0682f4d1c8ba651e6369ece69f664bfc5aac59ff664",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SMPM_NoLoad_FastRamp",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 55060,
+     "file": "SMPM_NoLoad_FastRamp.npz",
+     "format": "npz",
+     "sha256": "6b6d5e7a18f665d432c586ad4d3a81987a4f3da7d251eda7bb58fd91ae97c29c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:55:39+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMPM_VoltageSource_HalfLoad",
+   "model": "ModelicaTest.Electrical.Machines.SMPM_VoltageSource_HalfLoad",
+   "variables": [
+    "inertiaLoad.w",
+    "smpm.idq_sr[1]",
+    "smpm.idq_sr[2]",
+    "smpm.is[1]",
+    "smpm.is[2]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.027,
+    "steps": 428,
+    "function_evaluations": 559,
+    "jacobian_evaluations": 8,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 4001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-07,
+    "wall_time": 6.57204629998887,
+    "samples": 4001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 146065,
+   "record": {
+    "schema": 1,
+    "record_id": "c093b7f135666c304b6d40d7428bbd174edc9378a8fe2a2869807d85302fe3bd",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "bbf5a169073fb0ebd5286f53f1138ffe604cec59f7eb291b4ce507c5d4b34b59",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SMPM_VoltageSource_HalfLoad",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 146065,
+     "file": "SMPM_VoltageSource_HalfLoad.npz",
+     "format": "npz",
+     "sha256": "93bddd37ed7f3bfb653bee871a9461e2eacbe00b5a42062f97172ebe20f5dff1"
+    },
+    "run": {
+     "utc": "2026-12-15T17:51:25+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SM_ElectricalExcitedDataRecord",
+   "model": "ModelicaTest.Electrical.Machines.SM_ElectricalExcitedDataRecord",
+   "variables": [
+    "load.v[1]",
+    "smee.ie",
+    "smee.is[1]",
+    "smee.is[2]",
+    "smee.tauElectrical",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.006,
+    "steps": 105,
+    "function_evaluations": 127,
+    "jacobian_evaluations": 2,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.27670719998423,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 22229,
+   "record": {
+    "schema": 1,
+    "record_id": "e68f18c3d53913f2b3000546168a452d13a0bb2e0a6859d62d3a8b808ac857ff",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "408d199f7863b61ceddb4cdb1e2109630d4a350e31542a477a4a2e880bb8de4a",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SM_ElectricalExcitedDataRecord",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 22229,
+     "file": "SM_ElectricalExcitedDataRecord.npz",
+     "format": "npz",
+     "sha256": "5cf583774b6ebbf2d5ce62c80efe758301531d3b1308405cf2fc6dda936df004"
+    },
+    "run": {
+     "utc": "2026-12-15T15:58:49+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ShowImpedance_Qnom7200",
+   "model": "ModelicaTest.Electrical.Batteries.ShowImpedance_Qnom7200",
+   "variables": [
+    "impedance.z.im",
+    "impedance.z.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.011,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 5002,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.902255599969067,
+    "samples": 5002,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 82887,
+   "record": {
+    "schema": 1,
+    "record_id": "aa7bd3ed094dda424dafbdad2025b80f921a8fa9236b35192f643037007c8001",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "32f57bf0538a40b51514c7d53d98e165ab67e64dd6b798ba765a19970df45ea0",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Batteries.ShowImpedance_Qnom7200",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 82887,
+     "file": "ShowImpedance_Qnom7200.npz",
+     "format": "npz",
+     "sha256": "f7192d918ec152f5faf69f7f7b2d75995554f8a618914528501b5d786ca8e533"
+    },
+    "run": {
+     "utc": "2026-12-15T15:53:54+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SpacePhasorAndSymmetricalComponentsBlocks",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.SpacePhasorAndSymmetricalComponentsBlocks",
+   "variables": [
+    "fromSpacePhasor.y[1].re",
+    "fromSpacePhasor.y[2].im",
+    "fromSpacePhasor2.y[2].re",
+    "fromSymmetricalComponents.y[2].re",
+    "fromSymmetricalComponents.y[3].im",
+    "symmetricalComponents.y[2].im",
+    "symmetricalComponents.y[2].re",
+    "time",
+    "toSpacePhasor.y[1]",
+    "toSpacePhasor.y[2]"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 11.589011900010519,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 22537,
+   "record": {
+    "schema": 1,
+    "record_id": "209385ddc1de39b4158225df291f5245cd7893ccae54210657376d1392a889f3",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7c1b327ca391b319257ac802484891b94312846d3397f10130048981dde4ee96",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.SpacePhasorAndSymmetricalComponentsBlocks",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 22537,
+     "file": "SpacePhasorAndSymmetricalComponentsBlocks.npz",
+     "format": "npz",
+     "sha256": "492108475f59ae0a38411d563e5bd333e9cf72fb97a8f93df83cd2073e7392ec"
+    },
+    "run": {
+     "utc": "2026-12-15T15:57:44+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SpacePhasorsBlocksComponentsAndFunctions",
+   "model": "ModelicaTest.Electrical.Machines.SpacePhasorsBlocksComponentsAndFunctions",
+   "variables": [
+    "fp[1]",
+    "fp[2]",
+    "fromPolar.y[1]",
+    "fromPolar.y[2]",
+    "fsp[1]",
+    "fsp[3]",
+    "load.i[1]",
+    "load.i[2]",
+    "qrms",
+    "quasiRMS.y",
+    "rot[1]",
+    "rot[2]",
+    "rotator.spacePhasor_b.v_[1]",
+    "rotator.spacePhasor_b.v_[2]",
+    "time",
+    "tp"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 10.548604399955366,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 45523,
+   "record": {
+    "schema": 1,
+    "record_id": "dcdcdc1eea86bd5c9c00759615c32c4e026f9dd7cfbabc076eb00f3349de2874",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6088215f5807f27c2bf5fac7ae13b4c00070b041df4deaa5656234f47d303e53",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SpacePhasorsBlocksComponentsAndFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 45523,
+     "file": "SpacePhasorsBlocksComponentsAndFunctions.npz",
+     "format": "npz",
+     "sha256": "f7c2fb3c295be4864eeef3a80bb303ffeb8d9708e5290a43757449a2cdf639f5"
+    },
+    "run": {
+     "utc": "2026-12-15T15:38:27+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Spice3Modelcards",
+   "model": "ModelicaTest.Electrical.Spice3.Spice3Modelcards",
+   "variables": [
+    "cl.v",
+    "cs.v",
+    "rd.v",
+    "re.v",
+    "rj.v",
+    "rs.i",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.027,
+    "steps": 1313,
+    "function_evaluations": 2125,
+    "jacobian_evaluations": 77,
+    "state_events": 0,
+    "time_events": 8,
+    "result_points": 509,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 9.857216299977154,
+    "samples": 509,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 12651,
+   "record": {
+    "schema": 1,
+    "record_id": "68e054356272aba465cf4078bd1fb18f74b4a3126802828e9a1544a4f9307c69",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "db56f283b617f8fd018ceb255d575fea1affd2c688597c77b4d010f0736ddc35",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.Spice3Modelcards",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 12651,
+     "file": "Spice3Modelcards.npz",
+     "format": "npz",
+     "sha256": "9217ff70205d0745877d08e19640361ee50c72c0e14344b942def78daa40acd1"
+    },
+    "run": {
+     "utc": "2026-12-15T19:05:16+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Spice3Semiconductors",
+   "model": "ModelicaTest.Electrical.Spice3.Spice3Semiconductors",
+   "variables": [
+    "cl.v",
+    "cs.v",
+    "rc.v",
+    "rd.v",
+    "rjn.v",
+    "rjp.v",
+    "rs.i",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.101,
+    "steps": 869,
+    "function_evaluations": 1530,
+    "jacobian_evaluations": 80,
+    "state_events": 0,
+    "time_events": 8,
+    "result_points": 509,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 12.589322199986782,
+    "samples": 509,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 11775,
+   "record": {
+    "schema": 1,
+    "record_id": "ae59611e6a23da6a7b0bdb53cf1e7f44ebf6b51d4bfff4668f1474e9e98be88d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "710d2d9a36230b0a7f6e19afbaa993738dcfed76323edc64cded905bbca01d53",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.Spice3Semiconductors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 11775,
+     "file": "Spice3Semiconductors.npz",
+     "format": "npz",
+     "sha256": "c31c9a9837bb1137cc4b95d9d781dac8dac63cf7ddde0190adcd635e8b24ef3c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:43:52+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Spice3SourcesBasicAndPoly",
+   "model": "ModelicaTest.Electrical.Spice3.Spice3SourcesBasicAndPoly",
+   "variables": [
+    "C1.v",
+    "L1.i",
+    "R_L2.v",
+    "R_e.v",
+    "R_epoly.v",
+    "R_fl.v",
+    "R_fpoly.v",
+    "R_g.v",
+    "R_gpoly.v",
+    "R_hl.v",
+    "R_hpoly.v",
+    "R_i_constant.v",
+    "R_i_exp.v",
+    "R_i_pulse.v",
+    "R_i_pwl.v",
+    "R_i_sffm.v",
+    "R_i_sin.v",
+    "R_v_constant.v",
+    "R_v_exp.v",
+    "R_v_pulse.v",
+    "R_v_pwl.v",
+    "R_v_sffm.v",
+    "R_v_sin.v",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 251,
+    "function_evaluations": 376,
+    "jacobian_evaluations": 11,
+    "state_events": 0,
+    "time_events": 11,
+    "result_points": 512,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 9.084471500013024,
+    "samples": 512,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 62552,
+   "record": {
+    "schema": 1,
+    "record_id": "c35d726e526e6e55e57fb8c2542a7aa8ab50b033dfedeb9c60721055eb4ac899",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0839fc1471ec53a5517fbeb337fb498fc5371abb249532f259125447a03a17d8",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.Spice3SourcesBasicAndPoly",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 62552,
+     "file": "Spice3SourcesBasicAndPoly.npz",
+     "format": "npz",
+     "sha256": "3cb32532f16f10562c878fe9a711c3b58dd70a246f1094766edebbca08096990"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SuperCapDischargeCharge_400A",
+   "model": "ModelicaTest.Electrical.Batteries.SuperCapDischargeCharge_400A",
+   "variables": [
+    "energy.y",
+    "superCap.capacitor.v",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.007,
+    "steps": 188,
+    "function_evaluations": 289,
+    "jacobian_evaluations": 21,
+    "state_events": 0,
+    "time_events": 20,
+    "result_points": 5039,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-06,
+    "wall_time": 8.677220900019165,
+    "samples": 5039,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 51390,
+   "record": {
+    "schema": 1,
+    "record_id": "0d616bed1ba3fd432c8bb267d4d1d603281f3eaffb5e117c222afe702d2f1c39",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c084b34c67c29b75064716591e83f5864085ea354a06c7518cf5e591d7306460",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 1.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Batteries.SuperCapDischargeCharge_400A",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 51390,
+     "file": "SuperCapDischargeCharge_400A.npz",
+     "format": "npz",
+     "sha256": "1af430dce824a6d3eba223f02aca1bd13c4767d576b598555a24d68e66ffb044"
+    },
+    "run": {
+     "utc": "2026-12-15T15:53:32+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestSensors_RL",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.TestSensors_RL",
+   "variables": [
+    "feedbackPAron.y",
+    "feedbackQ.y",
+    "resistor.i[1].im",
+    "resistor.i[1].re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.025,
+    "steps": 7,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 15.258343699970283,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5764,
+   "record": {
+    "schema": 1,
+    "record_id": "99b09ddb1b775fabc7c0bb1bbe3cacd41ad0a5fb2dfe59c822ac3aec1f6412ed",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cbddb586f739136eacc9b941e63c61602ebe9555227640420fad40399b58022f",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.TestSensors_RL",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5764,
+     "file": "TestSensors_RL.npz",
+     "format": "npz",
+     "sha256": "ab40d9151e0644dfa110836b93b27fea1c98a4f252d1c8c956935995179f0247"
+    },
+    "run": {
+     "utc": "2026-12-15T15:33:38+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Transformer_n10",
+   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Transformer_n10",
+   "variables": [
+    "idealTransformer.i1.im",
+    "idealTransformer.i1.re",
+    "idealTransformer.v2.im",
+    "idealTransformer.v2.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 8,
+    "function_evaluations": 11,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 15.304155600024387,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 13536,
+   "record": {
+    "schema": 1,
+    "record_id": "9597d5bc06b074930aa329a27576de571cd638c7a08adbd758ae6a7b427eca02",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "5331101afaf0e95f9d4af8891daee5259e8978b06e512e4131e38c64cb87321b",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Transformer_n10",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 13536,
+     "file": "Transformer_n10.npz",
+     "format": "npz",
+     "sha256": "7ecd7be7a47a7af45d5b6516b80727feaead1bb270d885ff646d39a96de15db9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:32:40+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersDd",
+   "model": "ModelicaTest.Electrical.Machines.TransformersDd",
+   "variables": [
+    "loadDd00.i[2]",
+    "loadDd00.v[1]",
+    "loadDd02.v[1]",
+    "loadDd04.v[1]",
+    "loadDd06.v[1]",
+    "loadDd08.v[1]",
+    "loadDd10.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.157,
+    "steps": 248,
+    "function_evaluations": 301,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 27.01186470000539,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 54030,
+   "record": {
+    "schema": 1,
+    "record_id": "c1f43a0692081ba817fb48df6338ede7a173435b343296899f721ebdc7a7c66c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7c1e813ea3cdf620d2301a553db1d4cfea427cbe2b0ca91d66f4081cff03fba1",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersDd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 54030,
+     "file": "TransformersDd.npz",
+     "format": "npz",
+     "sha256": "2a4ff496f30d870466de568dff9b3eb0be32a3e7e8c8260db892107874836428"
+    },
+    "run": {
+     "utc": "2026-12-15T15:34:13+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersDy",
+   "model": "ModelicaTest.Electrical.Machines.TransformersDy",
+   "variables": [
+    "loadDy01.i[2]",
+    "loadDy01.v[1]",
+    "loadDy03.v[1]",
+    "loadDy05.v[1]",
+    "loadDy07.v[1]",
+    "loadDy09.v[1]",
+    "loadDy11.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.052,
+    "steps": 308,
+    "function_evaluations": 460,
+    "jacobian_evaluations": 7,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 11.297017100034282,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 56090,
+   "record": {
+    "schema": 1,
+    "record_id": "11f90bbfe26e6a01168b6581ffa98abc86ed2cb7b7abe646d75b5a272935bbf8",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "251748306be123945929b4d0f1d1dba7104692213539c9288d40def39eee1a24",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersDy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 56090,
+     "file": "TransformersDy.npz",
+     "format": "npz",
+     "sha256": "d3b23c3e48222d089a026e3de49cdeb59e4d70054bfbc86f1bbb72bfc4af2941"
+    },
+    "run": {
+     "utc": "2026-12-15T15:34:25+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersDz",
+   "model": "ModelicaTest.Electrical.Machines.TransformersDz",
+   "variables": [
+    "loadDz00.i[2]",
+    "loadDz00.v[1]",
+    "loadDz02.v[1]",
+    "loadDz04.v[1]",
+    "loadDz06.v[1]",
+    "loadDz08.v[1]",
+    "loadDz10.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.073,
+    "steps": 243,
+    "function_evaluations": 327,
+    "jacobian_evaluations": 6,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 11.534229899989441,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 55515,
+   "record": {
+    "schema": 1,
+    "record_id": "adef876db3188d8a8f71f83c157188420a1c53fdd720837e6da8a5629d54b414",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9dbb79eab1c452aba6224d97cb0ca6b3e04ec6cbc7ef72f8fc4dc6c0b8086fe7",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersDz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 55515,
+     "file": "TransformersDz.npz",
+     "format": "npz",
+     "sha256": "52ce8875985dc9de76501d8fd519880cc47503c2136741ace1121246371d159c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:34:37+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersYd",
+   "model": "ModelicaTest.Electrical.Machines.TransformersYd",
+   "variables": [
+    "loadYd01.i[2]",
+    "loadYd01.v[1]",
+    "loadYd03.v[1]",
+    "loadYd05.v[1]",
+    "loadYd07.v[1]",
+    "loadYd09.v[1]",
+    "loadYd11.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.046,
+    "steps": 256,
+    "function_evaluations": 312,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 12.46605470002396,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 53980,
+   "record": {
+    "schema": 1,
+    "record_id": "7f91a3e2e2289fcc40712e84060cd1da8a7d7259df739dd934e306f9a9c0a26a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0c6864595c8e6044e7c3888421a4b467016d5ea258b5e0df4d02f67eae6799f7",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersYd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 53980,
+     "file": "TransformersYd.npz",
+     "format": "npz",
+     "sha256": "024d8961b231fdfeeb04def02aefa3a86aac42abd9308dc7328dec65165faf3b"
+    },
+    "run": {
+     "utc": "2026-12-15T15:34:51+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersYy",
+   "model": "ModelicaTest.Electrical.Machines.TransformersYy",
+   "variables": [
+    "loadYy00.i[2]",
+    "loadYy00.v[1]",
+    "loadYy02.v[1]",
+    "loadYy04.v[1]",
+    "loadYy06.v[1]",
+    "loadYy08.v[1]",
+    "loadYy10.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.052,
+    "steps": 255,
+    "function_evaluations": 307,
+    "jacobian_evaluations": 6,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 16.55212790000951,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 54268,
+   "record": {
+    "schema": 1,
+    "record_id": "b0d9c07312d1f0da9852c35309fa1b8ad9d5659c75955ed03bc0578a155e6086",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "dfd75dead49d4bb9c3aa411cef811521decab14d742d2b6c323f9934b5c096f5",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersYy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 54268,
+     "file": "TransformersYy.npz",
+     "format": "npz",
+     "sha256": "74428df7bca71b187b28e42fd78dd55852c69bdde5d3cf1a748b4af6b76610b3"
+    },
+    "run": {
+     "utc": "2026-12-15T15:35:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersYz",
+   "model": "ModelicaTest.Electrical.Machines.TransformersYz",
+   "variables": [
+    "loadYz01.i[2]",
+    "loadYz01.v[1]",
+    "loadYz03.v[1]",
+    "loadYz05.v[1]",
+    "loadYz07.v[1]",
+    "loadYz09.v[1]",
+    "loadYz11.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.049,
+    "steps": 261,
+    "function_evaluations": 350,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 14.857328900019638,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 55714,
+   "record": {
+    "schema": 1,
+    "record_id": "fbe4be78919eefe74485fbd95a22871f81f0556d45b5622955b0ca3999b8dc8e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "db7cf284913f10da341b066a99aa9503eb7640a7efafcaaebab33f68d169b42b",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersYz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 55714,
+     "file": "TransformersYz.npz",
+     "format": "npz",
+     "sha256": "ad9513794a399b9907635b182f3d77b36999e5e4bb4db168599a1e4fb78b6ddd"
+    },
+    "run": {
+     "utc": "2026-12-15T15:35:23+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "WiredX_Delays",
+   "model": "ModelicaTest.Electrical.Digital.WiredX_Delays",
+   "variables": [
+    "time",
+    "wiredX.y"
+   ],
+   "metrics": {
+    "cpu_time": 0.005,
+    "steps": 30,
+    "function_evaluations": 48,
+    "jacobian_evaluations": 6,
+    "state_events": 0,
+    "time_events": 10,
+    "result_points": 2018,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.64924090000568,
+    "samples": 2018,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6302,
+   "record": {
+    "schema": 1,
+    "record_id": "a32208b42edeadff195f71a59e77b945b18b338b871d919695889e30b761167a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "311465c2ffab2ccac0f27be8da23f99cd50617f8124ca2998b991c4965330e1c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.WiredX_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6302,
+     "file": "WiredX_Delays.npz",
+     "format": "npz",
+     "sha256": "5fdd0705d59e1805a227a514e487f24c37a20bf84405a9ea456d896b0dc03291"
+    },
+    "run": {
+     "utc": "2026-12-15T15:52:27+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

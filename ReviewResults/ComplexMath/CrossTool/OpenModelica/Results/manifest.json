@@ -1,0 +1,22 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:38:18+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 1,
+  "cases_this_run": 1,
+  "failed_cases": 1,
+  "bytes": 0
+ },
+ "cases": [
+  {
+   "name": "ComplexVectorFunctions",
+   "model": "ModelicaTest.ComplexMath.ComplexVectorFunctions",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  }
+ ]
+}

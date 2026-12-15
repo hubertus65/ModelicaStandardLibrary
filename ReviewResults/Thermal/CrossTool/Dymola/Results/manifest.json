@@ -1,0 +1,310 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:57:27+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 4,
+  "cases_this_run": 3,
+  "failed_cases": 0,
+  "bytes": 202408
+ },
+ "cases": [
+  {
+   "name": "FluidHeatFlowMedia",
+   "model": "ModelicaTest.Thermal.FluidHeatFlowMedia",
+   "variables": [
+    "Pr[1]",
+    "Pr[2]",
+    "Pr[3]",
+    "Pr[4]",
+    "Pr[5]",
+    "Pr[6]",
+    "Pr[7]",
+    "Pr[8]",
+    "cp[1]",
+    "cp[2]",
+    "cp[3]",
+    "cp[4]",
+    "cp[5]",
+    "cp[6]",
+    "cp[7]",
+    "cp[8]",
+    "nu[1]",
+    "nu[2]",
+    "nu[3]",
+    "nu[4]",
+    "nu[5]",
+    "nu[6]",
+    "nu[7]",
+    "nu[8]",
+    "rho[1]",
+    "rho[2]",
+    "rho[3]",
+    "rho[4]",
+    "rho[5]",
+    "rho[6]",
+    "rho[7]",
+    "rho[8]",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.89849019999383,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 9026,
+   "record": {
+    "schema": 1,
+    "record_id": "9933d6dde5c4c2a5a0fb2c1aa4f237ae567b5b1ef9891416a80832e80118e14c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6ca0a69fc0fb1577c6283325e3968ea075bd019046117f69324d5d026448d432",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.FluidHeatFlowMedia",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 9026,
+     "file": "FluidHeatFlowMedia.npz",
+     "format": "npz",
+     "sha256": "930d0cbfd7cbb5a5e57d6390217bf1d6cab665507729f53d2ff6761c0c39a7d4"
+    },
+    "run": {
+     "utc": "2026-12-15T15:49:56+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FluidHeatFlowSensorsAndValves",
+   "model": "ModelicaTest.Thermal.FluidHeatFlowSensorsAndValves",
+   "variables": [
+    "enthalpyFlowSensor1.y",
+    "massFlowSensor1.y",
+    "pipeCooled.T",
+    "pipeHeated.T",
+    "pressureSensor1.y",
+    "relPressureSensor1.y",
+    "relTemperatureSensor1.y",
+    "temperatureSensor1.y",
+    "time",
+    "volumeFlowSensor1.y"
+   ],
+   "metrics": {
+    "cpu_time": 0.006,
+    "steps": 18,
+    "function_evaluations": 30,
+    "jacobian_evaluations": 3,
+    "state_events": 1,
+    "time_events": 1,
+    "result_points": 1004,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 5.591768399986904,
+    "samples": 1004,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 48654,
+   "record": {
+    "schema": 1,
+    "record_id": "8589c53f56a1b1c3e238570012d3bd32ba7fb6fba278b12e3463a2f95caf56e8",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a6ef4f869f3b26c66fb22b58904589debe1e8479bb721e9b045b7874415a32a8",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.FluidHeatFlowSensorsAndValves",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 48654,
+     "file": "FluidHeatFlowSensorsAndValves.npz",
+     "format": "npz",
+     "sha256": "b208c5c2517ab0d6f08d982a80cfccb0bd44a5b9ab890806d687fc93efd0b04f"
+    },
+    "run": {
+     "utc": "2026-12-15T17:57:27+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "HeatTransferComponents",
+   "model": "ModelicaTest.Thermal.HeatTransferComponents",
+   "variables": [
+    "bodyRadiation1.Q_flow",
+    "capacitor1.T",
+    "capacitor2.T",
+    "conditionalSensor1.Q_flow",
+    "conditionalSensorFixed.Q_flow",
+    "heatFlowSensor1.Q_flow",
+    "relTemperatureSensor1.T_rel",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 16,
+    "function_evaluations": 20,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 2501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 5.651880500023253,
+    "samples": 2501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 96836,
+   "record": {
+    "schema": 1,
+    "record_id": "4f6a50a6dfe3beedad845bae2211c7240e2f75450349899a9b29ff4f50bf2436",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6aafd1cd7c11e54bb3a7540fe3f0a90b9b3236030e215746d672e49e9da62b31",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.HeatTransferComponents",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 96836,
+     "file": "HeatTransferComponents.npz",
+     "format": "npz",
+     "sha256": "40a32d1b7287e916acb7eaeb1d836a375c96acaacb2e6dfcedb4b1a0794c906b"
+    },
+    "run": {
+     "utc": "2026-12-15T17:57:21+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TemperatureScales",
+   "model": "ModelicaTest.Thermal.TemperatureScales",
+   "variables": [
+    "capacitorC.T",
+    "capacitorF.T",
+    "capacitorR.T",
+    "fromKelvinC.Celsius",
+    "fromKelvinF.Fahrenheit",
+    "fromKelvinR.Rankine",
+    "sensorC.T",
+    "sensorF.T",
+    "sensorR.T",
+    "time",
+    "toKelvinC.Kelvin",
+    "toKelvinF.Kelvin",
+    "toKelvinR.Kelvin"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 23,
+    "function_evaluations": 35,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 6.3565652999677695,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 47892,
+   "record": {
+    "schema": 1,
+    "record_id": "d4e1607a25d5f920607742ba344d5db19839b9951aae440297357c93f6ff1b9d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "4f2ea1cac265679eb8fb1d97a3054bbb4ebbe0f4038329c6f18da80d6c7399ad",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.TemperatureScales",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 47892,
+     "file": "TemperatureScales.npz",
+     "format": "npz",
+     "sha256": "d4e770d90ae9e615cb3f17a3656ec9b9d59f2d0e20a39327bf5eab4add2a4e77"
+    },
+    "run": {
+     "utc": "2026-12-15T17:57:12+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

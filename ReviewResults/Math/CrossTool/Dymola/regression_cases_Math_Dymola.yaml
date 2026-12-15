@@ -1,0 +1,122 @@
+# ModCheck case list: the new ModelicaTest coverage tests of Math, run on Dymola.
+#
+# Derived from ../../regression_cases_Math.yaml (cases, times, ncp, rtol, max_rtol and variables
+# unchanged) and checked against that list's reference set (reference_dir), which was
+# stored with Modelon Impact. Never --store from this list.
+#
+# Dymola opens Complex and Modelica (MSL 4.2.0 dev) of this repository, in this order (Complex
+# first, else Dymola binds its own Complex 4.1.0), then ModelicaTest, so it does not use its built-in Modelica 4.1.0. ModelicaServices is NOT the repository's:
+# it is tool-specific by design, and Dymola always binds its own implementation
+# (ModelicaServices 4.1.0, target "Dymola") once Modelica is open; the repository's is the
+# "Default" implementation, whose loadResource() cannot resolve modelica:// URIs. Opening
+# the repository's ModelicaServices after Modelica fails ("attempted redefinition").
+# A git checkout has no Modelica/Resources/Library: copy Dymola's own
+# "Modelica 4.1.0/Resources/Library/win64" there (ModelicaStandardTables, ModelicaIO,
+# ModelicaMatIO, zlib); ModelicaExternalC comes with Dymola itself.
+library: ModelicaTest
+workspace: msl-coverage
+custom_function: dynamic
+tolerance: 0.001
+reference_dir: ../../ReferenceResults
+reference_tool: impact
+
+sources:
+  default:
+    backend: dymola
+    method: Cvode
+    compile_64bit: true
+    libraries:
+      - ../../../../Complex.mo
+      - ../../../../Modelica/package.mo
+      - ../../../../ModelicaTest/package.mo
+
+cases:
+  - name: TestMatrices4
+    enabled: true
+    model: ModelicaTest.Math.TestMatrices4
+    start_time: 0.0
+    final_time: 0.01
+    ncp: 10
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "result"
+  - name: TestLAPACK2
+    enabled: true
+    model: ModelicaTest.Math.TestLAPACK2
+    start_time: 0.0
+    final_time: 0.01
+    ncp: 10
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "result"
+  - name: TestFFTAndMisc
+    enabled: true
+    model: ModelicaTest.Math.TestFFTAndMisc
+    start_time: 0.0
+    final_time: 0.01
+    ncp: 10
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "result"
+  - name: PolynomialDerivatives
+    enabled: true
+    model: ModelicaTest.Math.PolynomialDerivatives
+    start_time: 0.0
+    final_time: 2.0
+    ncp: 1000
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "y"
+      - "der_y"
+      - "dy"
+      - "der_dy"
+      - "d2y"
+      - "der_dyError"
+      - "yInt"
+      - "der_yInt"
+      - "der_yIntError"
+      - "yRange"
+      - "der_yRange"
+  - name: TestLAPACKdhgeqz
+    # the MSL bug this case exposed (LAPACK.dhgeqz: Real Q[1, 1]=fill(0, 1, n)) is fixed on this branch (PR #4854)
+    enabled: true
+    model: ModelicaTest.Math.TestLAPACKdhgeqz
+    start_time: 0.0
+    final_time: 0.01
+    ncp: 10
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "result"
+  - name: TestRealFFTAmplitudes
+    # disabled: fails by design until the MSL bug is fixed: ModelicaFFT_kiss_fftr divides the DFT magnitudes by N/2+1 instead of N/2 (amplitudes too small by N/(N+2)); issue #4856
+    enabled: false
+    model: ModelicaTest.Math.TestRealFFTAmplitudes
+    start_time: 0.0
+    final_time: 0.01
+    ncp: 10
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "result"
+  - name: TestQuadrature
+    enabled: true
+    model: ModelicaTest.Math.TestQuadrature
+    start_time: 0.0
+    final_time: 0.01
+    ncp: 10
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "result"

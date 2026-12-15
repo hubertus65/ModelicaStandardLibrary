@@ -1,0 +1,398 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:28:21+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 5,
+  "cases_this_run": 5,
+  "failed_cases": 0,
+  "bytes": 197550
+ },
+ "cases": [
+  {
+   "name": "ComplexMathConjugateIfExpressions",
+   "model": "ModelicaTest.ComplexBlocks.ComplexMathConjugateIfExpressions",
+   "variables": [
+    "add3Conjugate.y.im",
+    "add3Conjugate.y.re",
+    "add3Default.y.im",
+    "add3Default.y.re",
+    "division1.y.im",
+    "division1.y.re",
+    "division2.y.im",
+    "division2.y.re",
+    "feedback1.y.im",
+    "feedback1.y.re",
+    "feedback2.y.im",
+    "feedback2.y.re",
+    "gain1.y.im",
+    "gain1.y.re",
+    "gain2.y.im",
+    "gain2.y.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0034639,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.10983409994514659,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 45753,
+   "record": {
+    "schema": 1,
+    "record_id": "d0e7ee5af4d60222abddb5485ddb10d6eb6d86adce96bae6814782f351fd2215",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1a6b160f4edbe2439c3de18aa400e8fda53b9a86c53390624f43cf5278040cff",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexMathConjugateIfExpressions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 45753,
+     "file": "ComplexMathConjugateIfExpressions.npz",
+     "format": "npz",
+     "sha256": "6cdfb6bab4452dacfafd5a4746d62ad650755437f8b4d44dbc9b166f2bc9ead1"
+    },
+    "run": {
+     "utc": "2026-12-15T15:28:21+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexMathFunctions",
+   "model": "ModelicaTest.ComplexBlocks.ComplexMathFunctions",
+   "variables": [
+    "acos1.y.im",
+    "acos1.y.re",
+    "asin1.y.im",
+    "asin1.y.re",
+    "atan1.y.im",
+    "atan1.y.re",
+    "conj1.y.im",
+    "conj1.y.re",
+    "cos1.y.im",
+    "cos1.y.re",
+    "cosh1.y.im",
+    "cosh1.y.re",
+    "exp1.y.im",
+    "exp1.y.re",
+    "log1.y.im",
+    "log1.y.re",
+    "sin1.y.im",
+    "sin1.y.re",
+    "sinConjugate.y.im",
+    "sinConjugate.y.re",
+    "sinh1.y.im",
+    "sinh1.y.re",
+    "sqrt1.y.im",
+    "sqrt1.y.re",
+    "tan1.y.im",
+    "tan1.y.re",
+    "tanh1.y.im",
+    "tanh1.y.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0038756,
+    "simulation_time": 0.0006565,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08914180001011118,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 70367,
+   "record": {
+    "schema": 1,
+    "record_id": "48870ec9fa2ff5c46e6bd9669218445bc2371f596a0afd02fa204902a0f88e8b",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7f1141906db9c3202a4bdf6f3dcb91b31519491ebe963815c26f9489b2f3d3ba",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexMathFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 70367,
+     "file": "ComplexMathFunctions.npz",
+     "format": "npz",
+     "sha256": "f44f4f8efc4ef1d5fdf535fa475c92973f2698ebb18e8db53195119887f4f76e"
+    },
+    "run": {
+     "utc": "2026-12-15T15:27:50+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexMathOperators",
+   "model": "ModelicaTest.ComplexBlocks.ComplexMathOperators",
+   "variables": [
+    "add1.y.im",
+    "add1.y.re",
+    "bode1.abs_y",
+    "bode1.arg_y",
+    "bode1.dB_y",
+    "complexToPolar1.len",
+    "complexToPolar1.phi",
+    "complexToReal1.im",
+    "complexToReal1.re",
+    "polarToComplex1.y.im",
+    "polarToComplex1.y.re",
+    "product1.y.im",
+    "product1.y.re",
+    "time",
+    "transferFunction1.y.im",
+    "transferFunction1.y.re"
+   ],
+   "metrics": {
+    "state_events": 1,
+    "time_events": 0,
+    "steps": 752,
+    "function_evaluations": 752,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0086542,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.34796749998349696,
+    "samples": 504,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "complexToPolar1.phi": "rad",
+    "bode1.arg_y": "rad",
+    "bode1.dB_y": "dB"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 54667,
+   "record": {
+    "schema": 1,
+    "record_id": "21f59f499efaeda1314ae3724300e8815505686c471b93a877e4b19cada15246",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6fcff95547a0fa3876cd05d2f8566e8eab4cebfeefacdf647583dcd9db8b2b7c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexMathOperators",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 54667,
+     "file": "ComplexMathOperators.npz",
+     "format": "npz",
+     "sha256": "679a685b6d1809a923e26d5b5f5164a9eb8d54c591848f3eaf8a3312fe561f21"
+    },
+    "run": {
+     "utc": "2026-12-15T15:28:04+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexRouting",
+   "model": "ModelicaTest.ComplexBlocks.ComplexRouting",
+   "variables": [
+    "complexPassThrough1.y.im",
+    "complexPassThrough1.y.re",
+    "extractSignal1.y[1].im",
+    "extractSignal1.y[1].re",
+    "extractSignal1.y[2].im",
+    "extractSignal1.y[2].re",
+    "extractor1.y.im",
+    "extractor1.y.re",
+    "extractor2.y.im",
+    "extractor2.y.re",
+    "replicator1.y[3].im",
+    "replicator1.y[3].re",
+    "replicator2.y[1].im",
+    "replicator2.y[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 1,
+    "time_events": 0,
+    "steps": 752,
+    "function_evaluations": 752,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0037537,
+    "simulation_time": 0.0009593,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.11425990000134334,
+    "samples": 504,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 23829,
+   "record": {
+    "schema": 1,
+    "record_id": "e66b1379d5325fd56f5c7ab35290a78a45a242bc1bfd499983d359b3176951aa",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "80f344e905ee41297bb4144646f34f4a9c1a9f4a99663ec0c902d311d6f9aa45",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexRouting",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 23829,
+     "file": "ComplexRouting.npz",
+     "format": "npz",
+     "sha256": "7d8b8a335f57352c728f76fee067921c564d9521533da3b1294bb999a61a0ba0"
+    },
+    "run": {
+     "utc": "2026-12-15T15:28:11+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ComplexStep",
+   "model": "ModelicaTest.ComplexBlocks.ComplexStep",
+   "variables": [
+    "complexPassThrough1.y.im",
+    "complexPassThrough1.y.re",
+    "complexStep1.y.im",
+    "complexStep1.y.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 1,
+    "time_events": 0,
+    "steps": 752,
+    "function_evaluations": 752,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0029457,
+    "simulation_time": 0.0004646,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08886069996515289,
+    "samples": 504,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 2934,
+   "record": {
+    "schema": 1,
+    "record_id": "4f890cf9721812dfbce79aea63907e8f13d127f1974087bd2265c38d0cc2aaef",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d24b145a619422c6537bc14f904b91a6963caaf7c05928080dd60224fe3db42c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexBlocks.ComplexStep",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 2934,
+     "file": "ComplexStep.npz",
+     "format": "npz",
+     "sha256": "80b1d53164851998a32969ef08363c1b59f4cfe34223755a12b06c1fa657181d"
+    },
+    "run": {
+     "utc": "2026-12-15T15:28:16+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

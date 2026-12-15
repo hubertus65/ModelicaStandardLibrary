@@ -1,0 +1,64 @@
+# ModCheck case list: the new ModelicaTest coverage tests of Completion/OpenModelica, run on Dymola.
+#
+# Derived from ../../regression_cases_Completion_OpenModelica.yaml (cases, times, ncp, rtol, max_rtol and variables
+# unchanged) and checked against that list's reference set (reference_dir), which was
+# stored with OpenModelica. Never --store from this list.
+#
+# Dymola opens Complex and Modelica (MSL 4.2.0 dev) of this repository, in this order (Complex
+# first, else Dymola binds its own Complex 4.1.0), then ModelicaTest, so it does not use its built-in Modelica 4.1.0. ModelicaServices is NOT the repository's:
+# it is tool-specific by design, and Dymola always binds its own implementation
+# (ModelicaServices 4.1.0, target "Dymola") once Modelica is open; the repository's is the
+# "Default" implementation, whose loadResource() cannot resolve modelica:// URIs. Opening
+# the repository's ModelicaServices after Modelica fails ("attempted redefinition").
+# A git checkout has no Modelica/Resources/Library: copy Dymola's own
+# "Modelica 4.1.0/Resources/Library/win64" there (ModelicaStandardTables, ModelicaIO,
+# ModelicaMatIO, zlib); ModelicaExternalC comes with Dymola itself.
+library: ModelicaTest
+workspace: msl-coverage
+custom_function: dynamic
+tolerance: 0.001
+reference_dir: ../../ReferenceResults
+reference_tool: openmodelica
+
+sources:
+  default:
+    backend: dymola
+    method: Cvode
+    compile_64bit: true
+    libraries:
+      - ../../../../../Complex.mo
+      - ../../../../../Modelica/package.mo
+      - ../../../../../ModelicaTest/package.mo
+
+cases:
+  - name: UniversalConstraint_StiffSpring
+    enabled: true
+    model: ModelicaTest.MultiBody.UniversalConstraint_StiffSpring
+    start_time: 0.0
+    final_time: 10.0
+    ncp: 2000
+    rtol: 1.0e-6
+    # runs on OpenModelica: OCT (Modelon Impact) does not keep the orientation of bodyOfConstraint consistent with the UniversalConstraint (also in the unmodified MSL example): at t = 1 s R.T[2,3] is 0.875 at rtol 1e-6 and 0.477 at 1e-8, OpenModelica gives 0.501 at both; see hubertus65/ModelicaStandardLibrary#6 (ImpactFailures.UniversalConstraintOrientationDrift)
+    # on OpenModelica the angular velocity bodyOfConstraint.body.w_a of the body behind the constraint deviates by 1.6e-3 over 10 s at 100x rtol (1e-4), so the check run is capped at 1e-5
+    max_rtol: 1.0e-5
+    modifiers: {}
+    variables:
+      - time
+      - "bodyOfConstraint.body.w_a[[]1]"
+      - "bodyOfConstraint.body.w_a[[]2]"
+      - "bodyOfConstraint.body.w_a[[]3]"
+      - "joint.phi_a"
+      - "joint.phi_b"
+  - name: UniformNoiseXorshift64star_Clock10ms
+    enabled: true
+    model: ModelicaTest.Clocked.UniformNoiseXorshift64star_Clock10ms
+    start_time: 0.0
+    final_time: 1.0
+    ncp: 500
+    rtol: 1.0e-6
+    # runs on OpenModelica: Modelon Impact's MSL has no Modelica.Clocked
+    modifiers: {}
+    variables:
+      - time
+      - "sample1.y"
+      - "uniformNoiseXorshift64star.y"

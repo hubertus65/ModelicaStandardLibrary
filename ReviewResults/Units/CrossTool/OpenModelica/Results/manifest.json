@@ -1,0 +1,100 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:17:06+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 1,
+  "cases_this_run": 1,
+  "failed_cases": 0,
+  "bytes": 30864
+ },
+ "cases": [
+  {
+   "name": "ComplexUnitsAndConversions",
+   "model": "ModelicaTest.Units.ComplexUnitsAndConversions",
+   "variables": [
+    "areaBack",
+    "area_cm2",
+    "chargeBack",
+    "charge_Ah",
+    "energyBack",
+    "energy_Wh",
+    "f_Hz",
+    "impedancePerLength.re",
+    "magneticFieldStrength.re",
+    "perUnit.re",
+    "power.im",
+    "power.re",
+    "reluctance.im",
+    "time",
+    "wBack"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0035258,
+    "simulation_time": 0.0004465,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.22083770000608638,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "power.re": "W",
+    "power.im": "var",
+    "impedancePerLength.re": "Ohm/m",
+    "reluctance.im": "H-1",
+    "magneticFieldStrength.re": "A/m",
+    "perUnit.re": "1",
+    "chargeBack": "C",
+    "energyBack": "J",
+    "wBack": "rad/s",
+    "areaBack": "m2"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30864,
+   "record": {
+    "schema": 1,
+    "record_id": "6209d1917352cf1229bb3f6e95d13e778d83e80c432789493f64cb6b18d6c84d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f1d61e8f9cae5ea58bd740efb056ab53c76d4010ec741e181ddb5c95d1dbcd36",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Units.ComplexUnitsAndConversions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30864,
+     "file": "ComplexUnitsAndConversions.npz",
+     "format": "npz",
+     "sha256": "91f9235c37b7a165f7bc41825ab3ea8150575eff4785901e7ec7229d541a29cb"
+    },
+    "run": {
+     "utc": "2026-12-15T15:16:58+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

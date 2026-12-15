@@ -1,0 +1,146 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:49:09+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 2,
+  "cases_this_run": 2,
+  "failed_cases": 0,
+  "bytes": 13468
+ },
+ "cases": [
+  {
+   "name": "CompositeStepSuspendResume",
+   "model": "ModelicaTest.StateGraph.CompositeStepSuspendResume",
+   "variables": [
+    "compositeStep1.active",
+    "compositeStep1.stepA.active",
+    "compositeStep1.stepB.active",
+    "initialStep1.active",
+    "step1.active",
+    "stepSuspended.active",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 47,
+    "function_evaluations": 80,
+    "jacobian_evaluations": 11,
+    "state_events": 1,
+    "time_events": 9,
+    "result_points": 1511,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.708332899957895,
+    "samples": 1511,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6179,
+   "record": {
+    "schema": 1,
+    "record_id": "1823090c97bac29708cf6c497e099081f2143c5193a59e07af7cf4b6ca856813",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9d6453119e79f852c039bbde93e3dabce9e2fd3f0528c16a6728824e0150d08a",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.StateGraph.CompositeStepSuspendResume",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6179,
+     "file": "CompositeStepSuspendResume.npz",
+     "format": "npz",
+     "sha256": "853cb0c1aa2a93f4c16371a7adcb53c551606270a33ae5ce082a55ed000e9eec"
+    },
+    "run": {
+     "utc": "2026-12-15T15:49:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "StepsAndTransitions",
+   "model": "ModelicaTest.StateGraph.StepsAndTransitions",
+   "variables": [
+    "initialStep1.active",
+    "step2.active",
+    "step3.active",
+    "step4.active",
+    "step5.active",
+    "stepAfterAlternative.active",
+    "stepWithSignal1.active",
+    "stepWithSignal2.active",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.011,
+    "steps": 70,
+    "function_evaluations": 121,
+    "jacobian_evaluations": 17,
+    "state_events": 1,
+    "time_events": 15,
+    "result_points": 1768,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.597597900021356,
+    "samples": 1768,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 7289,
+   "record": {
+    "schema": 1,
+    "record_id": "4ce8d9440eb231699d732dcade121cd4a5915bd7c492819f59f3161dd4d4d08d",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f1546e3ee705cf64ecc96e20c17610ca3d67cb687343d09b7db285b23d2de9ce",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.StateGraph.StepsAndTransitions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 7289,
+     "file": "StepsAndTransitions.npz",
+     "format": "npz",
+     "sha256": "8cc8cefbab67b8224708513d8d163f31a97c1349a30d59c30087f075c2975eba"
+    },
+    "run": {
+     "utc": "2026-12-15T15:48:56+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

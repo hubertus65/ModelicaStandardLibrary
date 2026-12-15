@@ -1,0 +1,87 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:50:30+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 1,
+  "cases_this_run": 1,
+  "failed_cases": 0,
+  "bytes": 30842
+ },
+ "cases": [
+  {
+   "name": "ComplexUnitsAndConversions",
+   "model": "ModelicaTest.Units.ComplexUnitsAndConversions",
+   "variables": [
+    "areaBack",
+    "area_cm2",
+    "chargeBack",
+    "charge_Ah",
+    "energyBack",
+    "energy_Wh",
+    "f_Hz",
+    "impedancePerLength.re",
+    "magneticFieldStrength.re",
+    "perUnit.re",
+    "power.im",
+    "power.re",
+    "reluctance.im",
+    "time",
+    "wBack"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.3983943000203,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30842,
+   "record": {
+    "schema": 1,
+    "record_id": "e8b065252e0a68d8bcd7697be4a695087ccae1997e4369adaaaabc09364444f6",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f1d61e8f9cae5ea58bd740efb056ab53c76d4010ec741e181ddb5c95d1dbcd36",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Units.ComplexUnitsAndConversions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30842,
+     "file": "ComplexUnitsAndConversions.npz",
+     "format": "npz",
+     "sha256": "bb71126a9ee09679aff597c2c021c86bb232bf589a78c39e4724ba95d09f3be3"
+    },
+    "run": {
+     "utc": "2026-12-15T15:50:25+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

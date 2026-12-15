@@ -1,0 +1,118 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:35:14+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 1,
+  "cases_this_run": 1,
+  "failed_cases": 0,
+  "bytes": 68181
+ },
+ "cases": [
+  {
+   "name": "MediaCommonFunctions",
+   "model": "ModelicaTest.Media.MediaCommonFunctions",
+   "variables": [
+    "alpha",
+    "boundaryDiff",
+    "cpError",
+    "cv2ph",
+    "dpT",
+    "dpTRelDiff",
+    "gamma",
+    "igProps.R_s[1]",
+    "nderivs_dT.vp",
+    "nderivs_ph.ht",
+    "nderivs_ps.st",
+    "p3",
+    "pro_dT.dudT",
+    "pro_dT.p",
+    "pro_ph.d",
+    "pro_ph.ddhp",
+    "pro_ph.duph",
+    "s3",
+    "satBoundary.dTp",
+    "time",
+    "transport.lam",
+    "twoPhaseTransport.eta_liq",
+    "v",
+    "vError"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0389523,
+    "simulation_time": 0.0283921,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1681018999661319,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "v": "m3/kg",
+    "alpha": "1/K",
+    "gamma": "1/Pa",
+    "p3": "Pa",
+    "s3": "J/(kg.K)",
+    "cv2ph": "J/(kg.K)",
+    "dpT": "Pa/K",
+    "pro_ph.d": "kg/m3",
+    "pro_ph.ddhp": "kg.s2/m5",
+    "pro_ph.duph": "m3/kg",
+    "pro_dT.p": "Pa",
+    "pro_dT.dudT": "m5/(kg.s2)",
+    "twoPhaseTransport.eta_liq": "Pa.s",
+    "igProps.R_s[1]": "J/(kg.K)",
+    "transport.lam": "W/(m.K)"
+   },
+   "display_units": {
+    "p3": "bar",
+    "pro_ph.d": "g/cm3",
+    "pro_dT.p": "bar"
+   },
+   "format": "npz",
+   "bytes": 68181,
+   "record": {
+    "schema": 1,
+    "record_id": "c2acb412e78ea1bf3dfea94bb9ccceff538699f57b31caca2a7da883960a69d6",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "217deca928764d0ccf6ae62cf972616b5a03ac53f5bb9f9d5a4039b1a3506bc0",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Media.MediaCommonFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 68181,
+     "file": "MediaCommonFunctions.npz",
+     "format": "npz",
+     "sha256": "58d10e05e463cbb647b051a08c2959229c8225aeada77c0b194f42db6bb5eb5c"
+    },
+    "run": {
+     "utc": "2026-12-15T15:35:04+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

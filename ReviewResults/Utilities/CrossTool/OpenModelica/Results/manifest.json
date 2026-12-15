@@ -1,0 +1,84 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:39:17+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 2,
+  "cases_this_run": 1,
+  "failed_cases": 1,
+  "bytes": 455
+ },
+ "cases": [
+  {
+   "name": "TestFileSystem",
+   "model": "ModelicaTest.Utilities.TestFileSystem",
+   "variables": [
+    "result",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 10,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.038103,
+    "simulation_time": 0.0002895,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1289290999993682,
+    "samples": 12,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 455,
+   "record": {
+    "schema": 1,
+    "record_id": "55726097037fe131711c92bd846c768796d54f2e15307ad2fc4d820cdc6cf1c3",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "24e8e2d800901e00371e720995f66836988cb42b2cbeeb72da88c7d7c98d26fa",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Utilities.TestFileSystem",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 455,
+     "file": "TestFileSystem.npz",
+     "format": "npz",
+     "sha256": "2ca21ed62014768da74d807d61fe9510107df86897f013747fe4b105b94a4ac9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:37:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestMatrixIO",
+   "model": "ModelicaTest.Utilities.TestMatrixIO",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  }
+ ]
+}

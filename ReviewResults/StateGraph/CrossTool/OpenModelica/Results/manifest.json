@@ -1,0 +1,150 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:35:53+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 2,
+  "cases_this_run": 2,
+  "failed_cases": 0,
+  "bytes": 13579
+ },
+ "cases": [
+  {
+   "name": "CompositeStepSuspendResume",
+   "model": "ModelicaTest.StateGraph.CompositeStepSuspendResume",
+   "variables": [
+    "compositeStep1.active",
+    "compositeStep1.stepA.active",
+    "compositeStep1.stepB.active",
+    "initialStep1.active",
+    "step1.active",
+    "stepSuspended.active",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 10,
+    "time_events": 0,
+    "steps": 8290,
+    "function_evaluations": 8290,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0041886,
+    "simulation_time": 0.0009869,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.10205929999938235,
+    "samples": 1522,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6180,
+   "record": {
+    "schema": 1,
+    "record_id": "eca7f9fafdd6e7204264e8da71a0d694e45a27fd7167a690c8c9fd7743c47b75",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9d6453119e79f852c039bbde93e3dabce9e2fd3f0528c16a6728824e0150d08a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.StateGraph.CompositeStepSuspendResume",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6180,
+     "file": "CompositeStepSuspendResume.npz",
+     "format": "npz",
+     "sha256": "73b8b655385dd9f0646a2ed7c80a43811836da4119c44529892c225b04e28748"
+    },
+    "run": {
+     "utc": "2026-12-15T15:35:53+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "StepsAndTransitions",
+   "model": "ModelicaTest.StateGraph.StepsAndTransitions",
+   "variables": [
+    "initialStep1.active",
+    "step2.active",
+    "step3.active",
+    "step4.active",
+    "step5.active",
+    "stepAfterAlternative.active",
+    "stepWithSignal1.active",
+    "stepWithSignal2.active",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 16,
+    "time_events": 0,
+    "steps": 16802,
+    "function_evaluations": 16802,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.005131,
+    "simulation_time": 0.0013796,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.11312799999723211,
+    "samples": 1784,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 7399,
+   "record": {
+    "schema": 1,
+    "record_id": "836f2faaf780bc978a0719f4152a0031666c5da07a635111be02cd8c10d4fb5e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f1546e3ee705cf64ecc96e20c17610ca3d67cb687343d09b7db285b23d2de9ce",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.StateGraph.StepsAndTransitions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 7399,
+     "file": "StepsAndTransitions.npz",
+     "format": "npz",
+     "sha256": "24594f83d583d39c50aeb912918a1f62c869eed2b494ec3605976af40751eaf3"
+    },
+    "run": {
+     "utc": "2026-12-15T15:35:43+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

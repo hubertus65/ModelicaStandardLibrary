@@ -1,0 +1,518 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:53:09+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 7,
+  "cases_this_run": 2,
+  "failed_cases": 0,
+  "bytes": 195866
+ },
+ "cases": [
+  {
+   "name": "TestBendsAndOrifices",
+   "model": "ModelicaTest.Fluid.TestComponents.Fittings.TestBendsAndOrifices",
+   "variables": [
+    "curvedBend.m_flow",
+    "edgedBend.m_flow",
+    "orificeGeneral.m_flow",
+    "orificeRectangular.m_flow",
+    "time",
+    "volumeFlowRate.m_flow"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2000,
+    "function_evaluations": 2000,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0375484,
+    "simulation_time": 0.0153049,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.18819559999974445,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "curvedBend.m_flow": "kg/s",
+    "edgedBend.m_flow": "kg/s",
+    "orificeRectangular.m_flow": "kg/s",
+    "orificeGeneral.m_flow": "kg/s",
+    "volumeFlowRate.m_flow": "kg/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 75981,
+   "record": {
+    "schema": 1,
+    "record_id": "b965e246ee9a2aa73b1a2ceaab317f8d3f9b65e3f7969fb306bb79acfe7f83d9",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a885d5af6cb33d5d4f23ef55ad33b0c49bc0144ee3def29326f2a328fef8d245",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Fittings.TestBendsAndOrifices",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 75981,
+     "file": "TestBendsAndOrifices.npz",
+     "format": "npz",
+     "sha256": "c8680b15f2aa5703b366fb2f14bb72222daa1e8a9f88310118c91f19a7d72caa"
+    },
+    "run": {
+     "utc": "2026-12-15T15:29:40+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestConstantHeatTransfer",
+   "model": "ModelicaTest.Fluid.TestComponents.Vessels.TestConstantHeatTransfer",
+   "variables": [
+    "time",
+    "volume.heatTransfer.Q_flows[1]",
+    "volume.medium.T"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2002,
+    "function_evaluations": 2005,
+    "jacobian_evaluations": 34,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0101347,
+    "simulation_time": 0.0020836,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08373569999821484,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "volume.medium.T": "K",
+    "volume.heatTransfer.Q_flows[1]": "W"
+   },
+   "display_units": {
+    "volume.medium.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 32719,
+   "record": {
+    "schema": 1,
+    "record_id": "4e055ef468aae4b9dad1c9184dcfe7052631364524d52103cb34d302d3acb4b1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "e120a4a21b7ffe6d82943aab60bbe55e7502f685a939ad61a10c47b0a8424ae4",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Vessels.TestConstantHeatTransfer",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 32719,
+     "file": "TestConstantHeatTransfer.npz",
+     "format": "npz",
+     "sha256": "5f548d804350e6aed3ecc6cea06cfcff7eb9d5ca3ae5b276d4732f445789ebd2"
+    },
+    "run": {
+     "utc": "2026-12-15T17:53:02+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestMassFractionsAndRelativeTemperature",
+   "model": "ModelicaTest.Fluid.TestComponents.Sensors.TestMassFractionsAndRelativeTemperature",
+   "variables": [
+    "massFractions1.Xi",
+    "massFractionsTwoPort1.Xi",
+    "orifice1.m_flow",
+    "relativeTemperature1.T_rel",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0227301,
+    "simulation_time": 0.0172139,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.12324440001975745,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "relativeTemperature1.T_rel": "K",
+    "orifice1.m_flow": "kg/s"
+   },
+   "display_units": {
+    "relativeTemperature1.T_rel": "degC"
+   },
+   "format": "npz",
+   "bytes": 13924,
+   "record": {
+    "schema": 1,
+    "record_id": "75ab430545872cdaef2273613a8fb8a8e37bf18b91c56a7d0f21fa01d6e0ba13",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cf09fe3bb8f5095235d56bab6cefebd212d9650992bf11a9e510ee4b9bf5dc54",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Sensors.TestMassFractionsAndRelativeTemperature",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 13924,
+     "file": "TestMassFractionsAndRelativeTemperature.npz",
+     "format": "npz",
+     "sha256": "20aae8b22c2d109d70ffc519e64d385624c35fdca4a045c0c2de87a646e51eec"
+    },
+    "run": {
+     "utc": "2026-12-15T15:29:54+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestRegRootDerAndCubicHermite",
+   "model": "ModelicaTest.Fluid.TestUtilities.TestRegRootDerAndCubicHermite",
+   "variables": [
+    "der_y",
+    "der_yError",
+    "h",
+    "hError1",
+    "hError2",
+    "time",
+    "y"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0029877,
+    "simulation_time": 0.0002571,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09715410001808777,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 12264,
+   "record": {
+    "schema": 1,
+    "record_id": "1eb0fd9ce1333d98393030406fcc2065b118b0e9b64881870638606ec9123815",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "2a0d2382acf2c789515c4d4f99d86654e9b236370555f0435946ceb4ce96070a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestUtilities.TestRegRootDerAndCubicHermite",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 12264,
+     "file": "TestRegRootDerAndCubicHermite.npz",
+     "format": "npz",
+     "sha256": "4ad3f6e7b85334d06cc05f74672791bf773ec88571ae498b56116b151045d9f5"
+    },
+    "run": {
+     "utc": "2026-12-15T15:30:20+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestStaticPipeFlowModels",
+   "model": "ModelicaTest.Fluid.TestComponents.Pipes.TestStaticPipeFlowModels",
+   "variables": [
+    "pipeDefault.port_a.m_flow",
+    "pipeNoFriction.port_a.m_flow",
+    "pipeNoFriction.port_b.p",
+    "pipeNoFrictionCentral.port_a.m_flow",
+    "pipeNoFrictionCentral.port_b.p",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1000,
+    "function_evaluations": 1000,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0128184,
+    "simulation_time": 0.0048154,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.12698669999372214,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "pipeDefault.port_a.m_flow": "kg/s",
+    "pipeNoFriction.port_a.m_flow": "kg/s",
+    "pipeNoFrictionCentral.port_a.m_flow": "kg/s",
+    "pipeNoFriction.port_b.p": "Pa",
+    "pipeNoFrictionCentral.port_b.p": "Pa"
+   },
+   "display_units": {
+    "pipeNoFriction.port_b.p": "bar",
+    "pipeNoFrictionCentral.port_b.p": "bar"
+   },
+   "format": "npz",
+   "bytes": 29299,
+   "record": {
+    "schema": 1,
+    "record_id": "82697c4026b69550af72d2dda3d81169f35a596e7a48a162e33811258ad1cb66",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1f318c863d0241ed4e4e7497ac356586b1f8fddd43c999eba7794212b55fe79e",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Pipes.TestStaticPipeFlowModels",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 29299,
+     "file": "TestStaticPipeFlowModels.npz",
+     "format": "npz",
+     "sha256": "a8f425beb570042da0b484b9cdc0c4ebb1bed792b154d7c1c3993b43e7a0f38f"
+    },
+    "run": {
+     "utc": "2026-12-15T15:29:59+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestValveDiscreteRamp",
+   "model": "ModelicaTest.Fluid.TestComponents.Valves.TestValveDiscreteRamp",
+   "variables": [
+    "time",
+    "valve.m_flow"
+   ],
+   "metrics": {
+    "state_events": 4,
+    "time_events": 0,
+    "steps": 2814,
+    "function_evaluations": 2814,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0046824,
+    "simulation_time": 0.0010624,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.14736270002322271,
+    "samples": 1010,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "valve.m_flow": "kg/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6407,
+   "record": {
+    "schema": 1,
+    "record_id": "29596b1ea12954de265712fd95816f2190dc0dfe247c87143f767280d316f257",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "be6fd82bc72a5ff0d9c505c24761d900d7fe3df2c1b917c228d29eb41a8038cb",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Valves.TestValveDiscreteRamp",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6407,
+     "file": "TestValveDiscreteRamp.npz",
+     "format": "npz",
+     "sha256": "e5e46cb26af473d0d0adf3496c32bb35085a371c7dd79e49f7f6743ebbd5b9c8"
+    },
+    "run": {
+     "utc": "2026-12-15T15:30:05+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "UtilitiesFunctionsAndRecords",
+   "model": "ModelicaTest.Fluid.Dissipation.UtilitiesFunctionsAndRecords",
+   "variables": [
+    "der_yPow",
+    "der_yPowError",
+    "der_yStep",
+    "der_yStepError",
+    "diffuser.A_2",
+    "idealGas.rho_m",
+    "iter",
+    "nominalLaw.zeta_TOT",
+    "pressureLossInput.dp",
+    "time",
+    "tjunction.d_hyd[3]",
+    "twoPhaseFlow.x",
+    "w",
+    "wIter",
+    "wIterError",
+    "wRelDev",
+    "yPow",
+    "yStep"
+   ],
+   "metrics": {
+    "state_events": 8,
+    "time_events": 0,
+    "steps": 2540,
+    "function_evaluations": 2540,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0032221,
+    "simulation_time": 0.0005484,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06972119997953996,
+    "samples": 518,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "idealGas.rho_m": "kg/m3",
+    "nominalLaw.zeta_TOT": "1",
+    "twoPhaseFlow.x": "1",
+    "pressureLossInput.dp": "Pa",
+    "tjunction.d_hyd[3]": "m",
+    "diffuser.A_2": "m2"
+   },
+   "display_units": {
+    "idealGas.rho_m": "g/cm3",
+    "pressureLossInput.dp": "bar"
+   },
+   "format": "npz",
+   "bytes": 25272,
+   "record": {
+    "schema": 1,
+    "record_id": "40aedb769eda67f6c926d148db89ba64e1bf30cde30806a03eedabaf6c33eb72",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8442f75a20e235c152ef6a35b0abe07a7e59374082dbfaf167d3a8c347dea66e",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.Dissipation.UtilitiesFunctionsAndRecords",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 25272,
+     "file": "UtilitiesFunctionsAndRecords.npz",
+     "format": "npz",
+     "sha256": "d3ac5b876bfb21b49c17e5cb4d52662a10554c3bed51dd258eea5ee843acd4cf"
+    },
+    "run": {
+     "utc": "2026-12-15T17:53:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

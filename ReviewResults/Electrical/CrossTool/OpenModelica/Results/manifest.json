@@ -1,0 +1,4238 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:50:42+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 60,
+  "cases_this_run": 9,
+  "failed_cases": 3,
+  "bytes": 2399686
+ },
+ "cases": [
+  {
+   "name": "AD_DA_conversion_N4",
+   "model": "ModelicaTest.Electrical.Analog.AD_DA_conversion_N4",
+   "variables": [
+    "aD_Converter.z",
+    "resistor.i",
+    "resistor.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 200,
+    "time_events": 201,
+    "steps": 442802,
+    "function_evaluations": 442802,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.004807,
+    "simulation_time": 0.0010226,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.03930869995383546,
+    "samples": 2604,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "resistor.v": "V",
+    "resistor.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 31913,
+   "record": {
+    "schema": 1,
+    "record_id": "6e202b3d282f6c9aef1278617607e0907396b85a651095419221cd7aa250178a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c79f4fd617f5ef08f9168bc5611e14a462822f77672ce4fd276474545f58ac3a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AD_DA_conversion_N4",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 31913,
+     "file": "AD_DA_conversion_N4.npz",
+     "format": "npz",
+     "sha256": "c28e90a7d756d3be4aebc1232a2db910c1b1905c7cb95b8e5980546acff530a2"
+    },
+    "run": {
+     "utc": "2026-12-15T16:49:59+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AmplifierWithOpAmpDetailed_SmallSignal",
+   "model": "ModelicaTest.Electrical.Analog.AmplifierWithOpAmpDetailed_SmallSignal",
+   "variables": [
+    "opAmp.q_fp1",
+    "opAmp.v_in",
+    "opAmp.v_source",
+    "opAmp.x",
+    "resistor2.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2606,
+    "function_evaluations": 2629,
+    "jacobian_evaluations": 44,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.0210386,
+    "simulation_time": 0.0092964,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.27638289995957166,
+    "samples": 2502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "opAmp.v_in": "V",
+    "opAmp.v_source": "V",
+    "opAmp.x": "V",
+    "opAmp.q_fp1": "V",
+    "resistor2.v": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 110387,
+   "record": {
+    "schema": 1,
+    "record_id": "081d20620b4fadbada27cddc370883114c7b9415d3768a22f764d65baaab8e41",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f0f5c81184feae2cf32541c4740036ef7cb58e9dfe5491d8e0a9369ae3fc42a9",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AmplifierWithOpAmpDetailed_SmallSignal",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 110387,
+     "file": "AmplifierWithOpAmpDetailed_SmallSignal.npz",
+     "format": "npz",
+     "sha256": "25f5445fb6ba015088f12a02ece3a85d3f007b8e8576f0c2f318838fd9897836"
+    },
+    "run": {
+     "utc": "2026-12-15T16:33:54+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogBasicComponents",
+   "model": "ModelicaTest.Electrical.Analog.AnalogBasicComponents",
+   "variables": [
+    "R_ccc.v",
+    "R_ccv.v",
+    "R_secondary.v",
+    "R_vcc.v",
+    "R_vcv.v",
+    "R_wiper.v",
+    "emf.i",
+    "mass.s",
+    "opAmp.out.v",
+    "time",
+    "variableCapacitor.i",
+    "variableConductor.i",
+    "variableInductor.i"
+   ],
+   "metrics": {
+    "state_events": 9,
+    "time_events": 0,
+    "steps": 779,
+    "function_evaluations": 896,
+    "jacobian_evaluations": 20,
+    "error_test_failures": 10,
+    "convergence_failures": 0,
+    "cpu_time": 0.0084767,
+    "simulation_time": 0.0044533,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09300749999238178,
+    "samples": 520,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-06
+   },
+   "units": {
+    "R_vcv.v": "V",
+    "R_vcc.v": "V",
+    "R_ccv.v": "V",
+    "R_ccc.v": "V",
+    "variableCapacitor.i": "A",
+    "variableInductor.i": "A",
+    "variableConductor.i": "A",
+    "R_secondary.v": "V",
+    "opAmp.out.v": "V",
+    "R_wiper.v": "V",
+    "mass.s": "m",
+    "emf.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 40006,
+   "record": {
+    "schema": 1,
+    "record_id": "3b49d8c661bcce2edc78d77b4dd93dc9a4d6b7b9f3bf4fc541ff3535ee9c26ea",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cb287de4d964ad216263aa42166b31256bd9618c78b28fd3990d8326b16cdfa2",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogBasicComponents",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 40006,
+     "file": "AnalogBasicComponents.npz",
+     "format": "npz",
+     "sha256": "139e2d4942a531c302628d221f6cc284a2fd195dbece5424438c3727e8e5acf9"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:02+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogIdealComponents",
+   "model": "ModelicaTest.Electrical.Analog.AnalogIdealComponents",
+   "variables": [
+    "R_arc.v",
+    "R_cinter1.v",
+    "R_cinter2.v",
+    "R_inter1.v",
+    "R_inter2.v",
+    "R_opening.v",
+    "R_transformer.v",
+    "R_triac.v",
+    "idealOpAmp.p2.v",
+    "idealOpAmp3Pin.out.v",
+    "idealOpAmpLimited.out.v",
+    "idealizedOpAmpLimited.out.v",
+    "idle.i",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 55,
+    "time_events": 16,
+    "steps": 1038,
+    "function_evaluations": 1409,
+    "jacobian_evaluations": 72,
+    "error_test_failures": 19,
+    "convergence_failures": 0,
+    "cpu_time": 0.0465888,
+    "simulation_time": 0.0321864,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.14166690001729876,
+    "samples": 629,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "R_opening.v": "V",
+    "R_arc.v": "V",
+    "R_inter1.v": "V",
+    "R_inter2.v": "V",
+    "R_cinter1.v": "V",
+    "R_cinter2.v": "V",
+    "idealOpAmp.p2.v": "V",
+    "idealOpAmp3Pin.out.v": "V",
+    "idealOpAmpLimited.out.v": "V",
+    "idealizedOpAmpLimited.out.v": "V",
+    "R_transformer.v": "V",
+    "R_triac.v": "V",
+    "idle.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 25818,
+   "record": {
+    "schema": 1,
+    "record_id": "1a5ae0e38b732e2069577fcbe425a6cad63a136313b046754aee559adb6b5445",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c9c1bc033136f366040ad170c60d3fc882260aa6f268d7d8b5ea9df2e3cd1334",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogIdealComponents",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 25818,
+     "file": "AnalogIdealComponents.npz",
+     "format": "npz",
+     "sha256": "c7ca7ae217de981611fc540e753a012b78ad72ccb2f38898a900cad68b62e626"
+    },
+    "run": {
+     "utc": "2026-12-15T16:31:40+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogOpAmpLimited",
+   "model": "ModelicaTest.Electrical.Analog.AnalogOpAmpLimited",
+   "variables": [
+    "opAmpFirstOrder.out.v",
+    "opAmpLimited.out.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 15,
+    "time_events": 0,
+    "steps": 640,
+    "function_evaluations": 725,
+    "jacobian_evaluations": 24,
+    "error_test_failures": 3,
+    "convergence_failures": 0,
+    "cpu_time": 0.0036709,
+    "simulation_time": 0.0004357,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.0622581000206992,
+    "samples": 532,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "opAmpLimited.out.v": "V",
+    "opAmpFirstOrder.out.v": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3560,
+   "record": {
+    "schema": 1,
+    "record_id": "52ebdd4c9831112132871896ce9f8bbdabd696bd572a63167ec2568365c0295c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "866eb6ae1bae06df11f126bc0344ca416b3358500a62a3f1362ffa0a50b5c6b0",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogOpAmpLimited",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3560,
+     "file": "AnalogOpAmpLimited.npz",
+     "format": "npz",
+     "sha256": "29461ac298c981d789e8839c07d0af816ea211b0947a6a5adeb2e98c31d33b83"
+    },
+    "run": {
+     "utc": "2026-12-15T16:48:29+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "AnalogSources",
+   "model": "ModelicaTest.Electrical.Analog.AnalogSources",
+   "variables": [
+    "R_cosineCurrent.v",
+    "R_cosineCurrentVF.v",
+    "R_cosineVoltage.v",
+    "R_cosineVoltageVF.v",
+    "R_expSineCurrent.v",
+    "R_expSineVoltage.v",
+    "R_exponentialsCurrent.v",
+    "R_exponentialsVoltage.v",
+    "R_lightningImpulseCurrent.v",
+    "R_lightningImpulseVoltage.v",
+    "R_pulseCurrent.v",
+    "R_pulseVoltage.v",
+    "R_sawToothCurrent.v",
+    "R_sawToothVoltage.v",
+    "R_sineCurrent.v",
+    "R_sineCurrentVF.v",
+    "R_sineVoltageVF.v",
+    "R_stepCurrent.v",
+    "R_supplyN.v",
+    "R_supplyP.v",
+    "R_tableCurrent.v",
+    "R_tableVoltage.v",
+    "R_trapezoidCurrent.v",
+    "R_trapezoidVoltage.v",
+    "time",
+    "variableLoad.i",
+    "variableLoad.v"
+   ],
+   "metrics": {
+    "state_events": 16,
+    "time_events": 0,
+    "steps": 573,
+    "function_evaluations": 645,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0107805,
+    "simulation_time": 0.0033586,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.10874120000516996,
+    "samples": 534,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "R_cosineVoltage.v": "V",
+    "R_exponentialsVoltage.v": "V",
+    "R_expSineVoltage.v": "V",
+    "R_lightningImpulseVoltage.v": "V",
+    "R_pulseVoltage.v": "V",
+    "R_sawToothVoltage.v": "V",
+    "R_tableVoltage.v": "V",
+    "R_trapezoidVoltage.v": "V",
+    "R_cosineCurrent.v": "V",
+    "R_exponentialsCurrent.v": "V",
+    "R_expSineCurrent.v": "V",
+    "R_lightningImpulseCurrent.v": "V",
+    "R_pulseCurrent.v": "V",
+    "R_sawToothCurrent.v": "V",
+    "R_sineCurrent.v": "V",
+    "R_stepCurrent.v": "V",
+    "R_tableCurrent.v": "V",
+    "R_trapezoidCurrent.v": "V",
+    "R_sineVoltageVF.v": "V",
+    "R_cosineVoltageVF.v": "V",
+    "R_sineCurrentVF.v": "V",
+    "R_cosineCurrentVF.v": "V",
+    "R_supplyP.v": "V",
+    "R_supplyN.v": "V",
+    "variableLoad.v": "V",
+    "variableLoad.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 70939,
+   "record": {
+    "schema": 1,
+    "record_id": "9e2228757045e78aa2b6db1754944ca35d295f5976e10e60b149594cd67c63c2",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7a4c6e94b14bffd7cd7ef753dec448c36a02e617516bfd69f36dcf878f8acbee",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.AnalogSources",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 70939,
+     "file": "AnalogSources.npz",
+     "format": "npz",
+     "sha256": "80517b951b8d2fb41dec58c7e87164a6f23b62c00d0cb9efdc4dd05f22cce4f3"
+    },
+    "run": {
+     "utc": "2026-12-15T16:30:48+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "BrushRampedRheostatAndThermalAmbientDCCE",
+   "model": "ModelicaTest.Electrical.Machines.BrushRampedRheostatAndThermalAmbientDCCE",
+   "variables": [
+    "brush.v[1]",
+    "load.i[1]",
+    "load.i[2]",
+    "qSeries.port.T",
+    "qShunt.port.T",
+    "rheostat.rheostat.R[1]",
+    "thermalAmbient.Q_flowArmature",
+    "thermalAmbient.Q_flowBrush",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 602,
+    "time_events": 0,
+    "steps": 332755,
+    "function_evaluations": 332755,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.206179,
+    "simulation_time": 0.0103519,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.28258790000109,
+    "samples": 1706,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "load.i[1]": "A",
+    "load.i[2]": "A",
+    "brush.v[1]": "V",
+    "rheostat.rheostat.R[1]": "Ohm",
+    "thermalAmbient.Q_flowBrush": "W",
+    "thermalAmbient.Q_flowArmature": "W",
+    "qShunt.port.T": "K",
+    "qSeries.port.T": "K"
+   },
+   "display_units": {
+    "qShunt.port.T": "degC",
+    "qSeries.port.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 38228,
+   "record": {
+    "schema": 1,
+    "record_id": "05fb77c9e276ecc7aab6d1faac9c6fae092d21db617c922be45a9f2dc9665e48",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "b63e358dba37d6a69b1de339570c7309577fa6a1c80d27a6b5812f291ca98348",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.BrushRampedRheostatAndThermalAmbientDCCE",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 38228,
+     "file": "BrushRampedRheostatAndThermalAmbientDCCE.npz",
+     "format": "npz",
+     "sha256": "f6c5ce2030068621382b714279ed1a021d65bc18485407a19cdc074426365015"
+    },
+    "run": {
+     "utc": "2026-12-15T16:47:51+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "CCCV_StackRC_Isc1500",
+   "model": "ModelicaTest.Electrical.Batteries.CCCV_StackRC_Isc1500",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  },
+  {
+   "name": "CCCV_Stack_Isc1500",
+   "model": "ModelicaTest.Electrical.Batteries.CCCV_Stack_Isc1500",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  },
+  {
+   "name": "ChopperBuckBoost_DutyCycle_36V",
+   "model": "ModelicaTest.Electrical.PowerConverters.ChopperBuckBoost_DutyCycle_36V",
+   "variables": [
+    "mean_iHV.y",
+    "mean_iLV.y",
+    "mean_vHV.y",
+    "mean_vLV.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 6816,
+    "time_events": 4001,
+    "steps": 148353,
+    "function_evaluations": 221354,
+    "jacobian_evaluations": 10817,
+    "error_test_failures": 25,
+    "convergence_failures": 0,
+    "cpu_time": 1.6071,
+    "simulation_time": 1.257,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 1.6846513000200503,
+    "samples": 30713,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 213465,
+   "record": {
+    "schema": 1,
+    "record_id": "b4fcd930127dea968cd25700f092e6028bd9a23bb953164823c7dc9bc45c7b73",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "b7045d3562f8db524e34801e25dd893409837b79c5e601e804fc5acf76abf4e9",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.ChopperBuckBoost_DutyCycle_36V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 213465,
+     "file": "ChopperBuckBoost_DutyCycle_36V.npz",
+     "format": "npz",
+     "sha256": "7eeb6c46a9ce7d85c1d677f3d1b86fc15985161b71cace9aa7a5bf1ed611052a"
+    },
+    "run": {
+     "utc": "2026-12-15T16:41:33+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ChopperStepDown_R_2kHz",
+   "model": "ModelicaTest.Electrical.PowerConverters.ChopperStepDown_R_2kHz",
+   "variables": [
+    "chopperStepDown.iDC2",
+    "chopperStepDown.vDC2",
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 149,
+    "time_events": 201,
+    "steps": 11524,
+    "function_evaluations": 13195,
+    "jacobian_evaluations": 352,
+    "error_test_failures": 48,
+    "convergence_failures": 0,
+    "cpu_time": 0.0976492,
+    "simulation_time": 0.0567933,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.17189679999137297,
+    "samples": 10502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "chopperStepDown.vDC2": "V",
+    "chopperStepDown.iDC2": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 181665,
+   "record": {
+    "schema": 1,
+    "record_id": "5bbc273aa7a49deedfc5f8c0e7c1430a30f59320f782a155b0474f3bf2c7c6a8",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "376f8f5ad6895fbb1160b3d364eab39f0b3920909bb05ec67d1be4fde5b187cf",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.ChopperStepDown_R_2kHz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 181665,
+     "file": "ChopperStepDown_R_2kHz.npz",
+     "format": "npz",
+     "sha256": "085ce2f86f9ec35952c4305d4cee7cc1f74c22b9019abec64618538f2f1c8214"
+    },
+    "run": {
+     "utc": "2026-12-15T16:41:14+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ChopperStepUp_R_2kHz",
+   "model": "ModelicaTest.Electrical.PowerConverters.ChopperStepUp_R_2kHz",
+   "variables": [
+    "capacitor.v",
+    "inductor.i",
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 150,
+    "time_events": 201,
+    "steps": 11147,
+    "function_evaluations": 12711,
+    "jacobian_evaluations": 353,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.0987963,
+    "simulation_time": 0.0590188,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.18308510002680123,
+    "samples": 10504,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "capacitor.v": "V",
+    "inductor.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 190058,
+   "record": {
+    "schema": 1,
+    "record_id": "a62ed458a32fe3a3132add9441973b5dad7e113881085acb4f6edfd28743a82b",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f9a5ca6c089a49e0e74357e020c40e092cc571a79cd91f66a67137d91e0fc84c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.ChopperStepUp_R_2kHz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 190058,
+     "file": "ChopperStepUp_R_2kHz.npz",
+     "format": "npz",
+     "sha256": "24d152a71596279c8a48d62cf1ebb61ac498801bd8fe932a3b330ed3f48d2822"
+    },
+    "run": {
+     "utc": "2026-12-15T16:40:56+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ControlledSwitchWithArc_100V",
+   "model": "ModelicaTest.Electrical.Analog.ControlledSwitchWithArc_100V",
+   "variables": [
+    "inductor1.i",
+    "inductor2.i",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 12,
+    "time_events": 0,
+    "steps": 5541,
+    "function_evaluations": 5766,
+    "jacobian_evaluations": 98,
+    "error_test_failures": 30,
+    "convergence_failures": 0,
+    "cpu_time": 0.0251304,
+    "simulation_time": 0.0142988,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09166390000609681,
+    "samples": 5026,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "inductor1.i": "A",
+    "inductor2.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 65379,
+   "record": {
+    "schema": 1,
+    "record_id": "43bb309321d1b5982acec2175c195f8e9089066bdba263766df1d21295e2a8ca",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c52f6ce76262c643eb43d86864e3f6a0f75f2e99a0f23e92404fc84c17af053b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.ControlledSwitchWithArc_100V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 65379,
+     "file": "ControlledSwitchWithArc_100V.npz",
+     "format": "npz",
+     "sha256": "5d04bef52be4a5ff06a9c8809a28a3f0a7677b16f6db652f6375d6f08136f05e"
+    },
+    "run": {
+     "utc": "2026-12-15T16:34:56+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DCPM_Drive_FastRamp",
+   "model": "ModelicaTest.Electrical.Machines.DCPM_Drive_FastRamp",
+   "variables": [
+    "coupling.tau",
+    "coupling.w",
+    "multiSensor.i",
+    "multiSensor.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 5,
+    "time_events": 0,
+    "steps": 4105,
+    "function_evaluations": 4153,
+    "jacobian_evaluations": 71,
+    "error_test_failures": 3,
+    "convergence_failures": 0,
+    "cpu_time": 0.0343465,
+    "simulation_time": 0.0113297,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.13446009997278452,
+    "samples": 4012,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "coupling.w": "rad/s",
+    "coupling.tau": "N.m",
+    "multiSensor.i": "A",
+    "multiSensor.v": "V"
+   },
+   "display_units": {
+    "coupling.w": "rpm"
+   },
+   "format": "npz",
+   "bytes": 116485,
+   "record": {
+    "schema": 1,
+    "record_id": "a55fcdbf145681a3f707264d9d4baf275575a13be5c17f93c3b3252e8eec3e1f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3ec6f50e9d5807db1f80b964660d89618f1f5b683c3e63867daf4afe369118a4",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.DCPM_Drive_FastRamp",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 116485,
+     "file": "DCPM_Drive_FastRamp.npz",
+     "format": "npz",
+     "sha256": "6f6dcbc6c82cdbb76d7b4855c487a93b056f5bbb58797d1184b6b1bb7678fdc5"
+    },
+    "run": {
+     "utc": "2026-12-15T16:39:22+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DC_CompareCharacteristics_80V",
+   "model": "ModelicaTest.Electrical.Machines.DC_CompareCharacteristics_80V",
+   "variables": [
+    "dcee.ia",
+    "dcee.tauElectrical",
+    "dcpm.ia",
+    "dcpm.tauElectrical",
+    "dcse.ia",
+    "dcse.tauElectrical",
+    "loadInertia1.w",
+    "loadInertia2.w",
+    "loadInertia3.w",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 2,
+    "time_events": 0,
+    "steps": 5010,
+    "function_evaluations": 5020,
+    "jacobian_evaluations": 84,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.040822,
+    "simulation_time": 0.0205065,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.14546069997595623,
+    "samples": 5006,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "dcpm.ia": "A",
+    "dcpm.tauElectrical": "N.m",
+    "dcee.ia": "A",
+    "dcee.tauElectrical": "N.m",
+    "dcse.ia": "A",
+    "dcse.tauElectrical": "N.m",
+    "loadInertia1.w": "rad/s",
+    "loadInertia2.w": "rad/s",
+    "loadInertia3.w": "rad/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 329687,
+   "record": {
+    "schema": 1,
+    "record_id": "a29c87524b5615d5280cd734572f12f271f815a7b2d8dfaabd6d16c24fb22165",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c5257df6a2e21340892b70ea4f03946feba96ac8fd3444068d99242c21d600d8",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.DC_CompareCharacteristics_80V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 329687,
+     "file": "DC_CompareCharacteristics_80V.npz",
+     "format": "npz",
+     "sha256": "039eeaa39eb2ba102293e823ff57501016a33fb60683ab3788f6e41bf1901fb6"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:35+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DFFREGL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DFFREGL_Delays",
+   "variables": [
+    "dFFREGL.dataOut[1]",
+    "dFFREGL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 10,
+    "time_events": 0,
+    "steps": 9345,
+    "function_evaluations": 9345,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.003935,
+    "simulation_time": 0.001466,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06980600004317239,
+    "samples": 2022,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4623,
+   "record": {
+    "schema": 1,
+    "record_id": "11d66f32a9b65832afe57d47d7840db34a09be2e5684c861b9541e48d175bb82",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "711fa1d08284cd0e73a08cbd4957a7dc06a5d1303ca0ecddd9feb505f61f3ffc",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DFFREGL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4623,
+     "file": "DFFREGL_Delays.npz",
+     "format": "npz",
+     "sha256": "4b892dd7723c4f8014d1b7220eb77ac94302a4595cce35b044ef121ed7af8ef1"
+    },
+    "run": {
+     "utc": "2026-12-15T16:35:49+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DFFREGSRL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DFFREGSRL_Delays",
+   "variables": [
+    "dFFREGSRL.dataOut[1]",
+    "dFFREGSRL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 7,
+    "time_events": 0,
+    "steps": 7632,
+    "function_evaluations": 7632,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.004042,
+    "simulation_time": 0.0015978,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.07034790003672242,
+    "samples": 2016,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5945,
+   "record": {
+    "schema": 1,
+    "record_id": "6173cbf3f2a503c97426db86556e86e3bba03f7c9c19ef7406e50dc9c1c487be",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8872d9d9fc6c0ede63ae39de27d24845629be9eaaf3ab88bb3118fba524d8bdb",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DFFREGSRL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5945,
+     "file": "DFFREGSRL_Delays.npz",
+     "format": "npz",
+     "sha256": "cdd5efe5aae1b61fe13576c92d7928c28e587befa0e6ff8ad8af7c91032ae056"
+    },
+    "run": {
+     "utc": "2026-12-15T16:36:26+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DLATREGL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DLATREGL_Delays",
+   "variables": [
+    "dLATREGL.dataOut[1]",
+    "dLATREGL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 10,
+    "time_events": 0,
+    "steps": 12625,
+    "function_evaluations": 12625,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0091308,
+    "simulation_time": 0.006049,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.07130830001551658,
+    "samples": 2022,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4638,
+   "record": {
+    "schema": 1,
+    "record_id": "db7d82c09a79eba73fb9a040b67f1d3b17dba4c48a934993ca061a7366b65186",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "65c2353fe9e34769c1c2dfe36cc8d4bd7faa1aee4a3a09fd06df629b3f04ca68",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DLATREGL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4638,
+     "file": "DLATREGL_Delays.npz",
+     "format": "npz",
+     "sha256": "71d6596f23169ceaed381dfdef47125dfdb254aeb12c6eca25617e66b9d94c8c"
+    },
+    "run": {
+     "utc": "2026-12-15T16:36:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DLATREGSRL_Delays",
+   "model": "ModelicaTest.Electrical.Digital.DLATREGSRL_Delays",
+   "variables": [
+    "dLATREGSRL.dataOut[1]",
+    "dLATREGSRL.dataOut[2]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 13,
+    "time_events": 0,
+    "steps": 14024,
+    "function_evaluations": 14024,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0085111,
+    "simulation_time": 0.0053876,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.07649230002425611,
+    "samples": 2028,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4682,
+   "record": {
+    "schema": 1,
+    "record_id": "c038fda99cb96d6770bd5d44ab0ba0a30bddc234b36598c3189a4c6fbb4c939e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "bbeaaa311f821861861b16173ddfcc04d4bdc0133358f6514f303286f881fe9c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.DLATREGSRL_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4682,
+     "file": "DLATREGSRL_Delays.npz",
+     "format": "npz",
+     "sha256": "3fa03fb62eab29e9af34a78bec90854c6193bafb88597056c43d88ebdc99259f"
+    },
+    "run": {
+     "utc": "2026-12-15T16:36:41+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeBridge2Pulse_60Hz",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeBridge2Pulse_60Hz",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 13,
+    "time_events": 12,
+    "steps": 983,
+    "function_evaluations": 1178,
+    "jacobian_evaluations": 34,
+    "error_test_failures": 17,
+    "convergence_failures": 0,
+    "cpu_time": 0.0078466,
+    "simulation_time": 0.0039033,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08393530000466853,
+    "samples": 548,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "resistor.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5834,
+   "record": {
+    "schema": 1,
+    "record_id": "0f8c0f08217980e2ecec2850b580cc63ba395974efc3e203f6b4d1cc001cd011",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0cef822935871d81de5634bd1d0da802cd22937a66628abcf600adfc2268a640",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeBridge2Pulse_60Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5834,
+     "file": "DiodeBridge2Pulse_60Hz.npz",
+     "format": "npz",
+     "sha256": "27f111d8b8ad924107fe620dfa1cde07218a8edf839892fe2a2a65d4b0db68be"
+    },
+    "run": {
+     "utc": "2026-12-15T16:40:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeCenterTap2Pulse_60Hz",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2Pulse_60Hz",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 13,
+    "time_events": 12,
+    "steps": 1005,
+    "function_evaluations": 1197,
+    "jacobian_evaluations": 35,
+    "error_test_failures": 17,
+    "convergence_failures": 0,
+    "cpu_time": 0.0073337,
+    "simulation_time": 0.0032579,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.07537380000576377,
+    "samples": 548,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "resistor.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5839,
+   "record": {
+    "schema": 1,
+    "record_id": "2067235817e1f6812d855df7b58d1814276e9c10637d997a550fa55943569045",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "be8c6c28beda0ca9048ec82c31f81306dae509c919ae149f960f668f717156fc",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2Pulse_60Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5839,
+     "file": "DiodeCenterTap2Pulse_60Hz.npz",
+     "format": "npz",
+     "sha256": "e4a337680529d80d1e1703396a886547033cc1fa9e1977cfd5d6abc10b4a6b22"
+    },
+    "run": {
+     "utc": "2026-12-15T16:40:24+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeCenterTap2mPulse_5Phase",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2mPulse_5Phase",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 100,
+    "time_events": 50,
+    "steps": 1507,
+    "function_evaluations": 2122,
+    "jacobian_evaluations": 151,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.252912,
+    "simulation_time": 0.23686,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.3598066000267863,
+    "samples": 752,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "resistor.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6254,
+   "record": {
+    "schema": 1,
+    "record_id": "f69f1f04f09ed19fb6eeae91cf2ebb6dd452b73755d52ef51347d47cbcc1de37",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cfdc18df938d8dc927b21c20a59a4d0f796f5e7ab75328cb11ad2a6721b57fa4",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTap2mPulse_5Phase",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6254,
+     "file": "DiodeCenterTap2mPulse_5Phase.npz",
+     "format": "npz",
+     "sha256": "7ea0ffce500a6d723ac86f5234f4b90e954b97922c6c7019a6e34dda1a3e734f"
+    },
+    "run": {
+     "utc": "2026-12-15T16:49:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "DiodeCenterTapmPulse_5Phase",
+   "model": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTapmPulse_5Phase",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 50,
+    "time_events": 25,
+    "steps": 1172,
+    "function_evaluations": 1639,
+    "jacobian_evaluations": 76,
+    "error_test_failures": 26,
+    "convergence_failures": 0,
+    "cpu_time": 0.0146511,
+    "simulation_time": 0.009124,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.0975717999972403,
+    "samples": 627,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4209,
+   "record": {
+    "schema": 1,
+    "record_id": "e64b7fbe1010b7ae7e06ff88a349c514c58a6471582b990be7e5c06bf469ca52",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0314976998b4b0be2250c360d0eac67e9e9f2920be8a8854617be4355830fa4c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.DiodeCenterTapmPulse_5Phase",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4209,
+     "file": "DiodeCenterTapmPulse_5Phase.npz",
+     "format": "npz",
+     "sha256": "c8d2f5da2f2d16982e002403c69d05429af76491a31b33d79e74212de94b92de"
+    },
+    "run": {
+     "utc": "2026-12-15T16:48:55+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FourInverters_4V",
+   "model": "ModelicaTest.Electrical.Spice3.FourInverters_4V",
+   "variables": [
+    "mp1.S.v",
+    "mp2.S.v",
+    "mp3.S.v",
+    "mp4.S.v",
+    "time",
+    "v.p.v"
+   ],
+   "metrics": {
+    "state_events": 2,
+    "time_events": 2,
+    "steps": 2014,
+    "function_evaluations": 2030,
+    "jacobian_evaluations": 35,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0210189,
+    "simulation_time": 0.0102941,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.15343130001565441,
+    "samples": 2009,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "mp1.S.v": "V",
+    "mp2.S.v": "V",
+    "mp3.S.v": "V",
+    "mp4.S.v": "V",
+    "v.p.v": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 65742,
+   "record": {
+    "schema": 1,
+    "record_id": "fc85ebc9f7a331c78d614de795b48000a6aa8f2d539b0a4992b13da140cf79aa",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d02666ed2207726ed18bff7da37ebfdadc08bb0b8c8ccf96aec2f6581be6f613",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.FourInverters_4V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 65742,
+     "file": "FourInverters_4V.npz",
+     "format": "npz",
+     "sha256": "ccea701bb64d2c37aa4fa351c2a8b0adf39504a5aa022b07b590760dddd745fc"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:17+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FullAdder_SlowClock",
+   "model": "ModelicaTest.Electrical.Digital.FullAdder_SlowClock",
+   "variables": [
+    "c_out.y[1]",
+    "s.y[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 31,
+    "time_events": 6,
+    "steps": 35263,
+    "function_evaluations": 35263,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0114408,
+    "simulation_time": 0.007039,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09192960005020723,
+    "samples": 2071,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5534,
+   "record": {
+    "schema": 1,
+    "record_id": "a7e057b8705baae95fb4817995117a7d20cc9862234247a526458bdfd8fd8593",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "e28e091c3650aecda109d01c2cc1b00eba0aa755ca389dea86e8f2287dce193b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.FullAdder_SlowClock",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5534,
+     "file": "FullAdder_SlowClock.npz",
+     "format": "npz",
+     "sha256": "235f5e8e7ff0c4d3561605e2f01d32fe370bbc08ede125be543de05ced85924a"
+    },
+    "run": {
+     "utc": "2026-12-15T16:35:31+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "GenerationOfFMUs_5Hz",
+   "model": "ModelicaTest.Electrical.Analog.GenerationOfFMUs_5Hz",
+   "variables": [
+    "capacitor2a.v",
+    "capacitor2b.v",
+    "directInductor3.inductor.i",
+    "inductor4a.i",
+    "inductor4b.i",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1029,
+    "function_evaluations": 1040,
+    "jacobian_evaluations": 18,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.0066594,
+    "simulation_time": 0.0023132,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08670670003630221,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "capacitor2a.v": "V",
+    "capacitor2b.v": "V",
+    "directInductor3.inductor.i": "A",
+    "inductor4a.i": "A",
+    "inductor4b.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 25994,
+   "record": {
+    "schema": 1,
+    "record_id": "14ac246a3bc1597e05502f84fac5d8c743191be8b4e25745ef7108431c167d00",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8666ba9791875d65fb3b1e40e8f587b4d5492d393b94a2a2ab61e346fa48bbfb",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Analog.GenerationOfFMUs_5Hz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 25994,
+     "file": "GenerationOfFMUs_5Hz.npz",
+     "format": "npz",
+     "sha256": "77d754c400905f5c2af8ac4f647a1c238e177fa970937bc9bf6fb3b6f43e45a3"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:13+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "HalfControlledBridge2Pulse_Alpha60",
+   "model": "ModelicaTest.Electrical.PowerConverters.HalfControlledBridge2Pulse_Alpha60",
+   "variables": [
+    "meanCurrent.y",
+    "meanVoltage.y",
+    "resistor.i",
+    "rootMeanSquareVoltage.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 19,
+    "time_events": 10,
+    "steps": 685,
+    "function_evaluations": 816,
+    "jacobian_evaluations": 30,
+    "error_test_failures": 8,
+    "convergence_failures": 0,
+    "cpu_time": 0.0082261,
+    "simulation_time": 0.0039675,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09162929997546598,
+    "samples": 550,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "resistor.i": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5545,
+   "record": {
+    "schema": 1,
+    "record_id": "70ba477bb587d90ec8a7fe751c74257ac6a3c32a53538e6a5f98c05dd1cde3b6",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "98780c661be272e8141b01acc2002cf4b6657574a9ad643c17a51f27897a4641",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.PowerConverters.HalfControlledBridge2Pulse_Alpha60",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5545,
+     "file": "HalfControlledBridge2Pulse_Alpha60.npz",
+     "format": "npz",
+     "sha256": "a7c163cabfd146a75eea11bc0d42f64b05bb0c2180c5daed15d13beefa5e3c74"
+    },
+    "run": {
+     "utc": "2026-12-15T16:40:40+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "INV3S_Delays",
+   "model": "ModelicaTest.Electrical.Digital.INV3S_Delays",
+   "variables": [
+    "iNV3S.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 6,
+    "time_events": 0,
+    "steps": 8525,
+    "function_evaluations": 8525,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0039123,
+    "simulation_time": 0.0016108,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06440589996054769,
+    "samples": 2014,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6207,
+   "record": {
+    "schema": 1,
+    "record_id": "3edef4668175c3b89c3952d95a3682ed3f8fa6a2a1fd76a81b2d2622f1629b02",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "4718ce62a2fbc527ab7ac2b30b025f93add7131e8b35e1c56de627c9bf24ca1b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.INV3S_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6207,
+     "file": "INV3S_Delays.npz",
+     "format": "npz",
+     "sha256": "4a37f3814cf3b94d9c232901f5d3e2d1fc48c1b6206ff02e288dd489ac8f7a27"
+    },
+    "run": {
+     "utc": "2026-12-15T16:37:38+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MUX2x1_Delays",
+   "model": "ModelicaTest.Electrical.Digital.MUX2x1_Delays",
+   "variables": [
+    "Mux2x1.out",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 9,
+    "time_events": 0,
+    "steps": 11651,
+    "function_evaluations": 11651,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.016374,
+    "simulation_time": 0.0084502,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08091720001539215,
+    "samples": 2020,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5652,
+   "record": {
+    "schema": 1,
+    "record_id": "dc589e83b7fbc770649190e5e30bef8afb999cdc3147420ff592b68aff083838",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "d7c36db14b50ad00b42a22a50dd92c68b54ed5d91b60b90e9d4b929f14db7178",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.MUX2x1_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5652,
+     "file": "MUX2x1_Delays.npz",
+     "format": "npz",
+     "sha256": "9a3dea6102adb9ff822476df6f1d300fe4d58161b2d9092ee4d5df8eceea7b8e"
+    },
+    "run": {
+     "utc": "2026-12-15T16:37:51+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MultipleResonance_k08",
+   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.MultipleResonance_k08",
+   "variables": [
+    "currentSensor.abs_i",
+    "currentSensor.arg_i",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2008,
+    "function_evaluations": 2011,
+    "jacobian_evaluations": 34,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0116078,
+    "simulation_time": 0.004361,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08923130005132407,
+    "samples": 2002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "currentSensor.abs_i": "A",
+    "currentSensor.arg_i": "rad"
+   },
+   "display_units": {
+    "currentSensor.arg_i": "deg"
+   },
+   "format": "npz",
+   "bytes": 33952,
+   "record": {
+    "schema": 1,
+    "record_id": "d4a703884a35ba0d24d77b272bec99b6e6b04ccff282b557828dd90c6ad9ebfa",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7b6161c27b16b3b955708cd681f5204dfb1ffb7fcaa86a5452d3f1cf455cf1d1",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.MultipleResonance_k08",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 33952,
+     "file": "MultipleResonance_k08.npz",
+     "format": "npz",
+     "sha256": "3860cc3f1583ad22aa8cd958e0ddea1140e35898b0be8836024949ebd50a1af5"
+    },
+    "run": {
+     "utc": "2026-12-15T16:42:27+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MutualInductor",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.MutualInductor",
+   "variables": [
+    "load.v[3].im",
+    "mutualInductor.i[1].im",
+    "mutualInductor.i[1].re",
+    "mutualInductor.i[2].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 504,
+    "function_evaluations": 507,
+    "jacobian_evaluations": 9,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0056973,
+    "simulation_time": 0.0010956,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.0836486000334844,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "mutualInductor.i[1].re": "A",
+    "mutualInductor.i[1].im": "A",
+    "mutualInductor.i[2].re": "A",
+    "load.v[3].im": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 2963,
+   "record": {
+    "schema": 1,
+    "record_id": "83b01b9637cdcc4e9efd6de6ba5fe9246c91f1739a4bed19bfbcbf1d36b7742f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ba3b1caaaea261999ce4d79c31fe26a04a5156e290caad8906ec56dde1645266",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.MutualInductor",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 2963,
+     "file": "MutualInductor.npz",
+     "format": "npz",
+     "sha256": "1619d512b6f0b44daedd435757acc880ecb70eea1dfae0ad9aa40b2f7830f157"
+    },
+    "run": {
+     "utc": "2026-12-15T16:48:42+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "NRXFER_Delays",
+   "model": "ModelicaTest.Electrical.Digital.NRXFER_Delays",
+   "variables": [
+    "nRXFERGATE.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 6,
+    "time_events": 0,
+    "steps": 8858,
+    "function_evaluations": 8858,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0082578,
+    "simulation_time": 0.0057516,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06795679999049753,
+    "samples": 2014,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6230,
+   "record": {
+    "schema": 1,
+    "record_id": "853ab0ba5852be07fd1ab458c49ca9893a2216c568e5706a0b4043b3428d63ca",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "352668095b537ff646c5ff74b00a03162b884266123efbdbd3c213002dac754f",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.NRXFER_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6230,
+     "file": "NRXFER_Delays.npz",
+     "format": "npz",
+     "sha256": "32b326b4df5fa3b710ce2f52becc40c550660986921d3fc0436f25805bc3a1f3"
+    },
+    "run": {
+     "utc": "2026-12-15T16:37:22+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "NXFER_Delays",
+   "model": "ModelicaTest.Electrical.Digital.NXFER_Delays",
+   "variables": [
+    "nXFERGATE.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 6,
+    "time_events": 0,
+    "steps": 8858,
+    "function_evaluations": 8858,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0075988,
+    "simulation_time": 0.0052546,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06563710002228618,
+    "samples": 2014,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6227,
+   "record": {
+    "schema": 1,
+    "record_id": "758e348fb5a49e2974bc022c598edaf539daa2fc9726fed229a173f9f78d1eca",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1822e40bcdfa412c89d91381c8c649fd38d3f4b349c836129cb00bdea173e8e4",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.NXFER_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6227,
+     "file": "NXFER_Delays.npz",
+     "format": "npz",
+     "sha256": "70f6eb257085a45d5b304b2683c33887eb0b96c7197f235ac0ffef896a5a4866"
+    },
+    "run": {
+     "utc": "2026-12-15T16:37:06+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "PolyphaseBasicSourcesAndSensors",
+   "model": "ModelicaTest.Electrical.Polyphase.PolyphaseBasicSourcesAndSensors",
+   "variables": [
+    "R_6.i[1]",
+    "R_6.i[5]",
+    "R_cc.v[2]",
+    "R_cosc.v[1]",
+    "R_cv.v[3]",
+    "R_i1.i[1]",
+    "R_i2.i[1]",
+    "R_itr.i[1]",
+    "R_pin.v",
+    "R_sc.v[1]",
+    "R_tr.i[1]",
+    "aron.power",
+    "backTransformation[2,1].re",
+    "capacitor.i[1]",
+    "reactive.reactivePower",
+    "saturating.i[1]",
+    "time",
+    "varC.i[1]",
+    "varG.i[1]",
+    "varL.i[1]",
+    "varR.i[1]"
+   ],
+   "metrics": {
+    "state_events": 2,
+    "time_events": 3,
+    "steps": 582,
+    "function_evaluations": 616,
+    "jacobian_evaluations": 11,
+    "error_test_failures": 2,
+    "convergence_failures": 0,
+    "cpu_time": 0.0186542,
+    "simulation_time": 0.0053185,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.17297720001079142,
+    "samples": 510,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "aron.power": "W",
+    "reactive.reactivePower": "var",
+    "capacitor.i[1]": "A",
+    "saturating.i[1]": "A",
+    "R_tr.i[1]": "A",
+    "R_itr.i[1]": "A",
+    "varR.i[1]": "A",
+    "varG.i[1]": "A",
+    "varC.i[1]": "A",
+    "varL.i[1]": "A",
+    "R_i1.i[1]": "A",
+    "R_i2.i[1]": "A",
+    "R_cv.v[3]": "V",
+    "R_cc.v[2]": "V",
+    "R_cosc.v[1]": "V",
+    "R_sc.v[1]": "V",
+    "R_6.i[1]": "A",
+    "R_6.i[5]": "A",
+    "R_pin.v": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 42521,
+   "record": {
+    "schema": 1,
+    "record_id": "a3e8f71c16bbfb81e67024a5da75d4f1783bae117a2fd3853264194397082a5f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "2976aa9fb6dad96bbf32338d3e8ab3345bf7cbf89c80c7f6cadc7a9516a83a19",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Polyphase.PolyphaseBasicSourcesAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 42521,
+     "file": "PolyphaseBasicSourcesAndSensors.npz",
+     "format": "npz",
+     "sha256": "ed7660781ba34694eef8f40bea8ab305707bbaae5246ca410f459261fc8fe07d"
+    },
+    "run": {
+     "utc": "2026-12-15T16:33:12+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersDd",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDd",
+   "variables": [
+    "loadDd00.i[2].re",
+    "loadDd00.v[1].im",
+    "loadDd00.v[1].re",
+    "loadDd02.v[1].im",
+    "loadDd02.v[1].re",
+    "loadDd04.v[1].im",
+    "loadDd04.v[1].re",
+    "loadDd06.v[1].im",
+    "loadDd06.v[1].re",
+    "loadDd08.v[1].im",
+    "loadDd08.v[1].re",
+    "loadDd10.v[1].im",
+    "loadDd10.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 104,
+    "function_evaluations": 107,
+    "jacobian_evaluations": 2,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0334729,
+    "simulation_time": 0.0058848,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.518954599974677,
+    "samples": 102,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadDd00.v[1].re": "V",
+    "loadDd00.v[1].im": "V",
+    "loadDd02.v[1].re": "V",
+    "loadDd02.v[1].im": "V",
+    "loadDd04.v[1].re": "V",
+    "loadDd04.v[1].im": "V",
+    "loadDd06.v[1].re": "V",
+    "loadDd06.v[1].im": "V",
+    "loadDd08.v[1].re": "V",
+    "loadDd08.v[1].im": "V",
+    "loadDd10.v[1].re": "V",
+    "loadDd10.v[1].im": "V",
+    "loadDd00.i[2].re": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 4233,
+   "record": {
+    "schema": 1,
+    "record_id": "110b2b16c87ba6986282cfedbf04407cd3cd0c2d8c0d7d84750c9cb53cfbaf4f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "05856732268228ab77f5fa2114af2d01ceec1eeb5a7f2c3c6945a46ad2795c10",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 4233,
+     "file": "QuasiStaticTransformersDd.npz",
+     "format": "npz",
+     "sha256": "b314af1a53c4ae3ab37a1dcb7dd26c6c7627c5d34abc004a0e756fc8edb021f1"
+    },
+    "run": {
+     "utc": "2026-12-15T16:45:18+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersDy",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDy",
+   "variables": [
+    "loadDy01.i[2].re",
+    "loadDy01.v[1].im",
+    "loadDy01.v[1].re",
+    "loadDy03.v[1].im",
+    "loadDy03.v[1].re",
+    "loadDy05.v[1].im",
+    "loadDy05.v[1].re",
+    "loadDy07.v[1].im",
+    "loadDy07.v[1].re",
+    "loadDy09.v[1].im",
+    "loadDy09.v[1].re",
+    "loadDy11.v[1].im",
+    "loadDy11.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 104,
+    "function_evaluations": 107,
+    "jacobian_evaluations": 2,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0350297,
+    "simulation_time": 0.0053915,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.49103840003954247,
+    "samples": 102,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadDy01.v[1].re": "V",
+    "loadDy01.v[1].im": "V",
+    "loadDy03.v[1].re": "V",
+    "loadDy03.v[1].im": "V",
+    "loadDy05.v[1].re": "V",
+    "loadDy05.v[1].im": "V",
+    "loadDy07.v[1].re": "V",
+    "loadDy07.v[1].im": "V",
+    "loadDy09.v[1].re": "V",
+    "loadDy09.v[1].im": "V",
+    "loadDy11.v[1].re": "V",
+    "loadDy11.v[1].im": "V",
+    "loadDy01.i[2].re": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3619,
+   "record": {
+    "schema": 1,
+    "record_id": "824aba567a9073deb6cee0e9088e43f50fa503477edc1b1ba52362f8a1797b45",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0ab3335b0fe53137707db00a842ba3564d1cc8a1592c5c5a8eda879c83860cf8",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3619,
+     "file": "QuasiStaticTransformersDy.npz",
+     "format": "npz",
+     "sha256": "c52c1e9683a8e397c90cdb6725215510a1d9db2b9db0c8a1666246dff6507510"
+    },
+    "run": {
+     "utc": "2026-12-15T16:45:33+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersDz",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDz",
+   "variables": [
+    "loadDz00.i[2].re",
+    "loadDz00.v[1].im",
+    "loadDz00.v[1].re",
+    "loadDz02.v[1].im",
+    "loadDz02.v[1].re",
+    "loadDz04.v[1].im",
+    "loadDz04.v[1].re",
+    "loadDz06.v[1].im",
+    "loadDz06.v[1].re",
+    "loadDz08.v[1].im",
+    "loadDz08.v[1].re",
+    "loadDz10.v[1].im",
+    "loadDz10.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 104,
+    "function_evaluations": 107,
+    "jacobian_evaluations": 2,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0360849,
+    "simulation_time": 0.0060244,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.5090048999991268,
+    "samples": 102,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadDz00.v[1].re": "V",
+    "loadDz00.v[1].im": "V",
+    "loadDz02.v[1].re": "V",
+    "loadDz02.v[1].im": "V",
+    "loadDz04.v[1].re": "V",
+    "loadDz04.v[1].im": "V",
+    "loadDz06.v[1].re": "V",
+    "loadDz06.v[1].im": "V",
+    "loadDz08.v[1].re": "V",
+    "loadDz08.v[1].im": "V",
+    "loadDz10.v[1].re": "V",
+    "loadDz10.v[1].im": "V",
+    "loadDz00.i[2].re": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3845,
+   "record": {
+    "schema": 1,
+    "record_id": "2b0064bcb385190863716db978cea01714882813a3b79512fd49483c2311bd46",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ef77e5b2c36e7f45b0bc247ca1b93d2a78f4a2a309d4fe8bf176473d8f5234d6",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersDz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3845,
+     "file": "QuasiStaticTransformersDz.npz",
+     "format": "npz",
+     "sha256": "efbc9f6c2947eb4ab41291e49d34552a029d229474aad11bdae6539b165992b2"
+    },
+    "run": {
+     "utc": "2026-12-15T16:45:49+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersYd",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYd",
+   "variables": [
+    "loadYd01.i[2].re",
+    "loadYd01.v[1].im",
+    "loadYd01.v[1].re",
+    "loadYd03.v[1].im",
+    "loadYd03.v[1].re",
+    "loadYd05.v[1].im",
+    "loadYd05.v[1].re",
+    "loadYd07.v[1].im",
+    "loadYd07.v[1].re",
+    "loadYd09.v[1].im",
+    "loadYd09.v[1].re",
+    "loadYd11.v[1].im",
+    "loadYd11.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 104,
+    "function_evaluations": 107,
+    "jacobian_evaluations": 2,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0338879,
+    "simulation_time": 0.0061316,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.5186047999886796,
+    "samples": 102,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadYd01.v[1].re": "V",
+    "loadYd01.v[1].im": "V",
+    "loadYd03.v[1].re": "V",
+    "loadYd03.v[1].im": "V",
+    "loadYd05.v[1].re": "V",
+    "loadYd05.v[1].im": "V",
+    "loadYd07.v[1].re": "V",
+    "loadYd07.v[1].im": "V",
+    "loadYd09.v[1].re": "V",
+    "loadYd09.v[1].im": "V",
+    "loadYd11.v[1].re": "V",
+    "loadYd11.v[1].im": "V",
+    "loadYd01.i[2].re": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3635,
+   "record": {
+    "schema": 1,
+    "record_id": "3d02b816392a3bfc376dc677b08f407ddbf68164c20e8bd2dbc26fa785db54ef",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ba876c6b7835590ca4346cb7f6a2c0f3e64b9d433efbadcc2834c5a073eeee4c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3635,
+     "file": "QuasiStaticTransformersYd.npz",
+     "format": "npz",
+     "sha256": "a90fec916c74b8bbc60c2352a3c52f54240168312ccbc8df4e10788da5eaea19"
+    },
+    "run": {
+     "utc": "2026-12-15T16:46:03+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersYy",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYy",
+   "variables": [
+    "loadYy00.i[2].re",
+    "loadYy00.v[1].im",
+    "loadYy00.v[1].re",
+    "loadYy02.v[1].im",
+    "loadYy02.v[1].re",
+    "loadYy04.v[1].im",
+    "loadYy04.v[1].re",
+    "loadYy06.v[1].im",
+    "loadYy06.v[1].re",
+    "loadYy08.v[1].im",
+    "loadYy08.v[1].re",
+    "loadYy10.v[1].im",
+    "loadYy10.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 104,
+    "function_evaluations": 107,
+    "jacobian_evaluations": 2,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0355119,
+    "simulation_time": 0.0064891,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.5196781000122428,
+    "samples": 102,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadYy00.v[1].re": "V",
+    "loadYy00.v[1].im": "V",
+    "loadYy02.v[1].re": "V",
+    "loadYy02.v[1].im": "V",
+    "loadYy04.v[1].re": "V",
+    "loadYy04.v[1].im": "V",
+    "loadYy06.v[1].re": "V",
+    "loadYy06.v[1].im": "V",
+    "loadYy08.v[1].re": "V",
+    "loadYy08.v[1].im": "V",
+    "loadYy10.v[1].re": "V",
+    "loadYy10.v[1].im": "V",
+    "loadYy00.i[2].re": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3630,
+   "record": {
+    "schema": 1,
+    "record_id": "11bdfc49894cbfe13e582bd931d01a2972d4c1bf57b0fe93d64e796bc52cb08e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "eb90c1969ea418db8a2aa99be1a5ccd4eaf40340a5a7b89757c30556a19dcf76",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3630,
+     "file": "QuasiStaticTransformersYy.npz",
+     "format": "npz",
+     "sha256": "68278b36848f79fb67d9c5b67b0298a8b08636230ee1db749c60c6b6562656eb"
+    },
+    "run": {
+     "utc": "2026-12-15T16:46:17+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticTransformersYz",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYz",
+   "variables": [
+    "loadYz01.i[2].re",
+    "loadYz01.v[1].im",
+    "loadYz01.v[1].re",
+    "loadYz03.v[1].im",
+    "loadYz03.v[1].re",
+    "loadYz05.v[1].im",
+    "loadYz05.v[1].re",
+    "loadYz07.v[1].im",
+    "loadYz07.v[1].re",
+    "loadYz09.v[1].im",
+    "loadYz09.v[1].re",
+    "loadYz11.v[1].im",
+    "loadYz11.v[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 104,
+    "function_evaluations": 107,
+    "jacobian_evaluations": 2,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0363799,
+    "simulation_time": 0.0069152,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.499518700002227,
+    "samples": 102,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadYz01.v[1].re": "V",
+    "loadYz01.v[1].im": "V",
+    "loadYz03.v[1].re": "V",
+    "loadYz03.v[1].im": "V",
+    "loadYz05.v[1].re": "V",
+    "loadYz05.v[1].im": "V",
+    "loadYz07.v[1].re": "V",
+    "loadYz07.v[1].im": "V",
+    "loadYz09.v[1].re": "V",
+    "loadYz09.v[1].im": "V",
+    "loadYz11.v[1].re": "V",
+    "loadYz11.v[1].im": "V",
+    "loadYz01.i[2].re": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 3809,
+   "record": {
+    "schema": 1,
+    "record_id": "cbc52ed49bf0543b17f5f1f64b5fa84b0989812b1c317dfb50b8048ca674353f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a8b9c3267791169659e94c4ead7ad4bb730632946307c9490f5ae984de769ea9",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Machines.QuasiStaticTransformersYz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 3809,
+     "file": "QuasiStaticTransformersYz.npz",
+     "format": "npz",
+     "sha256": "4fc47931061f247fe0497868210b90a8b1649c514f51b5226771d26b56c2b8ed"
+    },
+    "run": {
+     "utc": "2026-12-15T16:46:31+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Rectifier_230V",
+   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Rectifier_230V",
+   "variables": [
+    "iAC.mean1.y",
+    "iAC.mean2.y",
+    "iDC2.mean.y",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 100,
+    "time_events": 50,
+    "steps": 9288,
+    "function_evaluations": 11702,
+    "jacobian_evaluations": 253,
+    "error_test_failures": 178,
+    "convergence_failures": 0,
+    "cpu_time": 0.0533667,
+    "simulation_time": 0.0389544,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09253259998513386,
+    "samples": 2252,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-06
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 8223,
+   "record": {
+    "schema": 1,
+    "record_id": "4649ed84c65d25289a72d13f8df18d4f0b570a1eaebe89d4b7aa1415d224d424",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "050fb05872d378bf600c7eb462ff1a28b19380732a4e0825eda3eaa2a8baa974",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 1.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Rectifier_230V",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 8223,
+     "file": "Rectifier_230V.npz",
+     "format": "npz",
+     "sha256": "c794d8a7e895388a03c39ae646dac154dbdf7a6ad02697efec1ffc3bddf0fbce"
+    },
+    "run": {
+     "utc": "2026-12-15T16:51:00+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ReferenceSourceAndSensors",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.ReferenceSourceAndSensors",
+   "variables": [
+    "frequencySensor.f",
+    "frequencySensor1.f",
+    "inductor.i[1].im",
+    "inductor.i[1].re",
+    "load.v[2].re",
+    "load2.v[1].im",
+    "load2.v[1].re",
+    "referenceSensor.gamma",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 504,
+    "function_evaluations": 507,
+    "jacobian_evaluations": 9,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0072389,
+    "simulation_time": 0.0016407,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.11032600002363324,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "frequencySensor.f": "Hz",
+    "frequencySensor1.f": "Hz",
+    "referenceSensor.gamma": "rad",
+    "inductor.i[1].re": "A",
+    "inductor.i[1].im": "A",
+    "load.v[2].re": "V",
+    "load2.v[1].re": "V",
+    "load2.v[1].im": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6498,
+   "record": {
+    "schema": 1,
+    "record_id": "9e6fdee1066754989e3b282772cea42b3c9085ac556422268930543f629b51ea",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "5bfd2fdd9ca8409bfcbe65337f2d72695b003759ca3e74af945698f7228c815a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.ReferenceSourceAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6498,
+     "file": "ReferenceSourceAndSensors.npz",
+     "format": "npz",
+     "sha256": "a37a3b76253ae1796980730242494b08965b41d88e30f9a1365b7c644b920653"
+    },
+    "run": {
+     "utc": "2026-12-15T16:47:28+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMPM_NoLoad_FastRamp",
+   "model": "ModelicaTest.Electrical.Machines.SMPM_NoLoad_FastRamp",
+   "variables": [
+    "hallSensor.y",
+    "time",
+    "toSpacePhasor.y[1]",
+    "toSpacePhasor.y[2]"
+   ],
+   "metrics": {
+    "state_events": 15,
+    "time_events": 0,
+    "steps": 3245,
+    "function_evaluations": 3294,
+    "jacobian_evaluations": 65,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0195659,
+    "simulation_time": 0.0104029,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06592760002240539,
+    "samples": 3230,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "hallSensor.y": "rad"
+   },
+   "display_units": {
+    "hallSensor.y": "deg"
+   },
+   "format": "npz",
+   "bytes": 53416,
+   "record": {
+    "schema": 1,
+    "record_id": "8f9789e3790a624e1d0628a8f6fcd525737bb4ffb10ce5ccca67ade0cc9e4bf7",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9a093171282908eed5b4f0682f4d1c8ba651e6369ece69f664bfc5aac59ff664",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SMPM_NoLoad_FastRamp",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 53416,
+     "file": "SMPM_NoLoad_FastRamp.npz",
+     "format": "npz",
+     "sha256": "c4fb4abd19d9ef69f61d809fa90f516929090c575e553c1ea0a0bf827d3f86ae"
+    },
+    "run": {
+     "utc": "2026-12-15T16:50:45+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMPM_VoltageSource_HalfLoad",
+   "model": "ModelicaTest.Electrical.Machines.SMPM_VoltageSource_HalfLoad",
+   "variables": [
+    "inertiaLoad.w",
+    "smpm.idq_sr[1]",
+    "smpm.idq_sr[2]",
+    "smpm.is[1]",
+    "smpm.is[2]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 4260,
+    "function_evaluations": 4362,
+    "jacobian_evaluations": 72,
+    "error_test_failures": 20,
+    "convergence_failures": 0,
+    "cpu_time": 0.042852,
+    "simulation_time": 0.0274096,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.15257969999220222,
+    "samples": 4002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-07
+   },
+   "units": {
+    "inertiaLoad.w": "rad/s",
+    "smpm.is[1]": "A",
+    "smpm.is[2]": "A",
+    "smpm.idq_sr[1]": "A",
+    "smpm.idq_sr[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 146004,
+   "record": {
+    "schema": 1,
+    "record_id": "5d2188017e8c45e1080cde28c393436d70f0a67b009d65228821ad3848e6c937",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "bbf5a169073fb0ebd5286f53f1138ffe604cec59f7eb291b4ce507c5d4b34b59",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SMPM_VoltageSource_HalfLoad",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 146004,
+     "file": "SMPM_VoltageSource_HalfLoad.npz",
+     "format": "npz",
+     "sha256": "7a676ef95e45e39e2864fdede11524220c4e2e40e856b1a80527718e38902c72"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:41+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SM_ElectricalExcitedDataRecord",
+   "model": "ModelicaTest.Electrical.Machines.SM_ElectricalExcitedDataRecord",
+   "variables": [
+    "load.v[1]",
+    "smee.ie",
+    "smee.is[1]",
+    "smee.is[2]",
+    "smee.tauElectrical",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 567,
+    "function_evaluations": 583,
+    "jacobian_evaluations": 10,
+    "error_test_failures": 2,
+    "convergence_failures": 0,
+    "cpu_time": 0.0105009,
+    "simulation_time": 0.0024302,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1130859000259079,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "smee.is[1]": "A",
+    "smee.is[2]": "A",
+    "smee.ie": "A",
+    "smee.tauElectrical": "N.m",
+    "load.v[1]": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 22196,
+   "record": {
+    "schema": 1,
+    "record_id": "fb0147033c13e49b092251d3ffbb1691f376834ed2a5362587fa90197bfdbe10",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "408d199f7863b61ceddb4cdb1e2109630d4a350e31542a477a4a2e880bb8de4a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SM_ElectricalExcitedDataRecord",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 22196,
+     "file": "SM_ElectricalExcitedDataRecord.npz",
+     "format": "npz",
+     "sha256": "61175a02147db4ed67588abc8f51280a634c639602162ae56149fe761f261f32"
+    },
+    "run": {
+     "utc": "2026-12-15T16:48:05+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "ShowImpedance_Qnom7200",
+   "model": "ModelicaTest.Electrical.Batteries.ShowImpedance_Qnom7200",
+   "variables": [
+    "impedance.z.im",
+    "impedance.z.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 5000,
+    "function_evaluations": 5000,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0082184,
+    "simulation_time": 0.0032089,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09137089998694137,
+    "samples": 5002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "impedance.z.re": "Ohm",
+    "impedance.z.im": "Ohm"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 82272,
+   "record": {
+    "schema": 1,
+    "record_id": "7ec75c67237a54836b52c7a245496927d10dcbc13646d5e98e436c59c61dd495",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "32f57bf0538a40b51514c7d53d98e165ab67e64dd6b798ba765a19970df45ea0",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Batteries.ShowImpedance_Qnom7200",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 82272,
+     "file": "ShowImpedance_Qnom7200.npz",
+     "format": "npz",
+     "sha256": "80b50983226c9dd88bf602e211f6b4541d1936a41a653b33ce6a286a92a16278"
+    },
+    "run": {
+     "utc": "2026-12-15T16:38:50+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SpacePhasorAndSymmetricalComponentsBlocks",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.SpacePhasorAndSymmetricalComponentsBlocks",
+   "variables": [
+    "fromSpacePhasor.y[1].re",
+    "fromSpacePhasor.y[2].im",
+    "fromSpacePhasor2.y[2].re",
+    "fromSymmetricalComponents.y[2].re",
+    "fromSymmetricalComponents.y[3].im",
+    "symmetricalComponents.y[2].im",
+    "symmetricalComponents.y[2].re",
+    "time",
+    "toSpacePhasor.y[1]",
+    "toSpacePhasor.y[2]"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0022019,
+    "simulation_time": 0.000631,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.03819170000497252,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 22563,
+   "record": {
+    "schema": 1,
+    "record_id": "102984b33fc4ef5ea0a6338363714a8d7ba6807c2aa17824c574821358a3682c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7c1b327ca391b319257ac802484891b94312846d3397f10130048981dde4ee96",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.SpacePhasorAndSymmetricalComponentsBlocks",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 22563,
+     "file": "SpacePhasorAndSymmetricalComponentsBlocks.npz",
+     "format": "npz",
+     "sha256": "902f10625bb983915675341be4e2660396cd610c6fbf13d4f12ed92356415596"
+    },
+    "run": {
+     "utc": "2026-12-15T16:51:17+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SpacePhasorsBlocksComponentsAndFunctions",
+   "model": "ModelicaTest.Electrical.Machines.SpacePhasorsBlocksComponentsAndFunctions",
+   "variables": [
+    "fp[1]",
+    "fp[2]",
+    "fromPolar.y[1]",
+    "fromPolar.y[2]",
+    "fsp[1]",
+    "fsp[3]",
+    "load.i[1]",
+    "load.i[2]",
+    "qrms",
+    "quasiRMS.y",
+    "rot[1]",
+    "rot[2]",
+    "rotator.spacePhasor_b.v_[1]",
+    "rotator.spacePhasor_b.v_[2]",
+    "time",
+    "tp"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0052681,
+    "simulation_time": 0.0022987,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08712520002154633,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "load.i[1]": "A",
+    "load.i[2]": "A",
+    "rotator.spacePhasor_b.v_[1]": "V",
+    "rotator.spacePhasor_b.v_[2]": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 45674,
+   "record": {
+    "schema": 1,
+    "record_id": "f7a345b8f135108079aa60dbd8960b15436ccac8dd8040f99b6d677ee160d475",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6088215f5807f27c2bf5fac7ae13b4c00070b041df4deaa5656234f47d303e53",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.SpacePhasorsBlocksComponentsAndFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 45674,
+     "file": "SpacePhasorsBlocksComponentsAndFunctions.npz",
+     "format": "npz",
+     "sha256": "74b443670bc5f623eb63add6d40c3a12c1c92d8d222ffd37d71ea5c4ce14f17c"
+    },
+    "run": {
+     "utc": "2026-12-15T16:46:44+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Spice3Modelcards",
+   "model": "ModelicaTest.Electrical.Spice3.Spice3Modelcards",
+   "variables": [],
+   "bytes": 0,
+   "metrics": {},
+   "failed": true
+  },
+  {
+   "name": "Spice3SourcesBasicAndPoly",
+   "model": "ModelicaTest.Electrical.Spice3.Spice3SourcesBasicAndPoly",
+   "variables": [
+    "C1.v",
+    "L1.i",
+    "R_L2.v",
+    "R_e.v",
+    "R_epoly.v",
+    "R_fl.v",
+    "R_fpoly.v",
+    "R_g.v",
+    "R_gpoly.v",
+    "R_hl.v",
+    "R_hpoly.v",
+    "R_i_constant.v",
+    "R_i_exp.v",
+    "R_i_pulse.v",
+    "R_i_pwl.v",
+    "R_i_sffm.v",
+    "R_i_sin.v",
+    "R_v_constant.v",
+    "R_v_exp.v",
+    "R_v_pulse.v",
+    "R_v_pwl.v",
+    "R_v_sffm.v",
+    "R_v_sin.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 8,
+    "time_events": 2,
+    "steps": 610,
+    "function_evaluations": 697,
+    "jacobian_evaluations": 16,
+    "error_test_failures": 8,
+    "convergence_failures": 0,
+    "cpu_time": 0.0052935,
+    "simulation_time": 0.0012019,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08979369996814057,
+    "samples": 520,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "R_v_constant.v": "V",
+    "R_v_sin.v": "V",
+    "R_v_exp.v": "V",
+    "R_v_pulse.v": "V",
+    "R_v_pwl.v": "V",
+    "R_v_sffm.v": "V",
+    "R_i_constant.v": "V",
+    "R_i_sin.v": "V",
+    "R_i_exp.v": "V",
+    "R_i_pulse.v": "V",
+    "R_i_pwl.v": "V",
+    "R_i_sffm.v": "V",
+    "R_e.v": "V",
+    "R_g.v": "V",
+    "R_hl.v": "V",
+    "R_fl.v": "V",
+    "L1.i": "A",
+    "R_L2.v": "V",
+    "C1.v": "V",
+    "R_epoly.v": "V",
+    "R_gpoly.v": "V",
+    "R_hpoly.v": "V",
+    "R_fpoly.v": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 63114,
+   "record": {
+    "schema": 1,
+    "record_id": "5be2752afbff78832d4cb8164b6a777677ef50667785e0cb1fb1897c41c97da1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0839fc1471ec53a5517fbeb337fb498fc5371abb249532f259125447a03a17d8",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Spice3.Spice3SourcesBasicAndPoly",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 63114,
+     "file": "Spice3SourcesBasicAndPoly.npz",
+     "format": "npz",
+     "sha256": "628f58f620341addbf62e23aa5f73526e5e42c8d6a872be1134e4e0e38a88099"
+    },
+    "run": {
+     "utc": "2026-12-15T17:50:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SuperCapDischargeCharge_400A",
+   "model": "ModelicaTest.Electrical.Batteries.SuperCapDischargeCharge_400A",
+   "variables": [
+    "energy.y",
+    "superCap.capacitor.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 20,
+    "time_events": 0,
+    "steps": 5091,
+    "function_evaluations": 5179,
+    "jacobian_evaluations": 101,
+    "error_test_failures": 3,
+    "convergence_failures": 0,
+    "cpu_time": 0.0163869,
+    "simulation_time": 0.0059961,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.07716730004176497,
+    "samples": 5042,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-06
+   },
+   "units": {
+    "energy.y": "J",
+    "superCap.capacitor.v": "V"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 51179,
+   "record": {
+    "schema": 1,
+    "record_id": "d1311729cfc49eba2281ba3a1a355aa646048faffc3af17a249a68c1d0a78d77",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "c084b34c67c29b75064716591e83f5864085ea354a06c7518cf5e591d7306460",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 1.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Batteries.SuperCapDischargeCharge_400A",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 51179,
+     "file": "SuperCapDischargeCharge_400A.npz",
+     "format": "npz",
+     "sha256": "2bf620feb60ad0829a60fb4a8f1a84f44110b4f86d114839766895b5961e25d4"
+    },
+    "run": {
+     "utc": "2026-12-15T16:38:36+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestSensors_RL",
+   "model": "ModelicaTest.Electrical.QuasiStatic.Polyphase.TestSensors_RL",
+   "variables": [
+    "feedbackPAron.y",
+    "feedbackQ.y",
+    "resistor.i[1].im",
+    "resistor.i[1].re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1003,
+    "function_evaluations": 1006,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0116405,
+    "simulation_time": 0.0038809,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.13465060002636164,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "resistor.i[1].re": "A",
+    "resistor.i[1].im": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5740,
+   "record": {
+    "schema": 1,
+    "record_id": "b22190a598eb8bef8bf90291af2798477b675ae61a559c2943e028379f82a780",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cbddb586f739136eacc9b941e63c61602ebe9555227640420fad40399b58022f",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.Polyphase.TestSensors_RL",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5740,
+     "file": "TestSensors_RL.npz",
+     "format": "npz",
+     "sha256": "667219d1036b10cc9534371cca17bbbfc8189267edac91dae8550b4abb7f58b1"
+    },
+    "run": {
+     "utc": "2026-12-15T16:42:45+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "Transformer_n10",
+   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Transformer_n10",
+   "variables": [
+    "idealTransformer.i1.im",
+    "idealTransformer.i1.re",
+    "idealTransformer.v2.im",
+    "idealTransformer.v2.re",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 504,
+    "function_evaluations": 507,
+    "jacobian_evaluations": 9,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0039936,
+    "simulation_time": 0.0005163,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.07116089999908581,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "idealTransformer.v2.re": "V",
+    "idealTransformer.v2.im": "V",
+    "idealTransformer.i1.re": "A",
+    "idealTransformer.i1.im": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 13522,
+   "record": {
+    "schema": 1,
+    "record_id": "0e628ec8a1b0f870b112f0f850e61d62ccc3710dc67659a3288bc57950b20290",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "5331101afaf0e95f9d4af8891daee5259e8978b06e512e4131e38c64cb87321b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Transformer_n10",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 13522,
+     "file": "Transformer_n10.npz",
+     "format": "npz",
+     "sha256": "29ce1d631aba452c62c4befee525827b50673616dfcf78627fd82c920369acdd"
+    },
+    "run": {
+     "utc": "2026-12-15T16:42:10+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersDd",
+   "model": "ModelicaTest.Electrical.Machines.TransformersDd",
+   "variables": [
+    "loadDd00.i[2]",
+    "loadDd00.v[1]",
+    "loadDd02.v[1]",
+    "loadDd04.v[1]",
+    "loadDd06.v[1]",
+    "loadDd08.v[1]",
+    "loadDd10.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1053,
+    "function_evaluations": 1062,
+    "jacobian_evaluations": 18,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0590356,
+    "simulation_time": 0.0416208,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.2507962000090629,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadDd00.v[1]": "V",
+    "loadDd02.v[1]": "V",
+    "loadDd04.v[1]": "V",
+    "loadDd06.v[1]": "V",
+    "loadDd08.v[1]": "V",
+    "loadDd10.v[1]": "V",
+    "loadDd00.i[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30822,
+   "record": {
+    "schema": 1,
+    "record_id": "94fcc9b9e520a80d36beebcc439782e802332125426e5d08142b87e6a3c9aef0",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7c1e813ea3cdf620d2301a553db1d4cfea427cbe2b0ca91d66f4081cff03fba1",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersDd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30822,
+     "file": "TransformersDd.npz",
+     "format": "npz",
+     "sha256": "b16635d8098646053683156ace1cc90d039db330a8eff685945fae3d4207fea1"
+    },
+    "run": {
+     "utc": "2026-12-15T16:43:02+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersDy",
+   "model": "ModelicaTest.Electrical.Machines.TransformersDy",
+   "variables": [
+    "loadDy01.i[2]",
+    "loadDy01.v[1]",
+    "loadDy03.v[1]",
+    "loadDy05.v[1]",
+    "loadDy07.v[1]",
+    "loadDy09.v[1]",
+    "loadDy11.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1050,
+    "function_evaluations": 1058,
+    "jacobian_evaluations": 18,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0545087,
+    "simulation_time": 0.0415065,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.24871839996194467,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadDy01.v[1]": "V",
+    "loadDy03.v[1]": "V",
+    "loadDy05.v[1]": "V",
+    "loadDy07.v[1]": "V",
+    "loadDy09.v[1]": "V",
+    "loadDy11.v[1]": "V",
+    "loadDy01.i[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30687,
+   "record": {
+    "schema": 1,
+    "record_id": "eb3dd8e608183d1a942aa2ce9a0f63baf17231ee9b05e33fb81893d582c7ce69",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "251748306be123945929b4d0f1d1dba7104692213539c9288d40def39eee1a24",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersDy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30687,
+     "file": "TransformersDy.npz",
+     "format": "npz",
+     "sha256": "48549a2c9de5c196bd90ddaca5c2cab0305745373c86311885ce61d8d6d573fa"
+    },
+    "run": {
+     "utc": "2026-12-15T16:43:19+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersDz",
+   "model": "ModelicaTest.Electrical.Machines.TransformersDz",
+   "variables": [
+    "loadDz00.i[2]",
+    "loadDz00.v[1]",
+    "loadDz02.v[1]",
+    "loadDz04.v[1]",
+    "loadDz06.v[1]",
+    "loadDz08.v[1]",
+    "loadDz10.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1041,
+    "function_evaluations": 1059,
+    "jacobian_evaluations": 19,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0427017,
+    "simulation_time": 0.0317827,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.21861029998399317,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadDz00.v[1]": "V",
+    "loadDz02.v[1]": "V",
+    "loadDz04.v[1]": "V",
+    "loadDz06.v[1]": "V",
+    "loadDz08.v[1]": "V",
+    "loadDz10.v[1]": "V",
+    "loadDz00.i[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30623,
+   "record": {
+    "schema": 1,
+    "record_id": "6c869ebcf8b776675a94d54fbeaa20807a744780b6a4d434f22d226a484a6323",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "9dbb79eab1c452aba6224d97cb0ca6b3e04ec6cbc7ef72f8fc4dc6c0b8086fe7",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersDz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30623,
+     "file": "TransformersDz.npz",
+     "format": "npz",
+     "sha256": "07c863ee6b23a4a9d9a9a3e74c0ed5c710fccbed45e2c8819aedba180953cf4e"
+    },
+    "run": {
+     "utc": "2026-12-15T16:43:43+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersYd",
+   "model": "ModelicaTest.Electrical.Machines.TransformersYd",
+   "variables": [
+    "loadYd01.i[2]",
+    "loadYd01.v[1]",
+    "loadYd03.v[1]",
+    "loadYd05.v[1]",
+    "loadYd07.v[1]",
+    "loadYd09.v[1]",
+    "loadYd11.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1056,
+    "function_evaluations": 1078,
+    "jacobian_evaluations": 19,
+    "error_test_failures": 2,
+    "convergence_failures": 0,
+    "cpu_time": 0.0575422,
+    "simulation_time": 0.0441072,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.2526015999610536,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadYd01.v[1]": "V",
+    "loadYd03.v[1]": "V",
+    "loadYd05.v[1]": "V",
+    "loadYd07.v[1]": "V",
+    "loadYd09.v[1]": "V",
+    "loadYd11.v[1]": "V",
+    "loadYd01.i[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30598,
+   "record": {
+    "schema": 1,
+    "record_id": "6343b86040d4a01daf59660185751bdd67f0e96bb52fad1ebd5bb5efc5b6dee6",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "0c6864595c8e6044e7c3888421a4b467016d5ea258b5e0df4d02f67eae6799f7",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersYd",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30598,
+     "file": "TransformersYd.npz",
+     "format": "npz",
+     "sha256": "b54da3fbc9c5a2574bb33ae17e72f55cd0d170370ce6a3cad14ee66a8b64b61d"
+    },
+    "run": {
+     "utc": "2026-12-15T16:44:07+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersYy",
+   "model": "ModelicaTest.Electrical.Machines.TransformersYy",
+   "variables": [
+    "loadYy00.i[2]",
+    "loadYy00.v[1]",
+    "loadYy02.v[1]",
+    "loadYy04.v[1]",
+    "loadYy06.v[1]",
+    "loadYy08.v[1]",
+    "loadYy10.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1042,
+    "function_evaluations": 1062,
+    "jacobian_evaluations": 19,
+    "error_test_failures": 1,
+    "convergence_failures": 0,
+    "cpu_time": 0.0556251,
+    "simulation_time": 0.0423508,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.24950979999266565,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadYy00.v[1]": "V",
+    "loadYy02.v[1]": "V",
+    "loadYy04.v[1]": "V",
+    "loadYy06.v[1]": "V",
+    "loadYy08.v[1]": "V",
+    "loadYy10.v[1]": "V",
+    "loadYy00.i[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30610,
+   "record": {
+    "schema": 1,
+    "record_id": "782b55fa0f5a76ee976607f03667fbeae87984736c801454d1ef348670de71b5",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "dfd75dead49d4bb9c3aa411cef811521decab14d742d2b6c323f9934b5c096f5",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersYy",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30610,
+     "file": "TransformersYy.npz",
+     "format": "npz",
+     "sha256": "af864abc47a05966ef8e89b95baa24951c3ee5f20f0b2455db31c45538e65b59"
+    },
+    "run": {
+     "utc": "2026-12-15T16:44:30+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransformersYz",
+   "model": "ModelicaTest.Electrical.Machines.TransformersYz",
+   "variables": [
+    "loadYz01.i[2]",
+    "loadYz01.v[1]",
+    "loadYz03.v[1]",
+    "loadYz05.v[1]",
+    "loadYz07.v[1]",
+    "loadYz09.v[1]",
+    "loadYz11.v[1]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1051,
+    "function_evaluations": 1064,
+    "jacobian_evaluations": 18,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0449845,
+    "simulation_time": 0.0336944,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.22455030004493892,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "loadYz01.v[1]": "V",
+    "loadYz03.v[1]": "V",
+    "loadYz05.v[1]": "V",
+    "loadYz07.v[1]": "V",
+    "loadYz09.v[1]": "V",
+    "loadYz11.v[1]": "V",
+    "loadYz01.i[2]": "A"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30718,
+   "record": {
+    "schema": 1,
+    "record_id": "d7840b442a45448bbf09e9834b0fd6127ed5f8d9d932a5ba8fac1561ffe16524",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "db7cf284913f10da341b066a99aa9503eb7640a7efafcaaebab33f68d169b42b",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Machines.TransformersYz",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30718,
+     "file": "TransformersYz.npz",
+     "format": "npz",
+     "sha256": "47e465a0308d0e89a0ed58c9152ea12191b689f52e6dc029852ab254c3bc78bb"
+    },
+    "run": {
+     "utc": "2026-12-15T16:44:53+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "WiredX_Delays",
+   "model": "ModelicaTest.Electrical.Digital.WiredX_Delays",
+   "variables": [
+    "time",
+    "wiredX.y"
+   ],
+   "metrics": {
+    "state_events": 10,
+    "time_events": 0,
+    "steps": 12728,
+    "function_evaluations": 12728,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0067066,
+    "simulation_time": 0.0040433,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.0665008999640122,
+    "samples": 2022,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 6275,
+   "record": {
+    "schema": 1,
+    "record_id": "0f6da364945a8b3d8e30a7e8d100dabecb3457767de306047ad6dcc9d2c5ecc5",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "311465c2ffab2ccac0f27be8da23f99cd50617f8124ca2998b991c4965330e1c",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Electrical.Digital.WiredX_Delays",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 6275,
+     "file": "WiredX_Delays.npz",
+     "format": "npz",
+     "sha256": "ad1bfa12518803f886080bb3674ee4f9e2f2a61af5961c5bba0122a86ae7cb4e"
+    },
+    "run": {
+     "utc": "2026-12-15T16:38:04+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

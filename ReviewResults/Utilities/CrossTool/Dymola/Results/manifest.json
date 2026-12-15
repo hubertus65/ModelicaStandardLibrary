@@ -1,0 +1,134 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:51:04+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 2,
+  "cases_this_run": 2,
+  "failed_cases": 0,
+  "bytes": 908
+ },
+ "cases": [
+  {
+   "name": "TestFileSystem",
+   "model": "ModelicaTest.Utilities.TestFileSystem",
+   "variables": [
+    "result",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 4,
+    "function_evaluations": 7,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 11,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.813828099984676,
+    "samples": 11,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 454,
+   "record": {
+    "schema": 1,
+    "record_id": "df24c884259472634a13ac2746333e561fbf81f2b125c9f2bad92817b0411a18",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "24e8e2d800901e00371e720995f66836988cb42b2cbeeb72da88c7d7c98d26fa",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Utilities.TestFileSystem",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 454,
+     "file": "TestFileSystem.npz",
+     "format": "npz",
+     "sha256": "b3196d6c1e6ed87825cb921ba453d02daeec5e88a295570259bbe196db938665"
+    },
+    "run": {
+     "utc": "2026-12-15T15:50:52+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestMatrixIO",
+   "model": "ModelicaTest.Utilities.TestMatrixIO",
+   "variables": [
+    "result",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 4,
+    "function_evaluations": 7,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 11,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 7.54439439997077,
+    "samples": 11,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 454,
+   "record": {
+    "schema": 1,
+    "record_id": "a55151156f41fd6bf8de3eec1bd0e9eed13725f5ab51073050d386623e9d9a01",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ec8134b7328bdca717e106a2f459ca383e2fd50750439bc05c4a2ab46d0c3f72",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Utilities.TestMatrixIO",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 454,
+     "file": "TestMatrixIO.npz",
+     "format": "npz",
+     "sha256": "b3196d6c1e6ed87825cb921ba453d02daeec5e88a295570259bbe196db938665"
+    },
+    "run": {
+     "utc": "2026-12-15T15:51:04+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

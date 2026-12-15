@@ -1,0 +1,46 @@
+# ModCheck case list: cross-tool check of the Units coverage tests on OpenModelica 1.27.1.
+#
+# Derived from ../../regression_cases_Units.yaml: same cases, models, times, ncp, rtol, max_rtol and variables.
+# Checked against the one reference set of that list (reference_dir), stored with Modelon Impact.
+# omc loads the libraries of this repository (MSL 4.2.0 dev) through loadModel(Modelica, {"4.2.0 dev"}):
+# OPENMODELICALIBRARY must contain 'Modelica 4.2.0 dev', 'ModelicaServices 4.2.0 dev' (junctions to
+# this repository's copies) and 'Complex 4.2.0 dev.mo'.
+library: ModelicaTest
+workspace: msl-coverage
+custom_function: dynamic
+tolerance: 0.001
+reference_dir: ../../ReferenceResults
+reference_tool: impact
+
+sources:
+  default:
+    backend: openmodelica
+    omc: {via: local}
+    solver: cvode
+    libraries: [../../../../ModelicaTest/package.mo]
+
+cases:
+  - name: ComplexUnitsAndConversions
+    enabled: true
+    model: ModelicaTest.Units.ComplexUnitsAndConversions
+    start_time: 0.0
+    final_time: 1.0
+    ncp: 500
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "power.re"
+      - "power.im"
+      - "impedancePerLength.re"
+      - "reluctance.im"
+      - "magneticFieldStrength.re"
+      - "perUnit.re"
+      - "charge_Ah"
+      - "chargeBack"
+      - "energy_Wh"
+      - "energyBack"
+      - "f_Hz"
+      - "wBack"
+      - "area_cm2"
+      - "areaBack"

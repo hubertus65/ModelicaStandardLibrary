@@ -1,0 +1,50 @@
+# ModCheck case list: cross-tool check of the ComplexMath coverage tests on OpenModelica 1.27.1.
+#
+# Derived from ../../regression_cases_ComplexMath.yaml: same cases, models, times, ncp, rtol, max_rtol and variables.
+# Checked against the one reference set of that list (reference_dir), stored with Modelon Impact.
+# omc loads the libraries of this repository (MSL 4.2.0 dev) through loadModel(Modelica, {"4.2.0 dev"}):
+# OPENMODELICALIBRARY must contain 'Modelica 4.2.0 dev', 'ModelicaServices 4.2.0 dev' (junctions to
+# this repository's copies) and 'Complex 4.2.0 dev.mo'.
+library: ModelicaTest
+workspace: msl-coverage
+custom_function: dynamic
+tolerance: 0.001
+reference_dir: ../../ReferenceResults
+reference_tool: impact
+
+sources:
+  default:
+    backend: openmodelica
+    omc: {via: local}
+    solver: cvode
+    libraries: [../../../../ModelicaTest/package.mo]
+
+cases:
+  - name: ComplexVectorFunctions
+    enabled: true
+    model: ModelicaTest.ComplexMath.ComplexVectorFunctions
+    start_time: 0.0
+    final_time: 1.0
+    ncp: 500
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "normV"
+      - "norm1V"
+      - "lengthV"
+      - "vNormalized[[]1].re"
+      - "vNormalized[[]1].im"
+      - "vReversed[[]1].re"
+      - "vSorted[[]1].re"
+      - "vSorted[[]3].re"
+      - "vMax.re"
+      - "vMax.im"
+      - "indexMax"
+      - "vMin.re"
+      - "vMin.im"
+      - "indexMin"
+      - "vSum.re"
+      - "vSum.im"
+      - "vProduct.re"
+      - "vProduct.im"

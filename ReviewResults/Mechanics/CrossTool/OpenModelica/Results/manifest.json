@@ -1,0 +1,604 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:53:50+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 8,
+  "cases_this_run": 2,
+  "failed_cases": 0,
+  "bytes": 262571
+ },
+ "cases": [
+  {
+   "name": "DiscMoveAndAngleAdaptor",
+   "model": "ModelicaTest.Rotational.DiscMoveAndAngleAdaptor",
+   "variables": [
+    "angleToTorqueAdaptor1.tau",
+    "inertia1.phi",
+    "inertia2.phi",
+    "inertia3.phi",
+    "inertia4.w",
+    "inertia5.phi",
+    "inertia5.w",
+    "spring1.tau",
+    "spring3.tau",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1002,
+    "function_evaluations": 1005,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0059883,
+    "simulation_time": 0.0012432,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.10369550000177696,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "inertia1.phi": "rad",
+    "inertia2.phi": "rad",
+    "spring1.tau": "N.m",
+    "inertia3.phi": "rad",
+    "spring3.tau": "N.m",
+    "angleToTorqueAdaptor1.tau": "N.m",
+    "inertia4.w": "rad/s",
+    "inertia5.phi": "rad",
+    "inertia5.w": "rad/s"
+   },
+   "display_units": {
+    "inertia1.phi": "deg",
+    "inertia2.phi": "deg",
+    "inertia3.phi": "deg",
+    "inertia5.phi": "deg"
+   },
+   "format": "npz",
+   "bytes": 46221,
+   "record": {
+    "schema": 1,
+    "record_id": "f9468f2e2017c05f2bb28d9ce5685c6cd6944577f09cc360f092e63ea5e5afe1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cda6a87f2c5fb66a081329b4bd101daacc6016313ed4c8c9f58fe1a06f4b35e4",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Rotational.DiscMoveAndAngleAdaptor",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 46221,
+     "file": "DiscMoveAndAngleAdaptor.npz",
+     "format": "npz",
+     "sha256": "6b65cbe9bbeef7aed35c63a8d355aeda1e62034718357c6f3388ae9a7ab65845"
+    },
+    "run": {
+     "utc": "2026-12-15T15:33:40+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FramesDerivativesAndGravity",
+   "model": "ModelicaTest.MultiBody.FramesDerivativesAndGravity",
+   "variables": [
+    "der2_m",
+    "der_m",
+    "der_v1Error",
+    "der_v1[1]",
+    "der_v2bError",
+    "der_vRelError",
+    "gPoint[1]",
+    "gPoint[3]",
+    "g[1]",
+    "g[2]",
+    "m",
+    "time",
+    "v1[1]"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1000,
+    "function_evaluations": 1000,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0148136,
+    "simulation_time": 0.0096897,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.12324329995317385,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "g[1]": "m/s2",
+    "g[2]": "m/s2",
+    "gPoint[1]": "m/s2",
+    "gPoint[3]": "m/s2"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 49251,
+   "record": {
+    "schema": 1,
+    "record_id": "a828df81acdbac167b73e319f2ae171b7cd457d71904d2d2f62d69e70875c9a4",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "2b3f17e042245660f8ec1b0daa2cd69ce283082f19775191cd7ebb631d48d42a",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.FramesDerivativesAndGravity",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 49251,
+     "file": "FramesDerivativesAndGravity.npz",
+     "format": "npz",
+     "sha256": "d1166bbbe85d6a8760024e17f192e23727581c41b91fe3613588bdaca1bace1b"
+    },
+    "run": {
+     "utc": "2026-12-15T15:33:52+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FrictionStopsAndInitialization",
+   "model": "ModelicaTest.Translational.FrictionStopsAndInitialization",
+   "variables": [
+    "mass3.s",
+    "mass3.v",
+    "mass4.s",
+    "mass4.v",
+    "massWithStop1.s",
+    "massWithStop1.v",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 29,
+    "time_events": 0,
+    "steps": 1093,
+    "function_evaluations": 1218,
+    "jacobian_evaluations": 40,
+    "error_test_failures": 2,
+    "convergence_failures": 0,
+    "cpu_time": 0.02405,
+    "simulation_time": 0.0163386,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.16706800000974908,
+    "samples": 1060,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 1e-05
+   },
+   "units": {
+    "mass3.s": "m",
+    "mass3.v": "m/s",
+    "massWithStop1.s": "m",
+    "massWithStop1.v": "m/s",
+    "mass4.s": "m",
+    "mass4.v": "m/s"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 30258,
+   "record": {
+    "schema": 1,
+    "record_id": "16855cfa85fbd3fcafdd69dd7adb591474b69be7b9161a1710bb09a9badef355",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "b3e4e16eb42e9c1655b33ff84022f9332584e03b64dfa76b8ca48b1f21b61bfa",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Translational.FrictionStopsAndInitialization",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 30258,
+     "file": "FrictionStopsAndInitialization.npz",
+     "format": "npz",
+     "sha256": "eeb2723c7123b29e6d26d734df24e656cab7f958f0ec0bf54bae2a419c451bc8"
+    },
+    "run": {
+     "utc": "2026-12-15T15:33:35+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SensorsAndSources",
+   "model": "ModelicaTest.Translational.SensorsAndSources",
+   "variables": [
+    "accSensor1.a",
+    "damper3.f",
+    "forceSensor1.f",
+    "mass1.s",
+    "mass1.v",
+    "mass2.s",
+    "mass6.s",
+    "multiSensor1.f",
+    "multiSensor1.power",
+    "multiSensor1.v",
+    "powerSensor1.power",
+    "relAccSensor1.a_rel",
+    "relPositionSensor1.s_rel",
+    "relSpeedSensor1.v_rel",
+    "spring6.f",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 1,
+    "time_events": 0,
+    "steps": 1009,
+    "function_evaluations": 1018,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0059612,
+    "simulation_time": 0.0013764,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06995670002652332,
+    "samples": 1004,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "forceSensor1.f": "N",
+    "mass1.s": "m",
+    "mass1.v": "m/s",
+    "multiSensor1.power": "W",
+    "multiSensor1.f": "N",
+    "multiSensor1.v": "m/s",
+    "mass2.s": "m",
+    "relPositionSensor1.s_rel": "m",
+    "relSpeedSensor1.v_rel": "m/s",
+    "relAccSensor1.a_rel": "m/s2",
+    "powerSensor1.power": "W",
+    "accSensor1.a": "m/s2",
+    "damper3.f": "N",
+    "mass6.s": "m",
+    "spring6.f": "N"
+   },
+   "display_units": {},
+   "format": "npz",
+   "bytes": 89160,
+   "record": {
+    "schema": 1,
+    "record_id": "fd31bdb24f3694387c1449ef5d5e88b589f7258edffce7e8df8647511f54bff1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "15f2a7b58c241ea70388a2d81776cde033be26e29bb9004f128305b6780085a6",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Translational.SensorsAndSources",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 89160,
+     "file": "SensorsAndSources.npz",
+     "format": "npz",
+     "sha256": "d190c19ed7136a8bb089d77a0a52f443d49409df4ef691ce3dca9c05676468ed"
+    },
+    "run": {
+     "utc": "2026-12-15T17:53:41+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SensorsVisualizersAndAdaptor",
+   "model": "ModelicaTest.MultiBody.SensorsVisualizersAndAdaptor",
+   "variables": [
+    "inertia1.w",
+    "power1.power",
+    "relativeVelocity1.v_rel[1]",
+    "relativeVelocity1.v_rel[2]",
+    "revolute1.phi",
+    "revolute1.w",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 1006,
+    "function_evaluations": 1009,
+    "jacobian_evaluations": 17,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0165632,
+    "simulation_time": 0.0099529,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.1171193000045605,
+    "samples": 1002,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "revolute1.phi": "rad",
+    "revolute1.w": "rad/s",
+    "power1.power": "W",
+    "relativeVelocity1.v_rel[1]": "m/s",
+    "relativeVelocity1.v_rel[2]": "m/s",
+    "inertia1.w": "rad/s"
+   },
+   "display_units": {
+    "revolute1.phi": "deg"
+   },
+   "format": "npz",
+   "bytes": 46316,
+   "record": {
+    "schema": 1,
+    "record_id": "70fb0819a119ec394a2d1e7458ea0015eb88a8043796a4af5f155d4aa0a41c8a",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "f48f6f998db06aecc0eb8fffc90c95b9dee9f03f82762bbc816d18e3957ef45f",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.SensorsVisualizersAndAdaptor",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 46316,
+     "file": "SensorsVisualizersAndAdaptor.npz",
+     "format": "npz",
+     "sha256": "44c8f011b650d530da2cf0100a826011afcf81267d050935a8ce65068cd0ad1f"
+    },
+    "run": {
+     "utc": "2026-12-15T17:53:50+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestFramesFromTinv",
+   "model": "ModelicaTest.MultiBody.TestFramesFromTinv",
+   "variables": [
+    "result",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 10,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0038825,
+    "simulation_time": 0.0001616,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.16254300001310185,
+    "samples": 12,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 455,
+   "record": {
+    "schema": 1,
+    "record_id": "57b2679392f24f7f49af19bbc27cf2f3e8ea5a1ccbab0c25b9149fdcdaf96a11",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "56a06ee4d39a7a6a7b65aecef2403d832912c65c3f3fc9aad4a70eab48cd5018",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.TestFramesFromTinv",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 455,
+     "file": "TestFramesFromTinv.npz",
+     "format": "npz",
+     "sha256": "2ca21ed62014768da74d807d61fe9510107df86897f013747fe4b105b94a4ac9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:34:10+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestFramesFunctions",
+   "model": "ModelicaTest.MultiBody.TestFramesFunctions",
+   "variables": [
+    "result",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 10,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0051625,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.15599389997078106,
+    "samples": 12,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 455,
+   "record": {
+    "schema": 1,
+    "record_id": "30fc7c7e59cf98603cb30f38bf13ec56c5f2cd4c9227c71570e88793080a2c39",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "7f5ebf49eb50ec71d35b33a56d4bb37d8b5905671d5b1ee642c7925266cb3e13",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.TestFramesFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 455,
+     "file": "TestFramesFunctions.npz",
+     "format": "npz",
+     "sha256": "2ca21ed62014768da74d807d61fe9510107df86897f013747fe4b105b94a4ac9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:33:46+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestFramesSmallRotation",
+   "model": "ModelicaTest.MultiBody.TestFramesSmallRotation",
+   "variables": [
+    "result",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 10,
+    "function_evaluations": 10,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.002188,
+    "simulation_time": 0.0002076,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.10784959996817634,
+    "samples": 12,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 455,
+   "record": {
+    "schema": 1,
+    "record_id": "d5e95fbb899f5fb820f77beb423772be5ee0ead9c4078c35c51c7d7791c75c92",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "ee81d9716e5bd334e890b97a9cb6ef3b7ac0a9cf5fe0610edeb32036498fab94",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.MultiBody.TestFramesSmallRotation",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 455,
+     "file": "TestFramesSmallRotation.npz",
+     "format": "npz",
+     "sha256": "2ca21ed62014768da74d807d61fe9510107df86897f013747fe4b105b94a4ac9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:34:15+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

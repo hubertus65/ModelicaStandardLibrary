@@ -1,0 +1,543 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:56:24+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 7,
+  "cases_this_run": 1,
+  "failed_cases": 0,
+  "bytes": 213493
+ },
+ "cases": [
+  {
+   "name": "BasicElementsShapesAndSensors",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.BasicElementsShapesAndSensors",
+   "variables": [
+    "eddyCurrent.Phi.re",
+    "fluxSensor.y.im",
+    "fluxSensor.y.re",
+    "fluxSensor2.y.im",
+    "fluxSensor2.y.re",
+    "frequencySensor.y",
+    "leakageWithCoefficient.Phi.re",
+    "potentialDifferenceSensor.y.im",
+    "potentialDifferenceSensor.y.re",
+    "potentialSensor.y.im",
+    "potentialSensor.y.re",
+    "quarterCylinder.Phi.re",
+    "referenceSensor.y",
+    "resistor.i.im",
+    "resistor.i.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.01,
+    "steps": 8,
+    "function_evaluations": 11,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 12.421825500030536,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 50146,
+   "record": {
+    "schema": 1,
+    "record_id": "a8b7b4f5cee9b6b07985946057537e82aa01c6d96dcad3e773432f868e6a9de1",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1c74191a0870df9fcfcb96d14536256684207371c7858a4284a39a6be11efe34",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.BasicElementsShapesAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 50146,
+     "file": "BasicElementsShapesAndSensors.npz",
+     "format": "npz",
+     "sha256": "4ea6d8e2add2d5c53c8eb69f79453c405ebb00ffc4a6bfdec5b636e29111ee79"
+    },
+    "run": {
+     "utc": "2026-12-15T15:44:30+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FundamentalWaveComponentsAndSensors",
+   "model": "ModelicaTest.Magnetic.FundamentalWave.FundamentalWaveComponentsAndSensors",
+   "variables": [
+    "fluxSensor.Phi.im",
+    "fluxSensor.Phi.re",
+    "iSalient.d",
+    "iSalient.q",
+    "potentialDifferenceSensor.V_m.im",
+    "potentialDifferenceSensor.V_m.re",
+    "potentialDifferenceSensor3.V_m.im",
+    "potentialDifferenceSensor3.V_m.re",
+    "potentialSensor.V_m.im",
+    "potentialSensor.V_m.re",
+    "reluctanceIm.V_m",
+    "reluctanceRe.V_m",
+    "stateSelector.x0",
+    "stateSelector.xr[1].im",
+    "stateSelector.xr[1].re",
+    "time",
+    "vSalient.d"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 10.376688999996986,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 27279,
+   "record": {
+    "schema": 1,
+    "record_id": "7edbd2d16d641508c23354ce099679b2a68036aec7509185024c7c91032a7902",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "e5ddf71c62dd3620c7b8f63e48562cecfe95e20d1daca71bc2dbba45119e9a1c",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.FundamentalWave.FundamentalWaveComponentsAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 27279,
+     "file": "FundamentalWaveComponentsAndSensors.npz",
+     "format": "npz",
+     "sha256": "b86c0d510f482d343fd97ba5a5c150306e692c516c65b7d445ffff67d8377ba7"
+    },
+    "run": {
+     "utc": "2026-12-15T15:44:41+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "IMS_StartLowLoadHighResistance",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
+   "variables": [
+    "Iqs",
+    "Itr",
+    "ims.wMechanical",
+    "imsQS.tauElectrical",
+    "imsQS.wMechanical",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.194,
+    "steps": 2154,
+    "function_evaluations": 2212,
+    "jacobian_evaluations": 37,
+    "state_events": 0,
+    "time_events": 2,
+    "result_points": 753,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 1e-05,
+    "wall_time": 15.51492370001506,
+    "samples": 753,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 28513,
+   "record": {
+    "schema": 1,
+    "record_id": "c3011fe715d047a3c23f7538324b1b77df640a00b59ce69f1ea067776a4b0762",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "47a241d4e3a94a6963ae5f4a3631d9c0b9327970a2f4019de2399bc527f5d7c9",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 10.000000000000002
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 28513,
+     "file": "IMS_StartLowLoadHighResistance.npz",
+     "format": "npz",
+     "sha256": "091072dca1d94f7874459339859244b884a9780e7dbd9835e804f141599e9134"
+    },
+    "run": {
+     "utc": "2026-12-15T15:45:06+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "MaterialRecords",
+   "model": "ModelicaTest.Magnetic.FluxTubes.MaterialRecords",
+   "variables": [
+    "B",
+    "everett_M270_50A.Hc",
+    "everett_M270_50A.M",
+    "everett_M400_50A.Hc",
+    "everett_M400_50A.M",
+    "everett_M400_50AP.Hc",
+    "everett_M400_50AP.M",
+    "everett_M800_65A.Hc",
+    "everett_M800_65A.M",
+    "everett_Vacodur50.Hc",
+    "everett_Vacodur50.M",
+    "everett_Vacoflux17.Hc",
+    "everett_Vacoflux17.M",
+    "hardFerrite100.B_r",
+    "hardFerrite100.H_cB",
+    "hardFerrite20.B_r",
+    "hardFerrite20.H_cB",
+    "mu_r[10]",
+    "mu_r[11]",
+    "mu_r[12]",
+    "mu_r[13]",
+    "mu_r[14]",
+    "mu_r[1]",
+    "mu_r[2]",
+    "mu_r[3]",
+    "mu_r[4]",
+    "mu_r[5]",
+    "mu_r[6]",
+    "mu_r[7]",
+    "mu_r[8]",
+    "mu_r[9]",
+    "plasticHardFerrite100.B_r",
+    "plasticHardFerrite100.H_cB",
+    "plasticHardFerrite20.B_r",
+    "plasticHardFerrite20.H_cB",
+    "plasticNdFeB100.B_r",
+    "plasticNdFeB100.H_cB",
+    "plasticNdFeB20.B_r",
+    "plasticNdFeB20.H_cB",
+    "plasticSmCo100.B_r",
+    "plasticSmCo100.H_cB",
+    "plasticSmCo20.B_r",
+    "plasticSmCo20.H_cB",
+    "sm2Co17100.B_r",
+    "sm2Co17100.H_cB",
+    "sm2Co1720.B_r",
+    "sm2Co1720.H_cB",
+    "smCo5100.B_r",
+    "smCo5100.H_cB",
+    "smCo520.B_r",
+    "smCo520.H_cB",
+    "tabrisEnd_M270_50A",
+    "tabrisEnd_M400_50A",
+    "tabrisEnd_M400_50AP",
+    "tabrisEnd_M800_65A",
+    "tabrisEnd_Vacodur50",
+    "tabrisEnd_Vacoflux17",
+    "tabrisEnd_Vacoflux48",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.005,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 14.640094599977601,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 70199,
+   "record": {
+    "schema": 1,
+    "record_id": "a26838b4095683a19293785dbee8c76f42a315d6ea0e82257f45b16e1b795518",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8a718ae1da10cedca76d6115d708eb76e82abbe371396b891e2df854804a4478",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.FluxTubes.MaterialRecords",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 70199,
+     "file": "MaterialRecords.npz",
+     "format": "npz",
+     "sha256": "f92e0a87177485d8fe4a3142dbfda8e0d8cdb3c49027faa6e0f768f92da4a5f0"
+    },
+    "run": {
+     "utc": "2026-12-15T15:44:03+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "QuasiStaticFundamentalWaveComponentsAndSensors",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.QuasiStaticFundamentalWaveComponentsAndSensors",
+   "variables": [
+    "fluxSensor.Phi.im",
+    "fluxSensor.Phi.re",
+    "fluxSensor4.Phi.im",
+    "fluxSensor4.Phi.re",
+    "potentialDifferenceSensor.V_m.im",
+    "potentialDifferenceSensor.V_m.re",
+    "potentialDifferenceSensor3.V_m.im",
+    "potentialDifferenceSensor3.V_m.re",
+    "potentialDifferenceSensor5.V_m.im",
+    "potentialDifferenceSensor5.V_m.re",
+    "potentialSensor.V_m.im",
+    "potentialSensor.V_m.re",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 8,
+    "function_evaluations": 11,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.479860300023574,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 11490,
+   "record": {
+    "schema": 1,
+    "record_id": "aa607dea3df8c79d2e6920929fbed2992fe7f68341c188dcaedb471805e68107",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6719550023af58243cd28d352b5310df5d862dd8dc45f1bc0cfed8126a3f6b41",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.QuasiStaticFundamentalWaveComponentsAndSensors",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 11490,
+     "file": "QuasiStaticFundamentalWaveComponentsAndSensors.npz",
+     "format": "npz",
+     "sha256": "ee76cf6289825dcd80656fdd0a2ede5a147de16cd670b3c0d92c0dce3f284959"
+    },
+    "run": {
+     "utc": "2026-12-15T15:44:49+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "SMR_CurrentSourceLowLoad",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.SMR_CurrentSourceLowLoad",
+   "variables": [
+    "smr.tauElectrical",
+    "smr.wMechanical",
+    "smrQS.tauElectrical",
+    "smrQS.wMechanical",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.041,
+    "steps": 42,
+    "function_evaluations": 54,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 1001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 12.793475800019223,
+    "samples": 1001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 23366,
+   "record": {
+    "schema": 1,
+    "record_id": "bcd88030b0b98cbced1084937835a59ce29dc571d495f5c49a11acce98999363",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "3f6ebc0e43a8eb26abeef19a405b77b9054fd44a7d1f90ee6b60af5bdc488ec0",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.SMR_CurrentSourceLowLoad",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 23366,
+     "file": "SMR_CurrentSourceLowLoad.npz",
+     "format": "npz",
+     "sha256": "66494bcc2071540f4114a56e8e92f77aa9c72f1cb3c541b66aaa9b4f6c7e095e"
+    },
+    "run": {
+     "utc": "2026-12-15T15:45:19+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TransientShapesAndPermeability",
+   "model": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.TransientShapesAndPermeability",
+   "variables": [
+    "fluxSensor.Phi",
+    "hollowCylinder.mu_r",
+    "permeability.mur",
+    "permeabilitySensor.mur",
+    "potentialSensor.V_m",
+    "time",
+    "toroid.mu_r"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 440,
+    "function_evaluations": 580,
+    "jacobian_evaluations": 10,
+    "state_events": 0,
+    "time_events": 5,
+    "result_points": 56,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 6.817299599992111,
+    "samples": 56,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 2500,
+   "record": {
+    "schema": 1,
+    "record_id": "0e71fb0da7574f34fa033b375adc57d30a5363910abb3f42c2d683a0491b3a5f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "824ba46cf6319edf1fb24fcd5e34125cad02c08f2bf55f02d8b08f206a3f6fc4",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.TransientShapesAndPermeability",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 2500,
+     "file": "TransientShapesAndPermeability.npz",
+     "format": "npz",
+     "sha256": "52d8d174169bb98c72632736a1c61137224f3485bb6a8dd7d9b3c16cef41f357"
+    },
+    "run": {
+     "utc": "2026-12-15T17:56:21+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

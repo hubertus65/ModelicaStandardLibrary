@@ -1,0 +1,467 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:56:02+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 7,
+  "cases_this_run": 2,
+  "failed_cases": 0,
+  "bytes": 194547
+ },
+ "cases": [
+  {
+   "name": "TestBendsAndOrifices",
+   "model": "ModelicaTest.Fluid.TestComponents.Fittings.TestBendsAndOrifices",
+   "variables": [
+    "curvedBend.m_flow",
+    "edgedBend.m_flow",
+    "orificeGeneral.m_flow",
+    "orificeRectangular.m_flow",
+    "time",
+    "volumeFlowRate.m_flow"
+   ],
+   "metrics": {
+    "cpu_time": 0.025,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 2001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 12.654189299966674,
+    "samples": 2001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 76138,
+   "record": {
+    "schema": 1,
+    "record_id": "0a1543bdb05dfa534bc76e7e8250fd56f55388d568c989abd61f00d95267eb6b",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a885d5af6cb33d5d4f23ef55ad33b0c49bc0144ee3def29326f2a328fef8d245",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Fittings.TestBendsAndOrifices",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 76138,
+     "file": "TestBendsAndOrifices.npz",
+     "format": "npz",
+     "sha256": "39606fa0e6e07756c4d197ffcfa325b75b082143574be56fb7d77c601e49858e"
+    },
+    "run": {
+     "utc": "2026-12-15T15:42:09+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestConstantHeatTransfer",
+   "model": "ModelicaTest.Fluid.TestComponents.Vessels.TestConstantHeatTransfer",
+   "variables": [
+    "time",
+    "volume.heatTransfer.Q_flows[1]",
+    "volume.medium.T"
+   ],
+   "metrics": {
+    "cpu_time": 0.004,
+    "steps": 21,
+    "function_evaluations": 29,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 2001,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 8.000715399975888,
+    "samples": 2001,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 32735,
+   "record": {
+    "schema": 1,
+    "record_id": "6735c0f1b666f419b1d2379977ca3b952f90409c5b9b401569f7c4dbaca7181c",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "e120a4a21b7ffe6d82943aab60bbe55e7502f685a939ad61a10c47b0a8424ae4",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Vessels.TestConstantHeatTransfer",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 32735,
+     "file": "TestConstantHeatTransfer.npz",
+     "format": "npz",
+     "sha256": "e27223e47409766cb8235cc9d1fa766de5c63bc17e8db01b522edcfb5e46bc37"
+    },
+    "run": {
+     "utc": "2026-12-15T17:55:53+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestMassFractionsAndRelativeTemperature",
+   "model": "ModelicaTest.Fluid.TestComponents.Sensors.TestMassFractionsAndRelativeTemperature",
+   "variables": [
+    "massFractions1.Xi",
+    "massFractionsTwoPort1.Xi",
+    "orifice1.m_flow",
+    "relativeTemperature1.T_rel",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.021,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 502,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 9.638601100014057,
+    "samples": 502,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 13995,
+   "record": {
+    "schema": 1,
+    "record_id": "6747ce59d3c2e82668800b76b0561c9a3698094febbc2f8ad146ca40adccfb65",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "cf09fe3bb8f5095235d56bab6cefebd212d9650992bf11a9e510ee4b9bf5dc54",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Sensors.TestMassFractionsAndRelativeTemperature",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 13995,
+     "file": "TestMassFractionsAndRelativeTemperature.npz",
+     "format": "npz",
+     "sha256": "d83cb2a79e037b1cf73850e44928acb1192cef1ae611424df82eb871cdacc159"
+    },
+    "run": {
+     "utc": "2026-12-15T15:42:26+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestRegRootDerAndCubicHermite",
+   "model": "ModelicaTest.Fluid.TestUtilities.TestRegRootDerAndCubicHermite",
+   "variables": [
+    "der_y",
+    "der_yError",
+    "h",
+    "hError1",
+    "hError2",
+    "time",
+    "y"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 12.58593469997868,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 12324,
+   "record": {
+    "schema": 1,
+    "record_id": "19b2eb9366a603de7af63e76bcef11158a4c3f92a58817d8b4902f4530ad4c4e",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "2a0d2382acf2c789515c4d4f99d86654e9b236370555f0435946ceb4ce96070a",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestUtilities.TestRegRootDerAndCubicHermite",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 12324,
+     "file": "TestRegRootDerAndCubicHermite.npz",
+     "format": "npz",
+     "sha256": "63cc49ec737ee2ff030647fb0187cd9ee1483bc03dba514ff9a7c50e9958b1d9"
+    },
+    "run": {
+     "utc": "2026-12-15T15:43:17+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestStaticPipeFlowModels",
+   "model": "ModelicaTest.Fluid.TestComponents.Pipes.TestStaticPipeFlowModels",
+   "variables": [
+    "pipeDefault.port_a.m_flow",
+    "pipeNoFriction.port_a.m_flow",
+    "pipeNoFriction.port_b.p",
+    "pipeNoFrictionCentral.port_a.m_flow",
+    "pipeNoFrictionCentral.port_b.p",
+    "time"
+   ],
+   "metrics": {
+    "cpu_time": 0.008,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 1,
+    "result_points": 1002,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 11.576439300028142,
+    "samples": 1002,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 28998,
+   "record": {
+    "schema": 1,
+    "record_id": "4a10652c378406fa90e5a3cc65548c94484ab8c0ff3e063209a798c29e1a9f68",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "1f318c863d0241ed4e4e7497ac356586b1f8fddd43c999eba7794212b55fe79e",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Pipes.TestStaticPipeFlowModels",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 28998,
+     "file": "TestStaticPipeFlowModels.npz",
+     "format": "npz",
+     "sha256": "fa4b445e26fbb4409c9b6fae21ed5a5abca06678af9445da9774ee736d190104"
+    },
+    "run": {
+     "utc": "2026-12-15T15:42:38+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TestValveDiscreteRamp",
+   "model": "ModelicaTest.Fluid.TestComponents.Valves.TestValveDiscreteRamp",
+   "variables": [
+    "time",
+    "valve.m_flow"
+   ],
+   "metrics": {
+    "cpu_time": 0.003,
+    "steps": 24,
+    "function_evaluations": 39,
+    "jacobian_evaluations": 5,
+    "state_events": 0,
+    "time_events": 4,
+    "result_points": 1005,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.582125000015367,
+    "samples": 1005,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 5234,
+   "record": {
+    "schema": 1,
+    "record_id": "8fb22ea70d7cd87ec52843a0db1130266ad9b60b6a9f757650a953fa98accf33",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "be6fd82bc72a5ff0d9c505c24761d900d7fe3df2c1b917c228d29eb41a8038cb",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.TestComponents.Valves.TestValveDiscreteRamp",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 5234,
+     "file": "TestValveDiscreteRamp.npz",
+     "format": "npz",
+     "sha256": "435d10bfcfdf34580ac24f2c7fad0b51d0027fa29c35d566c8fb7cd90358b833"
+    },
+    "run": {
+     "utc": "2026-12-15T15:42:47+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "UtilitiesFunctionsAndRecords",
+   "model": "ModelicaTest.Fluid.Dissipation.UtilitiesFunctionsAndRecords",
+   "variables": [
+    "der_yPow",
+    "der_yPowError",
+    "der_yStep",
+    "der_yStepError",
+    "diffuser.A_2",
+    "idealGas.rho_m",
+    "iter",
+    "nominalLaw.zeta_TOT",
+    "pressureLossInput.dp",
+    "time",
+    "tjunction.d_hyd[3]",
+    "twoPhaseFlow.x",
+    "w",
+    "wIter",
+    "wIterError",
+    "wRelDev",
+    "yPow",
+    "yStep"
+   ],
+   "metrics": {
+    "cpu_time": 0.002,
+    "steps": 40,
+    "function_evaluations": 67,
+    "jacobian_evaluations": 9,
+    "state_events": 8,
+    "time_events": 0,
+    "result_points": 517,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 5.702877899981104,
+    "samples": 517,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 25123,
+   "record": {
+    "schema": 1,
+    "record_id": "83151e2e6e3a979b79a0b740a18fe61925c4735dca29f52c4afa2d6736d14d45",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "8442f75a20e235c152ef6a35b0abe07a7e59374082dbfaf167d3a8c347dea66e",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Fluid.Dissipation.UtilitiesFunctionsAndRecords",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 25123,
+     "file": "UtilitiesFunctionsAndRecords.npz",
+     "format": "npz",
+     "sha256": "bff159e5f25235173e3c0eb6ff6106ac462bd47122de386c7c4323d8b593b41f"
+    },
+    "run": {
+     "utc": "2026-12-15T17:56:01+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

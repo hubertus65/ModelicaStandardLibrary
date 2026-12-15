@@ -1,0 +1,91 @@
+{
+ "run": {
+  "utc": "2026-12-15T15:41:39+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 1,
+  "cases_this_run": 1,
+  "failed_cases": 0,
+  "bytes": 37090
+ },
+ "cases": [
+  {
+   "name": "ComplexVectorFunctions",
+   "model": "ModelicaTest.ComplexMath.ComplexVectorFunctions",
+   "variables": [
+    "indexMax",
+    "indexMin",
+    "lengthV",
+    "norm1V",
+    "normV",
+    "time",
+    "vMax.im",
+    "vMax.re",
+    "vMin.im",
+    "vMin.re",
+    "vNormalized[1].im",
+    "vNormalized[1].re",
+    "vProduct.im",
+    "vProduct.re",
+    "vReversed[1].re",
+    "vSorted[1].re",
+    "vSorted[3].re",
+    "vSum.im",
+    "vSum.re"
+   ],
+   "metrics": {
+    "cpu_time": 0.008,
+    "steps": 6,
+    "function_evaluations": 9,
+    "jacobian_evaluations": 1,
+    "state_events": 0,
+    "time_events": 0,
+    "result_points": 501,
+    "kind": "dynamic",
+    "solver": "Cvode",
+    "rtol": 9.999999999999999e-05,
+    "wall_time": 8.207930399978068,
+    "samples": 501,
+    "dymola_version": "Dymola Version 2027x, 2026-10-28",
+    "msl_version": "4.1.0 (Dymola's own)",
+    "spread_applied": true
+   },
+   "units": {},
+   "display_units": {},
+   "format": "npz",
+   "bytes": 37090,
+   "record": {
+    "schema": 1,
+    "record_id": "46fccdfe8876dba4ab67960420eb49dc75011bc3dc55e265e8e6bc5601ce5489",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "134af924e2dc3f0e39d4a857d068f48ee5770a5a797f1a2e93eb992e1e9a467a",
+     "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.ComplexMath.ComplexVectorFunctions",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 37090,
+     "file": "ComplexVectorFunctions.npz",
+     "format": "npz",
+     "sha256": "6444edc66ca85633c1adac472bafe4058889ac472815c6cdc63ec85ebc1c0dbe"
+    },
+    "run": {
+     "utc": "2026-12-15T15:41:34+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}

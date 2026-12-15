@@ -1,0 +1,133 @@
+# ModCheck case list: the new ModelicaTest coverage tests of Thermal, run on Dymola.
+#
+# Derived from ../../regression_cases_Thermal.yaml (cases, times, ncp, rtol, max_rtol and variables
+# unchanged) and checked against that list's reference set (reference_dir), which was
+# stored with Modelon Impact. Never --store from this list.
+#
+# Dymola opens Complex and Modelica (MSL 4.2.0 dev) of this repository, in this order (Complex
+# first, else Dymola binds its own Complex 4.1.0), then ModelicaTest, so it does not use its built-in Modelica 4.1.0. ModelicaServices is NOT the repository's:
+# it is tool-specific by design, and Dymola always binds its own implementation
+# (ModelicaServices 4.1.0, target "Dymola") once Modelica is open; the repository's is the
+# "Default" implementation, whose loadResource() cannot resolve modelica:// URIs. Opening
+# the repository's ModelicaServices after Modelica fails ("attempted redefinition").
+# A git checkout has no Modelica/Resources/Library: copy Dymola's own
+# "Modelica 4.1.0/Resources/Library/win64" there (ModelicaStandardTables, ModelicaIO,
+# ModelicaMatIO, zlib); ModelicaExternalC comes with Dymola itself.
+library: ModelicaTest
+workspace: msl-coverage
+custom_function: dynamic
+tolerance: 0.001
+reference_dir: ../../ReferenceResults
+reference_tool: impact
+
+sources:
+  default:
+    backend: dymola
+    method: Cvode
+    compile_64bit: true
+    libraries:
+      - ../../../../Complex.mo
+      - ../../../../Modelica/package.mo
+      - ../../../../ModelicaTest/package.mo
+
+cases:
+  - name: TemperatureScales
+    enabled: true
+    model: ModelicaTest.Thermal.TemperatureScales
+    start_time: 0.0
+    final_time: 1.0
+    ncp: 500
+    rtol: 1.0e-7
+    modifiers: {}
+    variables:
+      - time
+      - "capacitorC.T"
+      - "sensorC.T"
+      - "toKelvinC.Kelvin"
+      - "fromKelvinC.Celsius"
+      - "capacitorF.T"
+      - "sensorF.T"
+      - "toKelvinF.Kelvin"
+      - "fromKelvinF.Fahrenheit"
+      - "capacitorR.T"
+      - "sensorR.T"
+      - "toKelvinR.Kelvin"
+      - "fromKelvinR.Rankine"
+  - name: HeatTransferComponents
+    enabled: true
+    model: ModelicaTest.Thermal.HeatTransferComponents
+    start_time: 0.0
+    final_time: 5.0
+    ncp: 2500
+    rtol: 1.0e-7
+    modifiers: {}
+    variables:
+      - time
+      - "capacitor1.T"
+      - "capacitor2.T"
+      - "conditionalSensor1.Q_flow"
+      - "conditionalSensorFixed.Q_flow"
+      - "heatFlowSensor1.Q_flow"
+      - "relTemperatureSensor1.T_rel"
+      - "bodyRadiation1.Q_flow"
+  - name: FluidHeatFlowSensorsAndValves
+    enabled: true
+    model: ModelicaTest.Thermal.FluidHeatFlowSensorsAndValves
+    start_time: 0.0
+    final_time: 2.0
+    ncp: 1000
+    rtol: 1.0e-7
+    modifiers: {}
+    variables:
+      - time
+      - "massFlowSensor1.y"
+      - "volumeFlowSensor1.y"
+      - "enthalpyFlowSensor1.y"
+      - "pressureSensor1.y"
+      - "temperatureSensor1.y"
+      - "relPressureSensor1.y"
+      - "relTemperatureSensor1.y"
+      - "pipeHeated.T"
+      - "pipeCooled.T"
+  - name: FluidHeatFlowMedia
+    enabled: true
+    model: ModelicaTest.Thermal.FluidHeatFlowMedia
+    start_time: 0.0
+    final_time: 1.0
+    ncp: 500
+    rtol: 1.0e-6
+    modifiers: {}
+    variables:
+      - time
+      - "rho[[]1]"
+      - "rho[[]2]"
+      - "rho[[]3]"
+      - "rho[[]4]"
+      - "rho[[]5]"
+      - "rho[[]6]"
+      - "rho[[]7]"
+      - "rho[[]8]"
+      - "cp[[]1]"
+      - "cp[[]2]"
+      - "cp[[]3]"
+      - "cp[[]4]"
+      - "cp[[]5]"
+      - "cp[[]6]"
+      - "cp[[]7]"
+      - "cp[[]8]"
+      - "nu[[]1]"
+      - "nu[[]2]"
+      - "nu[[]3]"
+      - "nu[[]4]"
+      - "nu[[]5]"
+      - "nu[[]6]"
+      - "nu[[]7]"
+      - "nu[[]8]"
+      - "Pr[[]1]"
+      - "Pr[[]2]"
+      - "Pr[[]3]"
+      - "Pr[[]4]"
+      - "Pr[[]5]"
+      - "Pr[[]6]"
+      - "Pr[[]7]"
+      - "Pr[[]8]"

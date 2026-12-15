@@ -1,0 +1,393 @@
+{
+ "run": {
+  "utc": "2026-12-15T17:54:18+00:00",
+  "rtol_factor": 100.0,
+  "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "cases": 4,
+  "cases_this_run": 3,
+  "failed_cases": 0,
+  "bytes": 202361
+ },
+ "cases": [
+  {
+   "name": "FluidHeatFlowMedia",
+   "model": "ModelicaTest.Thermal.FluidHeatFlowMedia",
+   "variables": [
+    "Pr[1]",
+    "Pr[2]",
+    "Pr[3]",
+    "Pr[4]",
+    "Pr[5]",
+    "Pr[6]",
+    "Pr[7]",
+    "Pr[8]",
+    "cp[1]",
+    "cp[2]",
+    "cp[3]",
+    "cp[4]",
+    "cp[5]",
+    "cp[6]",
+    "cp[7]",
+    "cp[8]",
+    "nu[1]",
+    "nu[2]",
+    "nu[3]",
+    "nu[4]",
+    "nu[5]",
+    "nu[6]",
+    "nu[7]",
+    "nu[8]",
+    "rho[1]",
+    "rho[2]",
+    "rho[3]",
+    "rho[4]",
+    "rho[5]",
+    "rho[6]",
+    "rho[7]",
+    "rho[8]",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 500,
+    "function_evaluations": 500,
+    "jacobian_evaluations": 0,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0026248,
+    "simulation_time": 5.65e-05,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.08781250001629815,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-05
+   },
+   "units": {
+    "rho[1]": "kg/m3",
+    "rho[2]": "kg/m3",
+    "rho[3]": "kg/m3",
+    "rho[4]": "kg/m3",
+    "rho[5]": "kg/m3",
+    "rho[6]": "kg/m3",
+    "rho[7]": "kg/m3",
+    "rho[8]": "kg/m3",
+    "cp[1]": "J/(kg.K)",
+    "cp[2]": "J/(kg.K)",
+    "cp[3]": "J/(kg.K)",
+    "cp[4]": "J/(kg.K)",
+    "cp[5]": "J/(kg.K)",
+    "cp[6]": "J/(kg.K)",
+    "cp[7]": "J/(kg.K)",
+    "cp[8]": "J/(kg.K)",
+    "nu[1]": "m2/s",
+    "nu[2]": "m2/s",
+    "nu[3]": "m2/s",
+    "nu[4]": "m2/s",
+    "nu[5]": "m2/s",
+    "nu[6]": "m2/s",
+    "nu[7]": "m2/s",
+    "nu[8]": "m2/s"
+   },
+   "display_units": {
+    "rho[1]": "g/cm3",
+    "rho[2]": "g/cm3",
+    "rho[3]": "g/cm3",
+    "rho[4]": "g/cm3",
+    "rho[5]": "g/cm3",
+    "rho[6]": "g/cm3",
+    "rho[7]": "g/cm3",
+    "rho[8]": "g/cm3"
+   },
+   "format": "npz",
+   "bytes": 8985,
+   "record": {
+    "schema": 1,
+    "record_id": "db276fa6bb1184f75fe3ae1167583808c70e64916283380db500519f9825f1f7",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6ca0a69fc0fb1577c6283325e3968ea075bd019046117f69324d5d026448d432",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.FluidHeatFlowMedia",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 8985,
+     "file": "FluidHeatFlowMedia.npz",
+     "format": "npz",
+     "sha256": "17f2c9f1f56c4a32c9cb257bc1c35ad8f34ca90e1a9ab61d1bc25fb157d911ea"
+    },
+    "run": {
+     "utc": "2026-12-15T15:36:34+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "FluidHeatFlowSensorsAndValves",
+   "model": "ModelicaTest.Thermal.FluidHeatFlowSensorsAndValves",
+   "variables": [
+    "enthalpyFlowSensor1.y",
+    "massFlowSensor1.y",
+    "pipeCooled.T",
+    "pipeHeated.T",
+    "pressureSensor1.y",
+    "relPressureSensor1.y",
+    "relTemperatureSensor1.y",
+    "temperatureSensor1.y",
+    "time",
+    "volumeFlowSensor1.y"
+   ],
+   "metrics": {
+    "state_events": 2,
+    "time_events": 0,
+    "steps": 1007,
+    "function_evaluations": 1016,
+    "jacobian_evaluations": 19,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0123906,
+    "simulation_time": 0.0075981,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.09029079996980727,
+    "samples": 1006,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "massFlowSensor1.y": "kg/s",
+    "volumeFlowSensor1.y": "m3/s",
+    "enthalpyFlowSensor1.y": "W",
+    "pressureSensor1.y": "Pa",
+    "temperatureSensor1.y": "K",
+    "relPressureSensor1.y": "Pa",
+    "relTemperatureSensor1.y": "K",
+    "pipeHeated.T": "K",
+    "pipeCooled.T": "K"
+   },
+   "display_units": {
+    "pressureSensor1.y": "bar",
+    "relPressureSensor1.y": "bar",
+    "pipeHeated.T": "degC",
+    "pipeCooled.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 48822,
+   "record": {
+    "schema": 1,
+    "record_id": "b2e410c507b69b33db97ff69c3248434de7e16c5e634cd52a78d58ad850c630f",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "a6ef4f869f3b26c66fb22b58904589debe1e8479bb721e9b045b7874415a32a8",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.FluidHeatFlowSensorsAndValves",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 48822,
+     "file": "FluidHeatFlowSensorsAndValves.npz",
+     "format": "npz",
+     "sha256": "423c5fe1cc2b6da7e0a629675ae28f73c7de67b2c102b1d49ed0a1b1fd447392"
+    },
+    "run": {
+     "utc": "2026-12-15T17:54:18+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "HeatTransferComponents",
+   "model": "ModelicaTest.Thermal.HeatTransferComponents",
+   "variables": [
+    "bodyRadiation1.Q_flow",
+    "capacitor1.T",
+    "capacitor2.T",
+    "conditionalSensor1.Q_flow",
+    "conditionalSensorFixed.Q_flow",
+    "heatFlowSensor1.Q_flow",
+    "relTemperatureSensor1.T_rel",
+    "time"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 2502,
+    "function_evaluations": 2505,
+    "jacobian_evaluations": 42,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0072264,
+    "simulation_time": 0.0018267,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.05845690000569448,
+    "samples": 2502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "capacitor1.T": "K",
+    "capacitor2.T": "K",
+    "conditionalSensor1.Q_flow": "W",
+    "conditionalSensorFixed.Q_flow": "W",
+    "heatFlowSensor1.Q_flow": "W",
+    "relTemperatureSensor1.T_rel": "K",
+    "bodyRadiation1.Q_flow": "W"
+   },
+   "display_units": {
+    "capacitor1.T": "degC",
+    "capacitor2.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 96829,
+   "record": {
+    "schema": 1,
+    "record_id": "29e3072466def3ff07aa6af303a5971e76922c96caeca0bf109b784ca627a444",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "6aafd1cd7c11e54bb3a7540fe3f0a90b9b3236030e215746d672e49e9da62b31",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.HeatTransferComponents",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 96829,
+     "file": "HeatTransferComponents.npz",
+     "format": "npz",
+     "sha256": "fe8f0cbfefd7547f83c257683513490f795108a41645118d15e7e581fc0ae30e"
+    },
+    "run": {
+     "utc": "2026-12-15T17:54:14+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  },
+  {
+   "name": "TemperatureScales",
+   "model": "ModelicaTest.Thermal.TemperatureScales",
+   "variables": [
+    "capacitorC.T",
+    "capacitorF.T",
+    "capacitorR.T",
+    "fromKelvinC.Celsius",
+    "fromKelvinF.Fahrenheit",
+    "fromKelvinR.Rankine",
+    "sensorC.T",
+    "sensorF.T",
+    "sensorR.T",
+    "time",
+    "toKelvinC.Kelvin",
+    "toKelvinF.Kelvin",
+    "toKelvinR.Kelvin"
+   ],
+   "metrics": {
+    "state_events": 0,
+    "time_events": 0,
+    "steps": 502,
+    "function_evaluations": 505,
+    "jacobian_evaluations": 9,
+    "error_test_failures": 0,
+    "convergence_failures": 0,
+    "cpu_time": 0.0036719,
+    "simulation_time": 0.0007774,
+    "kind": "dynamic",
+    "solver": "cvode",
+    "wall_time": 0.06679369998164475,
+    "samples": 502,
+    "omc_version": "OpenModelica v1.27.1 (64-bit)",
+    "msl_version": "4.2.0 dev",
+    "spread_applied": true,
+    "rtol": 9.999999999999999e-06
+   },
+   "units": {
+    "capacitorC.T": "K",
+    "sensorC.T": "degC",
+    "toKelvinC.Kelvin": "K",
+    "fromKelvinC.Celsius": "degC",
+    "capacitorF.T": "K",
+    "toKelvinF.Kelvin": "K",
+    "fromKelvinF.Fahrenheit": "degF",
+    "capacitorR.T": "K",
+    "toKelvinR.Kelvin": "K",
+    "fromKelvinR.Rankine": "degRk"
+   },
+   "display_units": {
+    "capacitorC.T": "degC",
+    "capacitorF.T": "degC",
+    "capacitorR.T": "degC"
+   },
+   "format": "npz",
+   "bytes": 47725,
+   "record": {
+    "schema": 1,
+    "record_id": "769aae968c4ffb8a688a9e6a00b6b00a3e61949645e154549ef946968fa4c242",
+    "executable": {},
+    "experiment": {
+     "case_entry_sha256": "4f2ea1cac265679eb8fb1d97a3054bbb4ebbe0f4038329c6f18da80d6c7399ad",
+     "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+     "rtol_factor": 100.0
+    },
+    "model": {
+     "class": "ModelicaTest.Thermal.TemperatureScales",
+     "libraries": [
+      {
+       "name": "ModelicaTest",
+       "version": "4.2.0 dev"
+      }
+     ]
+    },
+    "result": {
+     "bytes": 47725,
+     "file": "TemperatureScales.npz",
+     "format": "npz",
+     "sha256": "58e33e3899536d2b5214233563033ac059cc31601754d8fdd209baab321cdfab"
+    },
+    "run": {
+     "utc": "2026-12-15T17:54:08+00:00",
+     "modcheck": {
+      "api": 1
+     }
+    }
+   }
+  }
+ ]
+}
