@@ -660,18 +660,19 @@
       "linear_multistep_method": "BDF",
       "nonlinear_solver": "Newton",
       "linear_solver_type": "DENSE",
-      "atol": 1e-06,
-      "rtol": 1e-06,
-      "cpu_time": 0.022322664997773245,
-      "steps": 675,
-      "rhs_evaluations": 880,
-      "jacobian_evaluations": 15,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "cpu_time": 0.030755445011891425,
+      "steps": 990,
+      "rhs_evaluations": 1345,
+      "jacobian_evaluations": 20,
       "time_events": 5,
-      "error_test_failures": 40,
+      "error_test_failures": 70,
       "convergence_failures": 0,
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {
       "permeabilitySensor.mur": "1",
       "toroid.mu_r": "1",
@@ -682,51 +683,51 @@
     },
     "display_units": {},
     "format": "npz",
-    "bytes": 2425,
+    "bytes": 2455,
     "record": {
       "schema": 1,
-      "record_id": "8b5c914950d62f593e35686cbd4e73262171bf29bd7e993537a31cf12d4e126e",
+      "record_id": "4d2d3446b849ac739a895d98fc16a733c637b9b6bed3cb308c45ac10adbfbd24",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:44:57",
+        "generation_date": "2026-12-15T16:23:51",
         "generation_tool": "Optimica Compiler Toolkit",
         "guid": "d25b464db707fee30723b2c8fd581134",
-        "impact_fmu_id": "_sistatic_fluxtubes_transientshapesandpermeability_20261103_024454_f1ecdf7",
-        "model_description_sha256": "76216da355b67e66b7aaf628efd1f2a74e23f307292431c682e646a7837a62de"
+        "impact_fmu_id": "_sistatic_fluxtubes_transientshapesandpermeability_20261215_162349_2e598e0",
+        "model_description_sha256": "da079311e9a72a669260a2c39059c6556b97dbfa3b9bf25089fc855b82af909e"
       },
       "experiment": {
-        "case_entry_sha256": "8bad2b5d629837a7738f65bb9d7d39d67a7cabdee036b71382f7bf3d93675310",
+        "case_entry_sha256": "824ba46cf6319edf1fb24fcd5e34125cad02c08f2bf55f02d8b08f206a3f6fc4",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "_sistatic_fluxtubes_transientshapesandpermeability_20261103_024454_70f83a2",
+        "impact_experiment_id": "_sistatic_fluxtubes_transientshapesandpermeability_20261215_162349_dbce2e6",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
-        "definition_sha256": "ea4b6e282a9e9bffe00508a38e11953542d856bbcad13b26ce8fdebd59f5040c"
+        "definition_sha256": "c32ca856b8774a6d5c67068ba4ee4f915cf1f11dc4af8ab8191050cb9a55ecc2"
       },
       "model": {
         "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.TransientShapesAndPermeability",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 2425,
+        "bytes": 2455,
         "file": "TransientShapesAndPermeability.npz",
         "format": "npz",
-        "sha256": "0b4cc09bd05f9fc0e5cb3c488f4b4a039072165c0aa4312ca8464c4642ea155f"
+        "sha256": "6df5bcdf133e772bd5a5142c378b04a9af6319428f5ee79aa69fcc2df7bbc229"
       },
       "run": {
-        "utc": "2026-11-03T02:45:00+00:00",
+        "utc": "2026-12-15T16:23:55+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
           "dirty": false
         }
       }

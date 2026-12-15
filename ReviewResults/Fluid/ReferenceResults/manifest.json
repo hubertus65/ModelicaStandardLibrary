@@ -98,17 +98,18 @@
       "linear_multistep_method": "BDF",
       "nonlinear_solver": "Newton",
       "linear_solver_type": "DENSE",
-      "atol": 0.0003,
-      "rtol": 1e-06,
-      "cpu_time": 0.24823031800042372,
-      "steps": 2000,
-      "rhs_evaluations": 2004,
+      "atol": 2.9999999999999997e-05,
+      "rtol": 1e-07,
+      "cpu_time": 0.1780428889906034,
+      "steps": 2001,
+      "rhs_evaluations": 2006,
       "jacobian_evaluations": 34,
       "error_test_failures": 0,
       "convergence_failures": 0,
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {
       "volume.medium.T": "K",
       "volume.heatTransfer.Q_flows[1]": "W"
@@ -117,51 +118,51 @@
       "volume.medium.T": "degC"
     },
     "format": "npz",
-    "bytes": 32707,
+    "bytes": 32737,
     "record": {
       "schema": 1,
-      "record_id": "6be7449d067fa649a78c611ce561409e854b70dfee6a6535216e414ed54defbc",
+      "record_id": "771e710f370d9c5f8d392d2975225d25616a36ba54cbc02a8309f0f7ca67829e",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:42:55",
+        "generation_date": "2026-12-15T16:23:15",
         "generation_tool": "Optimica Compiler Toolkit",
         "guid": "365c6cf714c4a979888583a6552acac9",
-        "impact_fmu_id": "_d_testcomponents_vessels_testconstantheattransfer_20261103_024252_fbe4c36",
-        "model_description_sha256": "81164e8e350fa3ca44635b548c0d39d63d45a16c29d94ab123c1e1e4d0489b01"
+        "impact_fmu_id": "_d_testcomponents_vessels_testconstantheattransfer_20261215_162313_9bc132a",
+        "model_description_sha256": "0571029887ebee21fc84f74d76d5c105e62bd7df5259c1cec2730c377c08571a"
       },
       "experiment": {
-        "case_entry_sha256": "eab767070072e843bbaaa62a190f46d953fab8fd7bfaf1973da6477101e08806",
+        "case_entry_sha256": "e120a4a21b7ffe6d82943aab60bbe55e7502f685a939ad61a10c47b0a8424ae4",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "_d_testcomponents_vessels_testconstantheattransfer_20261103_024251_bb85b0c",
+        "impact_experiment_id": "_d_testcomponents_vessels_testconstantheattransfer_20261215_162313_88661f2",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
-        "definition_sha256": "de20bcea279e43427bcdcdac8a5bdc5d89348e0c58b96acb605ecbe7b49a918f"
+        "definition_sha256": "8c0aecd4ada2c58e7368d03675511586ac2fe921401d5d1f7971cf1d9088b5c5"
       },
       "model": {
         "class": "ModelicaTest.Fluid.TestComponents.Vessels.TestConstantHeatTransfer",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 32707,
+        "bytes": 32737,
         "file": "TestConstantHeatTransfer.npz",
         "format": "npz",
-        "sha256": "f5fd4cf18fe13d1d67fd4908fce29d237cbf7ce8c955394c596b4dc29bda7190"
+        "sha256": "0696df4dde23aad482b708934947f3e4a8b398bc11ddfb9463a6e1125f617909"
       },
       "run": {
-        "utc": "2026-11-03T02:42:59+00:00",
+        "utc": "2026-12-15T16:23:18+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
           "dirty": false
         }
       }
@@ -530,9 +531,9 @@
       "linear_multistep_method": "BDF",
       "nonlinear_solver": "Newton",
       "linear_solver_type": "DENSE",
-      "atol": 1e-06,
-      "rtol": 1e-06,
-      "cpu_time": 0.05787907099875156,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "cpu_time": 0.05631697102217004,
       "steps": 514,
       "rhs_evaluations": 550,
       "jacobian_evaluations": 11,
@@ -542,6 +543,7 @@
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {
       "twoPhaseFlow.x": "1",
       "pressureLossInput.dp": "Pa",
@@ -555,51 +557,51 @@
       "idealGas.rho_m": "g/cm3"
     },
     "format": "npz",
-    "bytes": 25143,
+    "bytes": 25149,
     "record": {
       "schema": 1,
-      "record_id": "d4234a4575923c6906674f8ef4b89b3c8f14194280c6587a9f2edfd6c2def8af",
+      "record_id": "4c347d96984cd16a9340e3896bd742c2ef77c7d655d360407bd6088d3938aa1b",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:43:02",
+        "generation_date": "2026-12-15T16:23:21",
         "generation_tool": "Optimica Compiler Toolkit",
         "guid": "2029a558f20b75b9a736338091b4f612",
-        "impact_fmu_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261103_024300_10d0375",
-        "model_description_sha256": "c886baccbc73110aab68138acad711d400ac21a96a6d43439fa6d75b18811fc1"
+        "impact_fmu_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261215_162319_5886e43",
+        "model_description_sha256": "18450369d4f5da895dfc577f3bfee01aa25339a52ac970939e388b9a1357fc72"
       },
       "experiment": {
-        "case_entry_sha256": "efc2a401b5298931e14286ab375be7acb62daba8c92cedbea30d58fe3a46b907",
+        "case_entry_sha256": "8442f75a20e235c152ef6a35b0abe07a7e59374082dbfaf167d3a8c347dea66e",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261103_024300_545c8d3",
+        "impact_experiment_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261215_162319_f895912",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
-        "definition_sha256": "46575481b70db3811cf6d27826f5a9b39872c62eb8fb7e677c1faaef9ad760cb"
+        "definition_sha256": "333db0fc084b9ba9e61036d3395ac309dd35ed5c9554fe4a7123bfa5d7cb535f"
       },
       "model": {
         "class": "ModelicaTest.Fluid.Dissipation.UtilitiesFunctionsAndRecords",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 25143,
+        "bytes": 25149,
         "file": "UtilitiesFunctionsAndRecords.npz",
         "format": "npz",
-        "sha256": "9c4886761cf19f1bef36a2fd3a078ac86c437c062dcf6c95f28c015ee147edcf"
+        "sha256": "915e4d83c93655550957c1f609f26cfc1252c87357b06ddf18ef62aeaa3bf4de"
       },
       "run": {
-        "utc": "2026-11-03T02:43:07+00:00",
+        "utc": "2026-12-15T16:23:26+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
           "dirty": false
         }
       }

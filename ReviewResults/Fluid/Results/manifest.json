@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-11-03T02:44:19+00:00",
+  "utc": "2026-12-15T16:23:43+00:00",
   "rtol_factor": 100.0,
   "descriptor": "impact workspace 'msl-coverage'",
   "reference_descriptor": "impact workspace 'msl-coverage'",
   "cases": 7,
-  "cases_this_run": 7,
+  "cases_this_run": 2,
   "failed_cases": 0,
-  "bytes": 194518
+  "bytes": 194521
  },
  "cases": [
   {
@@ -108,9 +108,9 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 0.03,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.18299247899267357,
+    "atol": 0.0029999999999999996,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.18227815901627764,
     "steps": 2000,
     "rhs_evaluations": 2004,
     "jacobian_evaluations": 34,
@@ -129,32 +129,32 @@
    "bytes": 32707,
    "record": {
     "schema": 1,
-    "record_id": "12395e46c1a0fed0b0c76fdb543d445bd24f1252366a952c1ec027acfbbdfb25",
+    "record_id": "aef67fc7a1dc72679c6475e7beaed10294e1183cd2f26b115c6737d2542527d0",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T02:43:59",
+     "generation_date": "2026-12-15T16:23:32",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "365c6cf714c4a979888583a6552acac9",
-     "impact_fmu_id": "_d_testcomponents_vessels_testconstantheattransfer_20261103_024356_44e2a45",
-     "model_description_sha256": "62105f60ab1a338297e143ee9e25e88ca2a2024c20217bec2d90354ab2df545c"
+     "impact_fmu_id": "_d_testcomponents_vessels_testconstantheattransfer_20261215_162329_7563b0f",
+     "model_description_sha256": "043f6e9d8a233a922ca33ecd867ffeb29b82eb4f1aed021080c0680cc6d5ca8c"
     },
     "experiment": {
-     "case_entry_sha256": "eab767070072e843bbaaa62a190f46d953fab8fd7bfaf1973da6477101e08806",
+     "case_entry_sha256": "e120a4a21b7ffe6d82943aab60bbe55e7502f685a939ad61a10c47b0a8424ae4",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_d_testcomponents_vessels_testconstantheattransfer_20261103_024356_d35adbe",
+     "impact_experiment_id": "_d_testcomponents_vessels_testconstantheattransfer_20261215_162329_74c9410",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "f0ccd5bac636b63cd2425e75dc2d360817a342c50773eca0ce78e9bcdd16def5"
+     "definition_sha256": "6b95c5819b9db644b440571baee0a4cd33ebbb6ab91cbe9e4b3b5a08c0ff56b2"
     },
     "model": {
      "class": "ModelicaTest.Fluid.TestComponents.Vessels.TestConstantHeatTransfer",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
@@ -164,13 +164,13 @@
      "bytes": 32707,
      "file": "TestConstantHeatTransfer.npz",
      "format": "npz",
-     "sha256": "f5fd4cf18fe13d1d67fd4908fce29d237cbf7ce8c955394c596b4dc29bda7190"
+     "sha256": "98ae49c57b68cd5b0b272db24d7f5f8858d2d7e1f9284abe46c4a3e494cd7ccb"
     },
     "run": {
-     "utc": "2026-11-03T02:44:03+00:00",
+     "utc": "2026-12-15T16:23:35+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -535,9 +535,9 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.05708950800180901,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.055706799030303955,
     "steps": 514,
     "rhs_evaluations": 550,
     "jacobian_evaluations": 11,
@@ -559,51 +559,51 @@
     "idealGas.rho_m": "g/cm3"
    },
    "format": "npz",
-   "bytes": 25147,
+   "bytes": 25150,
    "record": {
     "schema": 1,
-    "record_id": "dbb07608ecc1168d16609e3aaed2000fc6a2f4c731b1be2ade334fd20682ccf5",
+    "record_id": "6184e4298244d10b41f7f6969757de46617633eb0570d511090958ef2d9af326",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T02:44:06",
+     "generation_date": "2026-12-15T16:23:38",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "2029a558f20b75b9a736338091b4f612",
-     "impact_fmu_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261103_024404_6ed60f7",
-     "model_description_sha256": "92ee7e0512b3d21d29d748ae409147abce9253e33aa71c5b6eb6766640cc530f"
+     "impact_fmu_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261215_162336_4aeb784",
+     "model_description_sha256": "2bfa8b4791f9e716fe8fd957f3b26303d1d4de1c689264d7deaf29a40ac94a42"
     },
     "experiment": {
-     "case_entry_sha256": "efc2a401b5298931e14286ab375be7acb62daba8c92cedbea30d58fe3a46b907",
+     "case_entry_sha256": "8442f75a20e235c152ef6a35b0abe07a7e59374082dbfaf167d3a8c347dea66e",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261103_024404_1e7a253",
+     "impact_experiment_id": "_st_fluid_dissipation_utilitiesfunctionsandrecords_20261215_162336_82590f4",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "0485cabcfe96e7033fb0e322ccc173755b3669de49c4697d41badd6a707ba3bc"
+     "definition_sha256": "7de75bcaeae315a4135eba0e2e06e0b157d65d176fbe4f780fc2b48717ef79dc"
     },
     "model": {
      "class": "ModelicaTest.Fluid.Dissipation.UtilitiesFunctionsAndRecords",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 25147,
+     "bytes": 25150,
      "file": "UtilitiesFunctionsAndRecords.npz",
      "format": "npz",
-     "sha256": "5e598ff8bc66b05b4e8877dc56c38096b52c0422a62fa95ed7dbfe79985efe20"
+     "sha256": "4814d9d66226f991837d54ae5a31e45d3ea48aad477ffa278c1fa2cd186f8d33"
     },
     "run": {
-     "utc": "2026-11-03T02:44:12+00:00",
+     "utc": "2026-12-15T16:23:43+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }

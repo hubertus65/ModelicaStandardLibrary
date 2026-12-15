@@ -55,9 +55,9 @@ cases:
     start_time: 0.0
     final_time: 0.1
     ncp: 500
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     # emf.i is sensitive to the integration error of the coupled EMF/inertia states at 100x rtol (1e-4); converges at 1e-5, so the check run is capped at 1e-5
-    max_rtol: 1.0e-5
+    max_rtol: 1.0e-6
     modifiers: {}
     variables:
       - time
@@ -130,7 +130,7 @@ cases:
     start_time: 0.0
     final_time: 0.02
     ncp: 500
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -273,7 +273,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 1000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -300,7 +300,7 @@ cases:
     start_time: 0.0
     final_time: 5.0
     ncp: 2000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -499,7 +499,7 @@ cases:
     start_time: 0.0
     final_time: 6.0
     ncp: 5000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -532,7 +532,10 @@ cases:
     start_time: 0.0
     final_time: 2.0
     ncp: 4000
-    rtol: 1.0e-6
+    rtol: 1.0e-8
+    # the rotor angle integrates over 2 s; at 1e-6 its phase error shifts the stator currents by 8 % of their
+    # amplitude at t = 2 s, so the check run is capped at 1e-7 (passes there against the 1e-8 reference)
+    max_rtol: 1.0e-7
     modifiers: {}
     variables:
       - time

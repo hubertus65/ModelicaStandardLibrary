@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-11-03T02:50:37+00:00",
+  "utc": "2026-12-15T16:24:45+00:00",
   "rtol_factor": 100.0,
   "descriptor": "impact workspace 'msl-coverage'",
   "reference_descriptor": "impact workspace 'msl-coverage'",
   "cases": 8,
-  "cases_this_run": 8,
+  "cases_this_run": 2,
   "failed_cases": 0,
-  "bytes": 253633
+  "bytes": 253680
  },
  "cases": [
   {
@@ -313,11 +313,11 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.09282077899842989,
-    "steps": 1014,
-    "rhs_evaluations": 1036,
-    "jacobian_evaluations": 18,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.09118566999677569,
+    "steps": 1023,
+    "rhs_evaluations": 1046,
+    "jacobian_evaluations": 19,
     "time_events": 1,
     "error_test_failures": 2,
     "convergence_failures": 0,
@@ -342,51 +342,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 89151,
+   "bytes": 89104,
    "record": {
     "schema": 1,
-    "record_id": "387bf2081b51a872a143b7cb293e54834f8c1d022ce3a4300141f4555e49d863",
+    "record_id": "05dc9744025becf80ec4d72f9e97f388fd9969877d6dfa55d8e0b83e4caa01ba",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T02:49:31",
+     "generation_date": "2026-12-15T16:24:30",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "7f049bc80b9fdb6b8fb924b08f880f16",
-     "impact_fmu_id": "modelicatest_translational_sensorsandsources_20261103_024928_8d2b4eb",
-     "model_description_sha256": "239aa0ccfe33ddbde31954f7444e75e77294464b7ae55b9566edf0ef6430c918"
+     "impact_fmu_id": "modelicatest_translational_sensorsandsources_20261215_162428_9e9054c",
+     "model_description_sha256": "5cd3d6b527527bfd6b0067fae6445f2bbd4482d44314fa92f50d2eeeb9de6cb5"
     },
     "experiment": {
-     "case_entry_sha256": "7f3af7dc80519e1620216bc6d9fd6f6016145724bb031a682f0035185b2d6fe7",
+     "case_entry_sha256": "15f2a7b58c241ea70388a2d81776cde033be26e29bb9004f128305b6780085a6",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_translational_sensorsandsources_20261103_024928_1dc3ed9",
+     "impact_experiment_id": "modelicatest_translational_sensorsandsources_20261215_162428_74a6983",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "fd675739b7fcd8e377ee0e4a503b9e41ef439aabae2a59a185fc327b307db87f"
+     "definition_sha256": "27d428dd973f14b5c3326d4398c3586e0b86726bd478afaf1eceb5524eab3128"
     },
     "model": {
      "class": "ModelicaTest.Translational.SensorsAndSources",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 89151,
+     "bytes": 89104,
      "file": "SensorsAndSources.npz",
      "format": "npz",
-     "sha256": "9cf30a42f348379bfa3681fca4dd584948d5a3199dc3aec3d9bb522b4bc371fc"
+     "sha256": "0000b39f3a26c0d78f49886d7f31efbb4389fb8537491b012f07cd0081e97ed5"
     },
     "run": {
-     "utc": "2026-11-03T02:49:38+00:00",
+     "utc": "2026-12-15T16:24:34+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -409,11 +409,11 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.12296044200775214,
-    "steps": 1002,
-    "rhs_evaluations": 1006,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.08989734901115298,
+    "steps": 1004,
+    "rhs_evaluations": 1008,
     "jacobian_evaluations": 17,
     "error_test_failures": 0,
     "convergence_failures": 0,
@@ -431,51 +431,51 @@
     "revolute1.phi": "deg"
    },
    "format": "npz",
-   "bytes": 40698,
+   "bytes": 40792,
    "record": {
     "schema": 1,
-    "record_id": "bc7bd1abf96721a77b70f637bde46bf32c77b5e7ac7b3534d11cb7aed635acfe",
+    "record_id": "b3cdd2fdfb9dda4c4b13ccfa5404b7ee5ae32b9a32ac24908261b6ae3310ec95",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T02:50:19",
+     "generation_date": "2026-12-15T16:24:40",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "3c34d242eb16523b99b89e848a432c0e",
-     "impact_fmu_id": "_delicatest_multibody_sensorsvisualizersandadaptor_20261103_025014_194d1c5",
-     "model_description_sha256": "a1326cce0b9167b4661b9ebf52f8b0e80d7710aa31e419d9f63c9306e9297324"
+     "impact_fmu_id": "_delicatest_multibody_sensorsvisualizersandadaptor_20261215_162435_664263a",
+     "model_description_sha256": "e7449d3c54aa4da9b1782298cedcfc7a1fcd26dba7b001a01d0b71493218e0ba"
     },
     "experiment": {
-     "case_entry_sha256": "6e0ff7dbfc379941bf9bfdc314644dfb6a22374f95f5f3c85c284b64da9e6f6a",
+     "case_entry_sha256": "f48f6f998db06aecc0eb8fffc90c95b9dee9f03f82762bbc816d18e3957ef45f",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_delicatest_multibody_sensorsvisualizersandadaptor_20261103_025014_7274289",
+     "impact_experiment_id": "_delicatest_multibody_sensorsvisualizersandadaptor_20261215_162435_8be1760",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "785ac013031ff7aa54055dd1ccda33d53f3e8b80ff4797632b82857f18cbeef7"
+     "definition_sha256": "d5a5bf6c759cab46f574c321dd7ae81a4bdbd9767911e179eb30110a0bc1b895"
     },
     "model": {
      "class": "ModelicaTest.MultiBody.SensorsVisualizersAndAdaptor",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 40698,
+     "bytes": 40792,
      "file": "SensorsVisualizersAndAdaptor.npz",
      "format": "npz",
-     "sha256": "2ce74aca6aa502aeabee4af82820aa038eb540c04286c52689b01914b95b5e16"
+     "sha256": "320c33d786ca8bd14a05e87ce4f5f24d935aa4d8cea6a912530ecec0783285a1"
     },
     "run": {
-     "utc": "2026-11-03T02:50:24+00:00",
+     "utc": "2026-12-15T16:24:44+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }

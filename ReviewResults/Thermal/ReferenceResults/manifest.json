@@ -160,19 +160,20 @@
       "linear_multistep_method": "BDF",
       "nonlinear_solver": "Newton",
       "linear_solver_type": "DENSE",
-      "atol": 0.0003,
-      "rtol": 1e-06,
-      "cpu_time": 0.13134965900098905,
-      "steps": 1005,
-      "rhs_evaluations": 1021,
-      "jacobian_evaluations": 20,
+      "atol": 2.9999999999999997e-05,
+      "rtol": 1e-07,
+      "cpu_time": 0.12785071303369477,
+      "steps": 1002,
+      "rhs_evaluations": 1014,
+      "jacobian_evaluations": 19,
       "time_events": 1,
       "error_test_failures": 0,
       "convergence_failures": 0,
-      "state_events": 2,
+      "state_events": 1,
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {
       "pipeHeated.T": "K",
       "pipeCooled.T": "K",
@@ -191,51 +192,51 @@
       "relPressureSensor1.y": "bar"
     },
     "format": "npz",
-    "bytes": 48713,
+    "bytes": 48613,
     "record": {
       "schema": 1,
-      "record_id": "23b8d4acad377b55232366facc44bdba7f7f41c64987d9c8bd6ce35b11268d7f",
+      "record_id": "38009359951e6ff1fd9ae9265e61ca234afd981a8a82779ff8b84fe532f2decc",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:52:40",
+        "generation_date": "2026-12-15T16:25:10",
         "generation_tool": "Optimica Compiler Toolkit",
         "guid": "c68f8bca6dd80852eeb89302588c3c0c",
-        "impact_fmu_id": "modelicatest_thermal_fluidheatflowsensorsandvalves_20261103_025238_62c8e36",
-        "model_description_sha256": "c066f8b81711b2417b78ba525a400478635e4774ab61c1da63e0687789ac73b5"
+        "impact_fmu_id": "modelicatest_thermal_fluidheatflowsensorsandvalves_20261215_162508_3a513fb",
+        "model_description_sha256": "fc1d006a579634669069b8a279555c944fa1045dea4ad9389b9b8f4d82c3a5e4"
       },
       "experiment": {
-        "case_entry_sha256": "2a602950a893a7a9e4cea4964247f6dbdd4c1ce0e7e8063b7e5de341a4bdc108",
+        "case_entry_sha256": "a6ef4f869f3b26c66fb22b58904589debe1e8479bb721e9b045b7874415a32a8",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "modelicatest_thermal_fluidheatflowsensorsandvalves_20261103_025238_3763fe3",
+        "impact_experiment_id": "modelicatest_thermal_fluidheatflowsensorsandvalves_20261215_162508_5e74818",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
-        "definition_sha256": "4597e758ae8f61ce1d62a0af7910f9f6ebb21bb635fb7d8dab0d07c135e8721c"
+        "definition_sha256": "afce252beae13042a19deec9a3e4f32dfad7a101f260e943c89ce4eb408e48a6"
       },
       "model": {
         "class": "ModelicaTest.Thermal.FluidHeatFlowSensorsAndValves",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 48713,
+        "bytes": 48613,
         "file": "FluidHeatFlowSensorsAndValves.npz",
         "format": "npz",
-        "sha256": "8e391001c17290189d9941261eed020e09b7b215868fc6eccd78670c680abdf8"
+        "sha256": "ca18d1f00ff2577c6c1c004693c0067793d4ccaf4907074e8269d99adda1aae9"
       },
       "run": {
-        "utc": "2026-11-03T02:52:45+00:00",
+        "utc": "2026-12-15T16:25:14+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
           "dirty": false
         }
       }
@@ -259,9 +260,9 @@
       "linear_multistep_method": "BDF",
       "nonlinear_solver": "Newton",
       "linear_solver_type": "DENSE",
-      "atol": 0.0003,
-      "rtol": 1e-06,
-      "cpu_time": 0.22699022099550348,
+      "atol": 2.9999999999999997e-05,
+      "rtol": 1e-07,
+      "cpu_time": 0.22364283201750368,
       "steps": 2501,
       "rhs_evaluations": 2505,
       "jacobian_evaluations": 42,
@@ -270,6 +271,7 @@
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {
       "conditionalSensorFixed.Q_flow": "W",
       "capacitor1.T": "K",
@@ -287,32 +289,32 @@
     "bytes": 96908,
     "record": {
       "schema": 1,
-      "record_id": "aaa80721d81f1827c7ba7522872cc9fc2a7d4da22d6964d4f56790ccbd26fd7f",
+      "record_id": "88014f62ab6400e442aa77f2237a9e10927807e7fa0dfb4d0314ed0a2d851b15",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:52:33",
+        "generation_date": "2026-12-15T16:25:02",
         "generation_tool": "Optimica Compiler Toolkit",
         "guid": "28e6bf98cbc889c29ce00499d7d125b9",
-        "impact_fmu_id": "modelicatest_thermal_heattransfercomponents_20261103_025231_21d01c6",
-        "model_description_sha256": "9792e1e7c557e611c32bca8396e4fdb83035ca4fc20c303d1d57a74689af7f71"
+        "impact_fmu_id": "modelicatest_thermal_heattransfercomponents_20261215_162500_daae145",
+        "model_description_sha256": "aa81b9d7f7808da7d8b9420a97b1f847bfe6bb5fd5891fb59a5eb78c65bfa1f6"
       },
       "experiment": {
-        "case_entry_sha256": "339a3b703fb568c18e815181d2cba0c7ce122fe8923178f369eb340fd2292874",
+        "case_entry_sha256": "6aafd1cd7c11e54bb3a7540fe3f0a90b9b3236030e215746d672e49e9da62b31",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "modelicatest_thermal_heattransfercomponents_20261103_025230_9aaaa51",
+        "impact_experiment_id": "modelicatest_thermal_heattransfercomponents_20261215_162500_9080b93",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
-        "definition_sha256": "91c68e338136f48a697397952d98d26d399e883c44f2fda362351cba6abb2ec8"
+        "definition_sha256": "25945bef8d08752e8e3bc96f52c4efb3cb1c3a385f5e2dd12b745a55615f3736"
       },
       "model": {
         "class": "ModelicaTest.Thermal.HeatTransferComponents",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
@@ -322,13 +324,13 @@
         "bytes": 96908,
         "file": "HeatTransferComponents.npz",
         "format": "npz",
-        "sha256": "a61df574e3a996697dd4203579e8aefa0c2a952178dd4a78adae069d22ea0132"
+        "sha256": "9fae84207c54eee27b55111a5f6998281a7b9722a671829889cfb04bd600237b"
       },
       "run": {
-        "utc": "2026-11-03T02:52:37+00:00",
+        "utc": "2026-12-15T16:25:07+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
           "dirty": false
         }
       }
@@ -357,18 +359,19 @@
       "linear_multistep_method": "BDF",
       "nonlinear_solver": "Newton",
       "linear_solver_type": "DENSE",
-      "atol": 0.0003,
-      "rtol": 1e-06,
-      "cpu_time": 0.04710413499560673,
-      "steps": 502,
-      "rhs_evaluations": 508,
+      "atol": 2.9999999999999997e-05,
+      "rtol": 1e-07,
+      "cpu_time": 0.04592285503167659,
+      "steps": 505,
+      "rhs_evaluations": 513,
       "jacobian_evaluations": 9,
       "time_events": 1,
-      "error_test_failures": 0,
+      "error_test_failures": 1,
       "convergence_failures": 0,
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {
       "capacitorC.T": "K",
       "capacitorF.T": "K",
@@ -387,51 +390,51 @@
       "capacitorR.T": "degC"
     },
     "format": "npz",
-    "bytes": 47906,
+    "bytes": 47931,
     "record": {
       "schema": 1,
-      "record_id": "72ed74ce3448940d60b40437dc5b1d5f7eef77dfb5a7b7107f7676912c8ac77d",
+      "record_id": "feffc22511f6135d41ca39a1cbbb2e74782b6c26243a9e4f996f6ee29f44e3bf",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:52:25",
+        "generation_date": "2026-12-15T16:24:56",
         "generation_tool": "Optimica Compiler Toolkit",
         "guid": "44af2efc234ab78ea5482ac70d0f61cd",
-        "impact_fmu_id": "modelicatest_thermal_temperaturescales_20261103_025223_44992ff",
-        "model_description_sha256": "084b370d7353d9869199eceec1d8a820bf240bdffd451e8f67a7878596cd9d94"
+        "impact_fmu_id": "modelicatest_thermal_temperaturescales_20261215_162452_064f195",
+        "model_description_sha256": "6a0f18af397c6879556f6eab8db85ce55763de1c556b1c0d2659034ffe7c287f"
       },
       "experiment": {
-        "case_entry_sha256": "361c7a2ae67258a6edee814a92d48ef706d3ec647a87d582a7fa7584c84675d7",
+        "case_entry_sha256": "4f2ea1cac265679eb8fb1d97a3054bbb4ebbe0f4038329c6f18da80d6c7399ad",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "modelicatest_thermal_temperaturescales_20261103_025223_972e74f",
+        "impact_experiment_id": "modelicatest_thermal_temperaturescales_20261215_162452_f4de531",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
-        "definition_sha256": "ecc3e0d45cfd0a05398155d31b90b9a6afc4251d5bdae379a876117a1247877f"
+        "definition_sha256": "75ad5574a1f5f43b5de3f41e4d0d4ab47f2935e14c3df805a83613a8c528922c"
       },
       "model": {
         "class": "ModelicaTest.Thermal.TemperatureScales",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 47906,
+        "bytes": 47931,
         "file": "TemperatureScales.npz",
         "format": "npz",
-        "sha256": "602b351f7103cbdd3dd5aa7160794f0708bd7825c6f38f4e247aa84365b6e1a0"
+        "sha256": "89586267b3d44cac8da745368bc3741d4366aec0e142c8611d535247b1ad5445"
       },
       "run": {
-        "utc": "2026-11-03T02:52:30+00:00",
+        "utc": "2026-12-15T16:25:00+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
           "dirty": false
         }
       }

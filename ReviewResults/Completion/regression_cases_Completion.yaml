@@ -17,7 +17,7 @@ cases:
     start_time: 0.0
     final_time: 10.0
     ncp: 2000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -31,7 +31,7 @@ cases:
     start_time: 0.0
     final_time: 10.0
     ncp: 2000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -44,7 +44,7 @@ cases:
     start_time: 0.0
     final_time: 10.0
     ncp: 2000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -59,9 +59,9 @@ cases:
     start_time: 0.0
     final_time: 4.0
     ncp: 2000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     # the fast-spinning wheel rolls on a curved path whose position integrates the error of the angles; at 100x rtol (1e-4) wheel1.y drifts by 0.16 m, so the check run is capped at 1e-5
-    max_rtol: 1.0e-5
+    max_rtol: 1.0e-6
     modifiers: {}
     variables:
       - time
@@ -91,7 +91,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 1000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -105,9 +105,9 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 1000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     # variant 3 couples mass3a and mass3b by an undamped spring (c = 1e4) through position-only adaptors; mass3b.v deviates 1.4e-3 at rtol 1e-4 and 1e-5 alike, while rtol 1e-6, 1e-8 and 1e-10 agree to 2e-5, so the check run is capped at the store tolerance
-    max_rtol: 1.0e-6
+    max_rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -245,7 +245,7 @@ cases:
     start_time: 0.0
     final_time: 2.0
     ncp: 2000
-    rtol: 1.0e-6
+    rtol: 1.0e-7
     modifiers: {}
     variables:
       - time

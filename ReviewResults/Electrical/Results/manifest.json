@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-11-03T03:18:12+00:00",
+  "utc": "2026-12-15T18:36:21+00:00",
   "rtol_factor": 100.0,
   "descriptor": "impact workspace 'msl-coverage'",
   "reference_descriptor": "impact workspace 'msl-coverage'",
   "cases": 64,
-  "cases_this_run": 64,
+  "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 2604772
+  "bytes": 2604559
  },
  "cases": [
   {
@@ -199,14 +199,14 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 1e-05,
-    "rtol": 1e-05,
-    "cpu_time": 0.06606440599716734,
-    "steps": 581,
-    "rhs_evaluations": 676,
-    "jacobian_evaluations": 20,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "cpu_time": 0.06502433499554172,
+    "steps": 627,
+    "rhs_evaluations": 737,
+    "jacobian_evaluations": 21,
     "time_events": 1,
-    "error_test_failures": 9,
+    "error_test_failures": 11,
     "convergence_failures": 0,
     "state_events": 10,
     "kind": "dynamic"
@@ -227,51 +227,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 39875,
+   "bytes": 39807,
    "record": {
     "schema": 1,
-    "record_id": "53c804a386796ad6bdbc4954f34a967e1ef37dce01883f8385e65a2c77d45374",
+    "record_id": "7d849ed83c2c455a6240bbde81364f45038ed8194032753ce14109e8d8d42276",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:03:50",
+     "generation_date": "2026-12-15T16:19:41",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "1e31ff6ed596c471628495539934d1ce",
-     "impact_fmu_id": "_elicatest_electrical_analog_analogbasiccomponents_20261103_030348_20fe27b",
-     "model_description_sha256": "795bfe7a3aa3bbfc5f7e307e7c58c57aa90b25371c1ff63bc1396533c1f09d4c"
+     "impact_fmu_id": "_elicatest_electrical_analog_analogbasiccomponents_20261215_161938_de4f276",
+     "model_description_sha256": "968c4772d0411447dfdb831729ce9d57b1a219e8ff6f84bb57c40e3b9ca909fe"
     },
     "experiment": {
-     "case_entry_sha256": "acac36d1830b15943eae076a5aa285c758a0d9f2177868b6d538861da48d7e82",
+     "case_entry_sha256": "cb287de4d964ad216263aa42166b31256bd9618c78b28fd3990d8326b16cdfa2",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_elicatest_electrical_analog_analogbasiccomponents_20261103_030347_004ad5e",
+     "impact_experiment_id": "_elicatest_electrical_analog_analogbasiccomponents_20261215_161938_43899a3",
      "released": true,
-     "rtol_factor": 10.000000000000002,
+     "rtol_factor": 10.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "aa2552ce4f733ff167e4df9af810b3324f1470774e746686f32f61d4c8207a78"
+     "definition_sha256": "4ebad6aa6944dd2fbabe6bab117df0d9df09da9db65c538144d85c910c5d3253"
     },
     "model": {
      "class": "ModelicaTest.Electrical.Analog.AnalogBasicComponents",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 39875,
+     "bytes": 39807,
      "file": "AnalogBasicComponents.npz",
      "format": "npz",
-     "sha256": "81aec9c114f140dba896beb074e002e40cf0d5951d2dac1053599c3f789cabcb"
+     "sha256": "553ca4575c357028808cda0dfb26457da78bdde3299fb6699378386d839ce114"
     },
     "run": {
-     "utc": "2026-11-03T03:03:55+00:00",
+     "utc": "2026-12-15T16:19:45+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -1388,11 +1388,11 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.5194393480051076,
-    "steps": 5007,
-    "rhs_evaluations": 5023,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.5026946479920298,
+    "steps": 5008,
+    "rhs_evaluations": 5025,
     "jacobian_evaluations": 87,
     "time_events": 2,
     "error_test_failures": 0,
@@ -1413,51 +1413,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 330036,
+   "bytes": 330042,
    "record": {
     "schema": 1,
-    "record_id": "6b2370cad44d33b01456635ed68c3ae5946590f0567a346de8b9644f22d34f25",
+    "record_id": "a74c41c119891f181068ae79e5da6b758e7fdc3bebe0cdf305b314f419e3353a",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:08:56",
+     "generation_date": "2026-12-15T16:20:15",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "ee9dba1b3525ff5cb9d546cde4214a93",
-     "impact_fmu_id": "_electrical_machines_dc_comparecharacteristics_80v_20261103_030853_aefabd0",
-     "model_description_sha256": "dbf8052bc384515087272a05678f45de09a3f5f76afbaf960f5a4202bdedbe78"
+     "impact_fmu_id": "_electrical_machines_dc_comparecharacteristics_80v_20261215_162011_8d16f90",
+     "model_description_sha256": "b92b8d467bc50c167d4a72c3dc300bcea6687ed5e8d4bf0d8830b64f2c08f0c7"
     },
     "experiment": {
-     "case_entry_sha256": "3a2aba8b36fb17fddbcc56bdd29db1b19ed90f3c88da16648f58407b66eec4d5",
+     "case_entry_sha256": "c5257df6a2e21340892b70ea4f03946feba96ac8fd3444068d99242c21d600d8",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_electrical_machines_dc_comparecharacteristics_80v_20261103_030853_ef9b52f",
+     "impact_experiment_id": "_electrical_machines_dc_comparecharacteristics_80v_20261215_162011_2f1688e",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "dac4178400ba744076bb59d9c9cbcaa423109d50d4747877bfae65b7b16f4c06"
+     "definition_sha256": "76296b4f75ccbb047cf61cacba757d62be563075f2148ae6d7901799b5cbe526"
     },
     "model": {
      "class": "ModelicaTest.Electrical.Machines.DC_CompareCharacteristics_80V",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 330036,
+     "bytes": 330042,
      "file": "DC_CompareCharacteristics_80V.npz",
      "format": "npz",
-     "sha256": "934517a5cc3441147eab77378cc5e53f9c51adea0b50c032979cadc7cae1c3ca"
+     "sha256": "db12c5615d39ca8049cc8db6f202c30e29cfa53b1f8eaea168e7e126e100522a"
     },
     "run": {
-     "utc": "2026-11-03T03:09:01+00:00",
+     "utc": "2026-12-15T16:20:21+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -2209,14 +2209,14 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.2308191460033413,
-    "steps": 2003,
-    "rhs_evaluations": 2059,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.2081271270290017,
+    "steps": 2011,
+    "rhs_evaluations": 2058,
     "jacobian_evaluations": 35,
     "time_events": 3,
-    "error_test_failures": 0,
+    "error_test_failures": 3,
     "convergence_failures": 0,
     "kind": "dynamic"
    },
@@ -2229,51 +2229,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 65742,
+   "bytes": 65717,
    "record": {
     "schema": 1,
-    "record_id": "2b4849d1876c9727203e990c8c93208b99e61c2b36979e5477d704bde7dd6ec7",
+    "record_id": "14ac4bd9a9fd0cb74a5992ada99bb6e6d8c6d2542f209ced2197ac7fa054a062",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:06:15",
+     "generation_date": "2026-12-15T16:20:06",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "6171b69d4fd42eae31559c4600b421af",
-     "impact_fmu_id": "modelicatest_electrical_spice3_fourinverters_4v_20261103_030611_1b63763",
-     "model_description_sha256": "a92d66b256e8e3ddb6ec367c833e98a0fcc83915296d55eea598332cf6809c62"
+     "impact_fmu_id": "modelicatest_electrical_spice3_fourinverters_4v_20261215_162001_f79ab54",
+     "model_description_sha256": "34d5b5ea11138a08ff00a3c31a6723e5f9626d90b1a9a69ef6b1bcb4b7d039ee"
     },
     "experiment": {
-     "case_entry_sha256": "37ae053ff16fe57ea5e697ca38b5a1ad696c5312125eff28d410f895be4d749b",
+     "case_entry_sha256": "d02666ed2207726ed18bff7da37ebfdadc08bb0b8c8ccf96aec2f6581be6f613",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_electrical_spice3_fourinverters_4v_20261103_030610_49e75dd",
+     "impact_experiment_id": "modelicatest_electrical_spice3_fourinverters_4v_20261215_162001_881015d",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "4a27b1ec01bf8d71ac83552d29a6d40001dbf6b750a6d6649509f380a25a4ede"
+     "definition_sha256": "022cae0857f9d28590497312eeeaa8b322d052b5b6a139100f08e73bfa3af6c7"
     },
     "model": {
      "class": "ModelicaTest.Electrical.Spice3.FourInverters_4V",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 65742,
+     "bytes": 65717,
      "file": "FourInverters_4V.npz",
      "format": "npz",
-     "sha256": "93cee977339ac0568ae1696f9bae68b78ccd7879384eb4102b299bc6b425842f"
+     "sha256": "100d80066ccb766570b2f6178f025e04ae7a865e4c9a4cb08cd661ae4894f44f"
     },
     "run": {
-     "utc": "2026-11-03T03:06:20+00:00",
+     "utc": "2026-12-15T16:20:10+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -2372,13 +2372,13 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.0958094140078174,
-    "steps": 1009,
-    "rhs_evaluations": 1020,
-    "jacobian_evaluations": 17,
-    "error_test_failures": 1,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.0920877440366894,
+    "steps": 1017,
+    "rhs_evaluations": 1031,
+    "jacobian_evaluations": 18,
+    "error_test_failures": 2,
     "convergence_failures": 0,
     "kind": "dynamic"
    },
@@ -2391,51 +2391,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 27781,
+   "bytes": 26810,
    "record": {
     "schema": 1,
-    "record_id": "d85bd4fb948f099bc4ce642119b1ae9dd0e1ed869f02a50ec1d49797ce8914ec",
+    "record_id": "c5e9830f9f390bb45f1e2d40614ba107c436affc1e95b6a789a348c04548b20c",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:05:14",
+     "generation_date": "2026-12-15T16:19:57",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "2630ac48bda8d15d3f3127d1363bbb96",
-     "impact_fmu_id": "_delicatest_electrical_analog_generationoffmus_5hz_20261103_030512_fe605be",
-     "model_description_sha256": "c189435174b18690cd26885332f696b005c1431c3e02e635aea074b8fdf82ece"
+     "impact_fmu_id": "_delicatest_electrical_analog_generationoffmus_5hz_20261215_161954_452b034",
+     "model_description_sha256": "feb7358bc259896f003decf2d1fc21e2a13d9f3dbb7b082884b65052fd9d94b5"
     },
     "experiment": {
-     "case_entry_sha256": "ed7894cfdb8446eccfe255aab65682435428d93921cc0a57a65b3321e1e39949",
+     "case_entry_sha256": "8666ba9791875d65fb3b1e40e8f587b4d5492d393b94a2a2ab61e346fa48bbfb",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_delicatest_electrical_analog_generationoffmus_5hz_20261103_030511_f4eee69",
+     "impact_experiment_id": "_delicatest_electrical_analog_generationoffmus_5hz_20261215_161954_2f57318",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "fd599275fb00ae0dc2ae195fd6e106c6cfa9dd0fa314a6e5a4edc1fc4e4e01f5"
+     "definition_sha256": "e07071a819fa778e34a27fb07df44f30708922472b2a654f61714e5e046cc901"
     },
     "model": {
      "class": "ModelicaTest.Electrical.Analog.GenerationOfFMUs_5Hz",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 27781,
+     "bytes": 26810,
      "file": "GenerationOfFMUs_5Hz.npz",
      "format": "npz",
-     "sha256": "07b47f42d630cf802010cd608be9d3096b1485d06e59d5b58774a6a34eb59b57"
+     "sha256": "2d591df68de685a6e8777bc083e417d332701b889e19d73e7f991fc533f4c589"
     },
     "run": {
-     "utc": "2026-11-03T03:05:17+00:00",
+     "utc": "2026-12-15T16:20:00+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -4059,13 +4059,13 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.42434504799894057,
-    "steps": 4027,
-    "rhs_evaluations": 4046,
-    "jacobian_evaluations": 68,
-    "error_test_failures": 1,
+    "atol": 1e-07,
+    "rtol": 1e-07,
+    "cpu_time": 0.41645768901798874,
+    "steps": 4243,
+    "rhs_evaluations": 4346,
+    "jacobian_evaluations": 71,
+    "error_test_failures": 20,
     "convergence_failures": 0,
     "kind": "dynamic"
    },
@@ -4078,51 +4078,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 146335,
+   "bytes": 146105,
    "record": {
     "schema": 1,
-    "record_id": "fc9ef1c2e0d5e1a1c720e72e6d70b2273c2eb0d36fa14f35949635ef5af45354",
+    "record_id": "1e2e99f97a78dae4748cdd5bb733d884c21a48ed36c1a6d94744468cf360eb3b",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:09:16",
+     "generation_date": "2026-12-15T16:32:59",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "22170635cffdf8ad0e3122c4d0c6cc48",
-     "impact_fmu_id": "_t_electrical_machines_smpm_voltagesource_halfload_20261103_030913_22c0c92",
-     "model_description_sha256": "b3644089aa5cd1652d7145a2e09637d96518116955b5c4ab9a1b3856ba5021e8"
+     "impact_fmu_id": "_t_electrical_machines_smpm_voltagesource_halfload_20261215_163255_c3ede51",
+     "model_description_sha256": "a1b7ad842ce16fe5e12b11989b2070c9d3c30b9a96b4565b76df8524a8062f2b"
     },
     "experiment": {
-     "case_entry_sha256": "16f21d09f3f1e52900ac40e09812d515c5aa7bcb5a5a0e156e33a13079c9d850",
+     "case_entry_sha256": "bbf5a169073fb0ebd5286f53f1138ffe604cec59f7eb291b4ce507c5d4b34b59",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_t_electrical_machines_smpm_voltagesource_halfload_20261103_030912_0463555",
+     "impact_experiment_id": "_t_electrical_machines_smpm_voltagesource_halfload_20261215_163255_4c57b42",
      "released": true,
-     "rtol_factor": 100.0,
+     "rtol_factor": 10.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "43737f2ebfa0c4f5a1d25db187281005fb4d0d07f0adaf2896039e96e3f715a1"
+     "definition_sha256": "69c6194d3c19ea0eb66a1458dee20cdd8b50edb61c07f6703b62086b8ae92adf"
     },
     "model": {
      "class": "ModelicaTest.Electrical.Machines.SMPM_VoltageSource_HalfLoad",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 146335,
+     "bytes": 146105,
      "file": "SMPM_VoltageSource_HalfLoad.npz",
      "format": "npz",
-     "sha256": "1e17ab815cfa0c6b1e82606d71743022598af951ce9518fbc4bf6a824fe96d74"
+     "sha256": "4870c08c6680d894f97160c5ada5882076e6a1237dde3e8eb6cb3e4ef97827b0"
     },
     "run": {
-     "utc": "2026-11-03T03:09:21+00:00",
+     "utc": "2026-12-15T16:33:03+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
@@ -4490,13 +4490,13 @@
     "linear_solver_type": "DENSE",
     "atol": 1e-05,
     "rtol": 1e-05,
-    "cpu_time": 0.15383127001405228,
-    "steps": 1331,
-    "rhs_evaluations": 2043,
-    "jacobian_evaluations": 77,
+    "cpu_time": 0.19980432296870276,
+    "steps": 1684,
+    "rhs_evaluations": 2535,
+    "jacobian_evaluations": 92,
     "time_events": 8,
-    "error_test_failures": 73,
-    "convergence_failures": 5,
+    "error_test_failures": 98,
+    "convergence_failures": 9,
     "kind": "dynamic"
    },
    "units": {
@@ -4509,24 +4509,24 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 8657,
+   "bytes": 9855,
    "record": {
     "schema": 1,
-    "record_id": "5a023a4ff40d7518cce0fd8e52fbab177398f78a128a1a18c454bfd3f60bedc8",
+    "record_id": "47c8ed44f605599f2fbe1459ecaeb1ce2a7355bf59eccc0d63d1c10ec0ec4f5a",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:17:54",
+     "generation_date": "2026-12-15T18:36:17",
      "generation_tool": "Optimica Compiler Toolkit",
-     "guid": "3f3b75fe674cddbd38bf7d2bb148a6ad",
-     "impact_fmu_id": "modelicatest_electrical_spice3_spice3modelcards_20261103_031748_85da6ac",
-     "model_description_sha256": "ca17afa9e961e9d6bb853d01e3e48b1e5e9dee148f344c914c4e2c012073c32b"
+     "guid": "c5a0c550522a7f38fde48b9515a3a4c7",
+     "impact_fmu_id": "modelicatest_electrical_spice3_spice3modelcards_20261215_183607_3c2f91f",
+     "model_description_sha256": "8d0faea58fed17e3fc049ac3d734656bbc5323d3a758cc70a132fae849eec634"
     },
     "experiment": {
      "case_entry_sha256": "db56f283b617f8fd018ceb255d575fea1affd2c688597c77b4d010f0736ddc35",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_electrical_spice3_spice3modelcards_20261103_031748_aad4ab3",
+     "impact_experiment_id": "modelicatest_electrical_spice3_spice3modelcards_20261215_183607_f9ab5da",
      "released": true,
      "rtol_factor": 10.000000000000002,
      "workspace": "msl-coverage",
@@ -4536,24 +4536,24 @@
      "class": "ModelicaTest.Electrical.Spice3.Spice3Modelcards",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 8657,
+     "bytes": 9855,
      "file": "Spice3Modelcards.npz",
      "format": "npz",
-     "sha256": "ee2b8de8e23a627049aba9994961056f57eddb94d2735625335bd41ffb43e94c"
+     "sha256": "dcc47bdeb35bf00284112a412ba1a29bfbbd52110a8f393abfa46f1b61c0c635"
     },
     "run": {
-     "utc": "2026-11-03T03:17:58+00:00",
+     "utc": "2026-12-15T18:36:21+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "e99943171a0f9c2a0bbea5d8247660883784fda3",
       "dirty": false
      }
     }
@@ -4683,14 +4683,14 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 9.999999999999999e-05,
-    "rtol": 9.999999999999999e-05,
-    "cpu_time": 0.05367463499715086,
-    "steps": 525,
-    "rhs_evaluations": 591,
-    "jacobian_evaluations": 16,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.05411249998724088,
+    "steps": 559,
+    "rhs_evaluations": 654,
+    "jacobian_evaluations": 15,
     "time_events": 11,
-    "error_test_failures": 2,
+    "error_test_failures": 9,
     "convergence_failures": 0,
     "kind": "dynamic"
    },
@@ -4721,51 +4721,51 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 62744,
+   "bytes": 62621,
    "record": {
     "schema": 1,
-    "record_id": "4b5e386b907ddf0c00fa5f621288c978bc6decffa265107352a536a7e90e25d8",
+    "record_id": "7f712e9a6e6ab7a6b77611b32b4a2e08f8e6b3f3d3ea7c6e1209775135709a6e",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T03:04:18",
+     "generation_date": "2026-12-15T16:19:49",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "4e0377ade195ccae7e58b340dab93782",
-     "impact_fmu_id": "_atest_electrical_spice3_spice3sourcesbasicandpoly_20261103_030415_1eb783b",
-     "model_description_sha256": "80713bb1ae0ba14895942f9a8748b9180f868c81bf9d4cf3ecee4b1b25724aac"
+     "impact_fmu_id": "_atest_electrical_spice3_spice3sourcesbasicandpoly_20261215_161946_2d61256",
+     "model_description_sha256": "8e2265657857d135d34df6f0d1c30e30c4fd497a3bd72366198f165a447ae290"
     },
     "experiment": {
-     "case_entry_sha256": "16c9b1ff32dff621470f7a1c2df5b131e26195aa37d734c418ebc6f17193edf1",
+     "case_entry_sha256": "0839fc1471ec53a5517fbeb337fb498fc5371abb249532f259125447a03a17d8",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_atest_electrical_spice3_spice3sourcesbasicandpoly_20261103_030415_427a7e3",
+     "impact_experiment_id": "_atest_electrical_spice3_spice3sourcesbasicandpoly_20261215_161946_2183c4a",
      "released": true,
      "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "d0f95d733ecac018bc2c64279802db30ccee0daae088568287a9294de2146da8"
+     "definition_sha256": "6e89b04bda382e38de787274fb383316f3023c9a94c1c9a09323d722bbe0aa94"
     },
     "model": {
      "class": "ModelicaTest.Electrical.Spice3.Spice3SourcesBasicAndPoly",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-       "git_dirty": false,
+       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
+       "git_dirty": true,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
      ]
     },
     "result": {
-     "bytes": 62744,
+     "bytes": 62621,
      "file": "Spice3SourcesBasicAndPoly.npz",
      "format": "npz",
-     "sha256": "08abcbc346806f1b01e0590d25b0b1f6a42b6420edd60dbce6ab975c16b80291"
+     "sha256": "cfdb70f6f63d428ea8bc2a87dfa94e78c8487e1e6bc7dc18a2a6646cc4e31779"
     },
     "run": {
-     "utc": "2026-11-03T03:04:23+00:00",
+     "utc": "2026-12-15T16:19:53+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
       "dirty": false
      }
     }
