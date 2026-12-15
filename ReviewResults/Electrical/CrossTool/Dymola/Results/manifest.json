@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T19:05:19+00:00",
+  "utc": "2026-12-15T22:16:59+00:00",
   "rtol_factor": 100.0,
   "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode / impact workspace 'msl-coverage'",
   "cases": 64,
   "cases_this_run": 1,
   "failed_cases": 2,
-  "bytes": 2814088
+  "bytes": 2814291
  },
  "cases": [
   {
@@ -84,17 +84,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.013,
-    "steps": 227,
-    "function_evaluations": 273,
+    "cpu_time": 0.012,
+    "steps": 235,
+    "function_evaluations": 290,
     "jacobian_evaluations": 4,
     "state_events": 0,
     "time_events": 0,
     "result_points": 2501,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 12.571029400045518,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 6.531681900029071,
     "samples": 2501,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -103,15 +103,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 110305,
+   "bytes": 110326,
    "record": {
     "schema": 1,
-    "record_id": "329433c679fb8b6fa9de4f395d42581345b344fae032139c7a0c1e8ab2afa77e",
+    "record_id": "2cc5d0eda31466733236a15c8a1f3af3fb1b20201bfa9f43aee25754491b3938",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "f0f5c81184feae2cf32541c4740036ef7cb58e9dfe5491d8e0a9369ae3fc42a9",
+     "case_entry_sha256": "a1cea38d66d48fdd755f937787a4048374f719fd1074839fe54f6ae15bf170e7",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Analog.AmplifierWithOpAmpDetailed_SmallSignal",
@@ -123,13 +123,13 @@
      ]
     },
     "result": {
-     "bytes": 110305,
+     "bytes": 110326,
      "file": "AmplifierWithOpAmpDetailed_SmallSignal.npz",
      "format": "npz",
-     "sha256": "210773df6576b5035d8549c38e2fb1b512600e0dde7c5e41ec8989f2533814c9"
+     "sha256": "ff2e1104c84ac51ec743edaed38d4b28061ef346ac648b9d75618b817007e504"
     },
     "run": {
-     "utc": "2026-12-15T15:45:20+00:00",
+     "utc": "2026-12-15T21:58:36+00:00",
      "modcheck": {
       "api": 1
      }
@@ -155,7 +155,7 @@
     "variableInductor.i"
    ],
    "metrics": {
-    "cpu_time": 0.007,
+    "cpu_time": 0.01,
     "steps": 265,
     "function_evaluations": 313,
     "jacobian_evaluations": 5,
@@ -165,7 +165,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 1e-06,
-    "wall_time": 9.794788600003812,
+    "wall_time": 6.605887499987148,
     "samples": 502,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -177,12 +177,12 @@
    "bytes": 38564,
    "record": {
     "schema": 1,
-    "record_id": "a420e1f39368e154b6ee3879164d1999265d8635744312785f3614e354f6ce7b",
+    "record_id": "9e1d1d816e7565636662c6db050b1d684f723be3ebf8713fe8583cdf50c0d095",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "cb287de4d964ad216263aa42166b31256bd9618c78b28fd3990d8326b16cdfa2",
+     "case_entry_sha256": "0818eacb48cd6d57544061546f25fdb61a98e30978cd7ecafaf5cf1ae18f71a0",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.0
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Analog.AnalogBasicComponents",
@@ -200,7 +200,7 @@
      "sha256": "113de40779a76398c974d5cba4cb7ff6a194df3e6c728663e608cae900270c8e"
     },
     "run": {
-     "utc": "2026-12-15T17:49:55+00:00",
+     "utc": "2026-12-15T21:58:14+00:00",
      "modcheck": {
       "api": 1
      }
@@ -363,17 +363,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.273,
-    "steps": 6148,
-    "function_evaluations": 7387,
-    "jacobian_evaluations": 150,
+    "cpu_time": 0.118,
+    "steps": 3847,
+    "function_evaluations": 4880,
+    "jacobian_evaluations": 107,
     "state_events": 55,
     "time_events": 9,
     "result_points": 624,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 12.951364899985492,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 7.043877199990675,
     "samples": 624,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -382,15 +382,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 32471,
+   "bytes": 32438,
    "record": {
     "schema": 1,
-    "record_id": "b2cc157644da5823fed12d3c25671fb9455e234fff212a40db75601f3b62ef1a",
+    "record_id": "8522057db2c436eb2c70760a4dd492288bc324b0a69da8e17be16f548b69859b",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "1ab9c96837c42e35c5351a939c1d3030e8abd1d5feafd2ac73ea860a08d072d0",
+     "case_entry_sha256": "a246a1997b909b8a4044574bd5017d1a528fc23a91c20311b4d9ab7eae08a2fe",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Analog.AnalogSemiconductorsAndLines",
@@ -402,13 +402,13 @@
      ]
     },
     "result": {
-     "bytes": 32471,
+     "bytes": 32438,
      "file": "AnalogSemiconductorsAndLines.npz",
      "format": "npz",
-     "sha256": "e625be6ce975f75e039f8b544090855b60d6e8beda616e85fe6b13067fc76983"
+     "sha256": "cf2e83b2e9d9cef2303afe0ac70f5ae34b24eff36a2c8e2088af4e75bc37ed8e"
     },
     "run": {
-     "utc": "2026-12-15T15:41:58+00:00",
+     "utc": "2026-12-15T21:58:21+00:00",
      "modcheck": {
       "api": 1
      }
@@ -448,7 +448,7 @@
     "variableLoad.v"
    ],
    "metrics": {
-    "cpu_time": 0.016,
+    "cpu_time": 0.006,
     "steps": 153,
     "function_evaluations": 254,
     "jacobian_evaluations": 15,
@@ -457,8 +457,8 @@
     "result_points": 519,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 23.41149560001213,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 7.493050299992319,
     "samples": 519,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -467,15 +467,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 65122,
+   "bytes": 65207,
    "record": {
     "schema": 1,
-    "record_id": "aa8415c7a8553c776db68b3faa2aa2034f2fb8a7bf6e6f676c01e5b9efbf5cfd",
+    "record_id": "2a01f94a3171932adf70bca6a47e7a496760c92f234541fd65d8e5e21dde1191",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "7a4c6e94b14bffd7cd7ef753dec448c36a02e617516bfd69f36dcf878f8acbee",
+     "case_entry_sha256": "2538b7816c24cd3957031608f3ce5e1ff2f14af91496713d06045e3eb51fc298",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Analog.AnalogSources",
@@ -487,13 +487,13 @@
      ]
     },
     "result": {
-     "bytes": 65122,
+     "bytes": 65207,
      "file": "AnalogSources.npz",
      "format": "npz",
-     "sha256": "1a615e7941ce3384974478a46b612fa96a81a3aaf62be33afb166c6a27e4fdba"
+     "sha256": "22e3bf07467e009eeb78aaf897b095771454cb2221cc02681e714ce85cb72d23"
     },
     "run": {
-     "utc": "2026-12-15T15:18:06+00:00",
+     "utc": "2026-12-15T21:58:03+00:00",
      "modcheck": {
       "api": 1
      }
@@ -578,18 +578,18 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.087,
-    "steps": 189,
-    "function_evaluations": 269,
-    "jacobian_evaluations": 16,
-    "state_events": 14,
+    "cpu_time": 0.097,
+    "steps": 183,
+    "function_evaluations": 255,
+    "jacobian_evaluations": 13,
+    "state_events": 11,
     "time_events": 0,
-    "result_points": 5029,
+    "result_points": 5023,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 7.779610599973239,
-    "samples": 5029,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 8.162497299956158,
+    "samples": 5023,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
     "spread_applied": true
@@ -597,15 +597,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 148872,
+   "bytes": 148720,
    "record": {
     "schema": 1,
-    "record_id": "2ad19a618e9d14f321bb65619c30b9d9a89bea244838ce986d672d362db947c1",
+    "record_id": "ae124a369b53b10222d949d5017b641adebb84ff21e1cc17fdaafd80d91b8f6d",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "a573a0f2debc1a5159b1fd3d8c93c041f720f926b916c2f315a31f991e457006",
+     "case_entry_sha256": "f301cd6d206e001a7d0ae9e120cf801c6e1b7f24a011f0a7c772606778f3e799",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Batteries.CCCV_StackRC_Isc1500",
@@ -617,13 +617,13 @@
      ]
     },
     "result": {
-     "bytes": 148872,
+     "bytes": 148720,
      "file": "CCCV_StackRC_Isc1500.npz",
      "format": "npz",
-     "sha256": "bb753cb16f90d5fa7f19e76c15d638a255c0f0ebef8055eebf7fbb7923f68168"
+     "sha256": "fe1c1bb856f7be04ddc1ec766533b97e4f5e3af03956dcfe7d5db42b2eef561f"
     },
     "run": {
-     "utc": "2026-12-15T17:51:00+00:00",
+     "utc": "2026-12-15T21:58:44+00:00",
      "modcheck": {
       "api": 1
      }
@@ -640,7 +640,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.085,
+    "cpu_time": 0.089,
     "steps": 185,
     "function_evaluations": 281,
     "jacobian_evaluations": 14,
@@ -649,8 +649,8 @@
     "result_points": 5023,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 7.068148000049405,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 10.483207300014328,
     "samples": 5023,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -659,15 +659,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 105190,
+   "bytes": 105214,
    "record": {
     "schema": 1,
-    "record_id": "d129a125c7dcf29d482c4a8e1fdc57d83f760bd87b098c3c05ba244eea9f948b",
+    "record_id": "7344aa35845c4b624e2b438982d276f8cbb857961afe63c5f23e7003759839e6",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "ba0adb986ccf25d336b85956805a87e58fb19f074dcd83bdb3ca1ea09e595052",
+     "case_entry_sha256": "866712c63c4e0f976c7defb1c2738a671ede3b8f19c3a219c0ad8327aecd58da",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Batteries.CCCV_Stack_Isc1500",
@@ -679,13 +679,13 @@
      ]
     },
     "result": {
-     "bytes": 105190,
+     "bytes": 105214,
      "file": "CCCV_Stack_Isc1500.npz",
      "format": "npz",
-     "sha256": "82740ccba4a0efff2cf88d6cd700e3b024837fa621af17d58ef485fb7f253701"
+     "sha256": "5ee1c89197c3f0e73e63129476e3bccb7e8539d408f03489dfc1c8ffb5c8d391"
     },
     "run": {
-     "utc": "2026-12-15T17:51:08+00:00",
+     "utc": "2026-12-15T21:58:56+00:00",
      "modcheck": {
       "api": 1
      }
@@ -829,7 +829,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.059,
+    "cpu_time": 0.036,
     "steps": 3648,
     "function_evaluations": 6366,
     "jacobian_evaluations": 350,
@@ -838,8 +838,8 @@
     "result_points": 10452,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 13.0080543999793,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 6.73381010000594,
     "samples": 10452,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -848,15 +848,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 189597,
+   "bytes": 189607,
    "record": {
     "schema": 1,
-    "record_id": "0fc86efb337d3e04ef019b89a0980fa321769faf10d8b2d4796a2cef63379579",
+    "record_id": "baa9f0756e5224207a9261c326107d19b8f614e8384119fa10ce83f730cf6837",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "f9a5ca6c089a49e0e74357e020c40e092cc571a79cd91f66a67137d91e0fc84c",
+     "case_entry_sha256": "51c7951bf03cd95735fab95c6bd279410642598186069763f4d6f4fd7d8c62d1",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.PowerConverters.ChopperStepUp_R_2kHz",
@@ -868,13 +868,13 @@
      ]
     },
     "result": {
-     "bytes": 189597,
+     "bytes": 189607,
      "file": "ChopperStepUp_R_2kHz.npz",
      "format": "npz",
-     "sha256": "4061b6736c96196c04ff25ff16485982634b7c7eafb9772a6f53f4a5494f9c92"
+     "sha256": "0999d61e3660ef4315413c12aae87479bf1bd94c2fce5b37213d8b0a0414ea30"
     },
     "run": {
-     "utc": "2026-12-15T15:31:43+00:00",
+     "utc": "2026-12-15T21:59:21+00:00",
      "modcheck": {
       "api": 1
      }
@@ -2721,17 +2721,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.223,
-    "steps": 6521,
-    "function_evaluations": 8360,
-    "jacobian_evaluations": 168,
+    "cpu_time": 0.084,
+    "steps": 8743,
+    "function_evaluations": 10928,
+    "jacobian_evaluations": 222,
     "state_events": 100,
     "time_events": 50,
     "result_points": 2227,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-06,
-    "wall_time": 13.914007399987895,
+    "rtol": 1e-07,
+    "wall_time": 6.7482564999954775,
     "samples": 2227,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -2740,15 +2740,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 8052,
+   "bytes": 8065,
    "record": {
     "schema": 1,
-    "record_id": "336a21d11b9394f765ac366834acbec0bc60319356f72c4dd3ad1867f5eca925",
+    "record_id": "531597c1be241d3a262aea61b1a65f66bee5a7229ee8bb57e76c3483d0100597",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "050fb05872d378bf600c7eb462ff1a28b19380732a4e0825eda3eaa2a8baa974",
+     "case_entry_sha256": "bd2f19bd64bbb362727680de083a4ed3d3340e01bda694e8176d8975361b15ed",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 1.0
+     "rtol_factor": 99.99999999999999
     },
     "model": {
      "class": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Rectifier_230V",
@@ -2760,13 +2760,13 @@
      ]
     },
     "result": {
-     "bytes": 8052,
+     "bytes": 8065,
      "file": "Rectifier_230V.npz",
      "format": "npz",
-     "sha256": "9519c26cbce26c0301f7df4c1f8a607e4656653af13a5f75cb888ce57134abc4"
+     "sha256": "79e160812baf13732e56f151e49aae18494c6148d8249b305ace5596676487c8"
     },
     "run": {
-     "utc": "2026-12-15T15:32:24+00:00",
+     "utc": "2026-12-15T22:16:56+00:00",
      "modcheck": {
       "api": 1
      }
@@ -2850,7 +2850,7 @@
     "toSpacePhasor.y[2]"
    ],
    "metrics": {
-    "cpu_time": 0.021,
+    "cpu_time": 0.015,
     "steps": 86,
     "function_evaluations": 141,
     "jacobian_evaluations": 17,
@@ -2859,8 +2859,8 @@
     "result_points": 3231,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 9.393333800020628,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 10.021666400018148,
     "samples": 3231,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -2869,15 +2869,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 55060,
+   "bytes": 54966,
    "record": {
     "schema": 1,
-    "record_id": "a46d32b188eb28b6b59054c63cf5834c58c6db79a820c5d78e79783f42fb3eda",
+    "record_id": "206569530baf4e008b056d5e05d5e5f176bb29f13da81fd97d4a609f8c783ffb",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "9a093171282908eed5b4f0682f4d1c8ba651e6369ece69f664bfc5aac59ff664",
+     "case_entry_sha256": "8001b96f1ceaef0ec77284e5c732929df0b789b2057f1bc6888b9bbf322f6212",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Machines.SMPM_NoLoad_FastRamp",
@@ -2889,13 +2889,13 @@
      ]
     },
     "result": {
-     "bytes": 55060,
+     "bytes": 54966,
      "file": "SMPM_NoLoad_FastRamp.npz",
      "format": "npz",
-     "sha256": "6b6d5e7a18f665d432c586ad4d3a81987a4f3da7d251eda7bb58fd91ae97c29c"
+     "sha256": "a790f104d165444c0470cbaa904293748c08186f50d1752fc561a0d34bd67f85"
     },
     "run": {
-     "utc": "2026-12-15T15:55:39+00:00",
+     "utc": "2026-12-15T21:59:14+00:00",
      "modcheck": {
       "api": 1
      }
@@ -3246,17 +3246,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.027,
-    "steps": 1313,
-    "function_evaluations": 2125,
-    "jacobian_evaluations": 77,
+    "cpu_time": 0.032,
+    "steps": 1428,
+    "function_evaluations": 2450,
+    "jacobian_evaluations": 99,
     "state_events": 0,
     "time_events": 8,
     "result_points": 509,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 9.857216299977154,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 7.683862100006081,
     "samples": 509,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -3265,15 +3265,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 12651,
+   "bytes": 12860,
    "record": {
     "schema": 1,
-    "record_id": "68e054356272aba465cf4078bd1fb18f74b4a3126802828e9a1544a4f9307c69",
+    "record_id": "67ff4fd6dc8276ff43daf211d3899baa0651a143d9535d180564f6e9d89f3396",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "db56f283b617f8fd018ceb255d575fea1affd2c688597c77b4d010f0736ddc35",
+     "case_entry_sha256": "d7ef67e4b63a381a6edb0f5c319db2fa22607c8d84df8dbba186e164e79080bb",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Spice3.Spice3Modelcards",
@@ -3285,13 +3285,13 @@
      ]
     },
     "result": {
-     "bytes": 12651,
+     "bytes": 12860,
      "file": "Spice3Modelcards.npz",
      "format": "npz",
-     "sha256": "9217ff70205d0745877d08e19640361ee50c72c0e14344b942def78daa40acd1"
+     "sha256": "cea0d3d503f33ed0a552fbb37eeca05cce0d82476b691fe138e4c0d5aee4ccb3"
     },
     "run": {
-     "utc": "2026-12-15T19:05:16+00:00",
+     "utc": "2026-12-15T21:59:37+00:00",
      "modcheck": {
       "api": 1
      }
@@ -3312,17 +3312,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.101,
-    "steps": 869,
-    "function_evaluations": 1530,
+    "cpu_time": 0.03,
+    "steps": 944,
+    "function_evaluations": 1642,
     "jacobian_evaluations": 80,
     "state_events": 0,
     "time_events": 8,
     "result_points": 509,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 12.589322199986782,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 7.529021700029261,
     "samples": 509,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -3331,15 +3331,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 11775,
+   "bytes": 11889,
    "record": {
     "schema": 1,
-    "record_id": "ae59611e6a23da6a7b0bdb53cf1e7f44ebf6b51d4bfff4668f1474e9e98be88d",
+    "record_id": "7b03a7a35d6edd50cb877f58dbbc89df22cd5fed47aa679ca6cd671c179c8213",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "710d2d9a36230b0a7f6e19afbaa993738dcfed76323edc64cded905bbca01d53",
+     "case_entry_sha256": "b24428eaff8a789849590df71e0d885aeb2ba29830bfb58c08290e682a959656",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Spice3.Spice3Semiconductors",
@@ -3351,13 +3351,13 @@
      ]
     },
     "result": {
-     "bytes": 11775,
+     "bytes": 11889,
      "file": "Spice3Semiconductors.npz",
      "format": "npz",
-     "sha256": "c31c9a9837bb1137cc4b95d9d781dac8dac63cf7ddde0190adcd635e8b24ef3c"
+     "sha256": "88168e205aaa0247ea698ee3b8e8ba4c3835cf256e798fe9755ba0b32d994d98"
     },
     "run": {
-     "utc": "2026-12-15T15:43:52+00:00",
+     "utc": "2026-12-15T21:58:29+00:00",
      "modcheck": {
       "api": 1
      }
@@ -3455,7 +3455,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.007,
+    "cpu_time": 0.013,
     "steps": 188,
     "function_evaluations": 289,
     "jacobian_evaluations": 21,
@@ -3465,7 +3465,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 1e-06,
-    "wall_time": 8.677220900019165,
+    "wall_time": 6.905957899987698,
     "samples": 5039,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.2.0 dev",
@@ -3474,15 +3474,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 51390,
+   "bytes": 51396,
    "record": {
     "schema": 1,
-    "record_id": "0d616bed1ba3fd432c8bb267d4d1d603281f3eaffb5e117c222afe702d2f1c39",
+    "record_id": "7907fe2de6b8edfb972974542f52e4209b906982401a37ed2489d63e68370796",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "c084b34c67c29b75064716591e83f5864085ea354a06c7518cf5e591d7306460",
+     "case_entry_sha256": "445c9dcce3179ff20f35dae4a0ab9cbb80cebe676f36cd23fcd27e931ac3bd7f",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.2.0 dev, Cvode",
-     "rtol_factor": 1.0
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Electrical.Batteries.SuperCapDischargeCharge_400A",
@@ -3494,13 +3494,13 @@
      ]
     },
     "result": {
-     "bytes": 51390,
+     "bytes": 51396,
      "file": "SuperCapDischargeCharge_400A.npz",
      "format": "npz",
-     "sha256": "1af430dce824a6d3eba223f02aca1bd13c4767d576b598555a24d68e66ffb044"
+     "sha256": "dea7894feedf159278893370d96d84b0a8e728017ceed568ce7bebef62e765f9"
     },
     "run": {
-     "utc": "2026-12-15T15:53:32+00:00",
+     "utc": "2026-12-15T21:59:04+00:00",
      "modcheck": {
       "api": 1
      }

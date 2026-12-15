@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:52:40+00:00",
+  "utc": "2026-12-15T21:56:05+00:00",
   "rtol_factor": 100.0,
   "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 19,
-  "cases_this_run": 7,
+  "cases_this_run": 5,
   "failed_cases": 0,
-  "bytes": 717570
+  "bytes": 717551
  },
  "cases": [
   {
@@ -97,11 +97,11 @@
     "jacobian_evaluations": 17,
     "error_test_failures": 1,
     "convergence_failures": 0,
-    "cpu_time": 0.01113,
-    "simulation_time": 0.003642,
+    "cpu_time": 0.0062237,
+    "simulation_time": 0.0021917,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.09852639999007806,
+    "wall_time": 0.08896500000264496,
     "samples": 1002,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -121,12 +121,12 @@
    "bytes": 49095,
    "record": {
     "schema": 1,
-    "record_id": "e1664f3241554deb7a7fe40ee661ca5ac6ab3837c80a35d8b3072ab7bbc40d77",
+    "record_id": "7638eb7c80630bd2472c0325cd1f72eb850772bb6c13ee8f5dc46e772d72ad6b",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "5d3dbbb354a7aed096929c6a1301cda67aa1ff6892efbd24ddfa9b2bea9188f2",
+     "case_entry_sha256": "f914f16fa9697a84b5f9c1bbdcb85f628877351b0a12187144047b2657d61c05",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 1.0
+     "rtol_factor": 99.99999999999999
     },
     "model": {
      "class": "ModelicaTest.Translational.GenerationOfFMUs_3Hz",
@@ -144,7 +144,7 @@
      "sha256": "8228d384bdd8124909dbb53fa1940ce5246b750c39aac4a281366086c62826c8"
     },
     "run": {
-     "utc": "2026-12-15T17:52:36+00:00",
+     "utc": "2026-12-15T21:55:52+00:00",
      "modcheck": {
       "api": 1
      }
@@ -168,16 +168,16 @@
     "jacobian_evaluations": 17,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0076895,
-    "simulation_time": 0.0028987,
+    "cpu_time": 0.0053343,
+    "simulation_time": 0.0015709,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.09288900002138689,
+    "wall_time": 0.06918049999512732,
     "samples": 1002,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 9.999999999999999e-06
    },
    "units": {
     "capacitor3a.T": "K",
@@ -193,12 +193,12 @@
    "bytes": 24555,
    "record": {
     "schema": 1,
-    "record_id": "05640dbc32a80e2c810f91aa8c8e93b97b9bc41d7c52a0cb37e20c95e820f8ea",
+    "record_id": "e55487933bf9a02be281d3562b01bb0cc95bd3e09928eb5a344b9134737b725e",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "9ef069967b2c2fb279176488390ff4367773a52eb219d343e95d3ad271e67f90",
+     "case_entry_sha256": "9fcfc9f1470f99e5ba2249ae323594095964ec8a7bd95ecf9f9b5babb05624ac",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Thermal.HeatTransferGenerationOfFMUs_3Hz",
@@ -216,7 +216,7 @@
      "sha256": "de0ea8babe35eb842eeb1362202f74b378a2d766c2ac6a60e38049c5f1b77760"
     },
     "run": {
-     "utc": "2026-12-15T15:24:21+00:00",
+     "utc": "2026-12-15T21:56:00+00:00",
      "modcheck": {
       "api": 1
      }
@@ -236,21 +236,21 @@
    "metrics": {
     "state_events": 0,
     "time_events": 10,
-    "steps": 722,
+    "steps": 720,
     "function_evaluations": 805,
-    "jacobian_evaluations": 19,
-    "error_test_failures": 1,
+    "jacobian_evaluations": 20,
+    "error_test_failures": 2,
     "convergence_failures": 0,
-    "cpu_time": 0.0085904,
-    "simulation_time": 0.0030681,
+    "cpu_time": 0.0072109,
+    "simulation_time": 0.0020186,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.11562110000522807,
+    "wall_time": 0.09486229997128248,
     "samples": 513,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 9.999999999999999e-06
    },
    "units": {
     "coil.Phi": "Wb",
@@ -259,15 +259,15 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 15205,
+   "bytes": 15198,
    "record": {
     "schema": 1,
-    "record_id": "8886d3c60732df35427e41578b2d682c98982d56ffb9c4bea36008d91beea6ed",
+    "record_id": "bfc3d498d6398e2f497109ecf5e29744d38c313bf2e8874a5952b572d3d0a118",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "ee77cd4af71182ebb09d5dec26234fa829aa88bcc7f3c5afd029b8ea9b3fa27f",
+     "case_entry_sha256": "99faadbddaa521df93c692fc437537202b905ddf1a53fd70c595d3ca0af1c94e",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.LinearInductor_R10",
@@ -279,13 +279,13 @@
      ]
     },
     "result": {
-     "bytes": 15205,
+     "bytes": 15198,
      "file": "LinearInductor_R10.npz",
      "format": "npz",
-     "sha256": "6fe837278c23aa64b9411f909bd4b6712e91148eec2c7dee98bba279bfaf4135"
+     "sha256": "f1a30b6b5f5d972f0a1c96f4e7ede5d153be160495ac8a790ce9b1cd82808562"
     },
     "run": {
-     "utc": "2026-12-15T15:25:21+00:00",
+     "utc": "2026-12-15T21:56:05+00:00",
      "modcheck": {
       "api": 1
      }
@@ -673,11 +673,11 @@
     "jacobian_evaluations": 54,
     "error_test_failures": 19,
     "convergence_failures": 0,
-    "cpu_time": 0.0743358,
-    "simulation_time": 0.057703,
+    "cpu_time": 0.0802721,
+    "simulation_time": 0.062192,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.1729728999780491,
+    "wall_time": 0.2020287000341341,
     "samples": 2002,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -699,12 +699,12 @@
    "bytes": 81894,
    "record": {
     "schema": 1,
-    "record_id": "62a6d26da1fc2217c1000b24c4fbe043b3a01ed19f93d19a8c12f723c380eaae",
+    "record_id": "63d401b1bfe74d22bc0b1acda4dedeeca9f0c45d38d5d1aa5b6f4969af964299",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "331cca9d0eda784e8a03f877d1ca62b313c0ac2c2775403a4664b500019dbee0",
+     "case_entry_sha256": "dbe8f438184c9b46e375a3d06a6260b5668068df75b95bfa9abf151045dc90a1",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.0
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.MultiBody.RollingWheel_FastSpin",
@@ -722,7 +722,7 @@
      "sha256": "0627abc8324c8b6e7b343515816492517bb8cb709f2482ede10b85f21bb7b0f4"
     },
     "run": {
-     "utc": "2026-12-15T17:52:29+00:00",
+     "utc": "2026-12-15T21:55:44+00:00",
      "modcheck": {
       "api": 1
      }
@@ -1098,16 +1098,16 @@
     "jacobian_evaluations": 36,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0168175,
-    "simulation_time": 0.0034728,
+    "cpu_time": 0.0096897,
+    "simulation_time": 0.0025871,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.2202207000227645,
+    "wall_time": 0.11278120003407821,
     "samples": 2008,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 9.999999999999999e-06
    },
    "units": {
     "cylinder1.flowPort.H_flow": "W",
@@ -1118,15 +1118,15 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 71062,
+   "bytes": 71050,
    "record": {
     "schema": 1,
-    "record_id": "596994762ea2e9ab4d12fa1bef9d9826997300ca65502900d9bb7005c7bcbbde",
+    "record_id": "4838d3ff7155a48c8a3ad582c7d33ebf06cbc98ed2d6dad12c72a3ae7a6e7754",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "edf5e5c72d70d72b2cff382ba4e7bdb55ad0bd7022150f392f7065f7ef577f7d",
+     "case_entry_sha256": "03b386578746a2bcc738f5e757422a74c3930f5a19190d3b391be07bc870147b",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Thermal.TestCylinder_Mass2",
@@ -1138,13 +1138,13 @@
      ]
     },
     "result": {
-     "bytes": 71062,
+     "bytes": 71050,
      "file": "TestCylinder_Mass2.npz",
      "format": "npz",
-     "sha256": "306ce3f81a7fd2c04b2f19ed7d4320a0dd8972c1ddc659d96820b88baf2ff1fe"
+     "sha256": "c14442db8231f4c51ee57b0af32dcd99b4c3967426812eefd16ecaff6ff2f1a6"
     },
     "run": {
-     "utc": "2026-12-15T15:24:16+00:00",
+     "utc": "2026-12-15T21:55:56+00:00",
      "modcheck": {
       "api": 1
      }

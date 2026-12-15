@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:56:51+00:00",
+  "utc": "2026-12-15T22:00:38+00:00",
   "rtol_factor": 100.0,
   "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 8,
-  "cases_this_run": 2,
+  "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 256850
+  "bytes": 256683
  },
  "cases": [
   {
@@ -162,17 +162,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.005,
-    "steps": 186,
-    "function_evaluations": 286,
+    "cpu_time": 0.004,
+    "steps": 185,
+    "function_evaluations": 284,
     "jacobian_evaluations": 10,
     "state_events": 8,
     "time_events": 1,
     "result_points": 1017,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 8.517689699947368,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 6.447746699966956,
     "samples": 1017,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -181,15 +181,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 28012,
+   "bytes": 27845,
    "record": {
     "schema": 1,
-    "record_id": "9a627c92dd594087673bd4db5c99c5b2a84768d6c1329d8f03f3e6972656865b",
+    "record_id": "b7d8715175bda530e72e6c50b5999d5a4fed7e42b011b3db493d66d603338099",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "b3e4e16eb42e9c1655b33ff84022f9332584e03b64dfa76b8ca48b1f21b61bfa",
+     "case_entry_sha256": "5adb5acf93c62ebc38609952e3bcbbb5fff80ca0e5f1d2610ee0eb2c5973f2d7",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Translational.FrictionStopsAndInitialization",
@@ -201,13 +201,13 @@
      ]
     },
     "result": {
-     "bytes": 28012,
+     "bytes": 27845,
      "file": "FrictionStopsAndInitialization.npz",
      "format": "npz",
-     "sha256": "f6fac667b2869ef4fe262a784a6ad3f952683f60c3f1bce0564dbd52d0989478"
+     "sha256": "226fff5e8b385d87054228d4dd5247f60d1c1b5233de15bba41d82d25466e85d"
     },
     "run": {
-     "utc": "2026-12-15T15:47:17+00:00",
+     "utc": "2026-12-15T22:00:35+00:00",
      "modcheck": {
       "api": 1
      }

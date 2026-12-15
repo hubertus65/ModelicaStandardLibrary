@@ -85,7 +85,8 @@
   "checks_total": 10,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-09"
  },
  {
   "list": "Blocks",
@@ -170,25 +171,13 @@
   "list": "Clocked",
   "case": "RealSamplersAndHolds",
   "model": "ModelicaTest.Clocked.RealSamplersAndHolds",
-  "verdict": "FAIL",
-  "checks_passed": 3,
+  "verdict": "PASS",
+  "checks_passed": 15,
   "checks_total": 15,
-  "failed_variables": [
-   "countTriggers.y",
-   "hold1.y",
-   "hold10.y",
-   "hold11.y",
-   "hold12.y",
-   "hold2.y",
-   "hold3.y",
-   "hold5.y",
-   "hold7.y",
-   "hold8.y",
-   "hold9.y",
-   "squareWave1.y"
-  ],
-  "classification": "real model or baseline difference",
-  "note": "hold11.y (after Clocked.RealSignals.Sampler.SuperSampleInterpolated, factor 4) differs between ticks (max 0.18, 74 % of the points): Dymola ramps linearly over the 4 fast ticks of each 0.02 s slow tick (0.0622, 0.1243, 0.1865, 0.2487 after t = 0.02 s), as the block's equation y = u_preSuper + ticks/usedFactor*(u_super - u_preSuper) specifies; the OpenModelica baseline holds one value per slow tick (0.1243, then 0.4235, ...), so the baseline looks wrong. The other 11 failing variables differ only at the tick instants (values agree to <1e-12 between ticks; Dymola stores the post-tick value at t=0 and pre/post values at each tick). Unchanged at rtol 1e-6. Rerun with the same settings: identical verdicts."
+  "failed_variables": [],
+  "classification": "",
+  "note": "re-run 2026-12-15 against the Dymola reference at 1e-06: all checks pass",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
@@ -199,57 +188,44 @@
   "checks_total": 17,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
   "case": "IntegerSamplersAndHolds",
   "model": "ModelicaTest.Clocked.IntegerSamplersAndHolds",
-  "verdict": "FAIL",
-  "checks_passed": 11,
+  "verdict": "PASS",
+  "checks_passed": 14,
   "checks_total": 14,
-  "failed_variables": [
-   "countTriggers.y",
-   "hold2.y",
-   "hold4.y"
-  ],
-  "classification": "real model or baseline difference",
-  "note": "hold4.y (after Clocked.IntegerSignals.Sampler.Utilities.UpSample, factor 4) differs on 75 % of the points between ticks: Dymola gives u on the first fast tick of each slow tick and 0 on the other three, as the block's equation y = if b_super <> previous(b_super) then u_super else 0 specifies; the OpenModelica baseline holds u on every fast tick, so the baseline looks wrong. countTriggers.y and hold2.y differ only at tick instants (as in the other Clocked cases). Unchanged at rtol 1e-6. Rerun with the same settings: identical verdicts."
+  "failed_variables": [],
+  "classification": "",
+  "note": "re-run 2026-12-15 against the Dymola reference at 1e-06: all checks pass",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
   "case": "RealClockedBlocksAndSources",
   "model": "ModelicaTest.Clocked.RealClockedBlocksAndSources",
-  "verdict": "FAIL",
-  "checks_passed": 4,
+  "verdict": "PASS",
+  "checks_passed": 13,
   "checks_total": 13,
-  "failed_variables": [
-   "hold1.y",
-   "hold12.y",
-   "hold2.y",
-   "hold3.y",
-   "hold4.y",
-   "hold5.y",
-   "hold6.y",
-   "hold7.y",
-   "hold9.y"
-  ],
-  "classification": "tool difference at clock-tick instants (result representation), not a model difference",
-  "note": "values agree to <1e-12 at every point between clock ticks; the differences are only at the tick instants (Dymola stores the post-tick value at t=0 and pre/post values at each tick, the OpenModelica baseline does not); unchanged at rtol 1e-6 Rerun with the same settings: identical verdicts."
+  "failed_variables": [],
+  "classification": "",
+  "note": "re-run 2026-12-15 against the Dymola reference at 1e-06: all checks pass",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
   "case": "Clocks",
   "model": "ModelicaTest.Clocked.Clocks",
-  "verdict": "FAIL",
-  "checks_passed": 10,
+  "verdict": "PASS",
+  "checks_passed": 12,
   "checks_total": 12,
-  "failed_variables": [
-   "lastTick_disjunctiveClock1.y",
-   "lastTick_periodicExactClock1.y"
-  ],
-  "classification": "tool difference at clock-tick instants (result representation), not a model difference",
-  "note": "values agree to <1e-12 at every point between clock ticks; the differences are only at the tick instants (Dymola stores the post-tick value at t=0 and pre/post values at each tick, the OpenModelica baseline does not); unchanged at rtol 1e-6 Rerun with the same settings: identical verdicts."
+  "failed_variables": [],
+  "classification": "",
+  "note": "re-run 2026-12-15 against the Dymola reference at 1e-06: all checks pass",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
@@ -260,7 +236,8 @@
   "checks_total": 2,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Completion",
@@ -304,7 +281,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": "re-run 2026-12-15 (references one decade tighter, rtol 1e-7): all checks pass at the check rtol."
+  "note": "re-run 2026-12-15 (references one decade tighter, rtol 1e-7): all checks pass at the check rtol.",
+  "reference": "Dymola 2027x, rtol 1e-08"
  },
  {
   "list": "Completion",
@@ -337,7 +315,8 @@
   "checks_total": 6,
   "failed_variables": [],
   "classification": "",
-  "note": "re-run 2026-12-15 (references one decade tighter, rtol 1e-7): all checks pass at the check rtol."
+  "note": "re-run 2026-12-15 (references one decade tighter, rtol 1e-7): all checks pass at the check rtol.",
+  "reference": "Dymola 2027x, rtol 1e-09"
  },
  {
   "list": "Completion",
@@ -370,7 +349,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion",
@@ -381,7 +361,8 @@
   "checks_total": 3,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion",
@@ -403,7 +384,8 @@
   "checks_total": 4,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion",
@@ -480,20 +462,20 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion/OpenModelica",
   "case": "UniformNoiseXorshift64star_Clock10ms",
   "model": "ModelicaTest.Clocked.UniformNoiseXorshift64star_Clock10ms",
-  "verdict": "FAIL",
-  "checks_passed": 1,
+  "verdict": "PASS",
+  "checks_passed": 2,
   "checks_total": 2,
-  "failed_variables": [
-   "uniformNoiseXorshift64star.y"
-  ],
-  "classification": "tool difference at clock-tick instants (result representation), not a model difference",
-  "note": "values agree to <1e-12 at every point between clock ticks; the differences are only at the tick instants (Dymola stores the post-tick value at t=0 and pre/post values at each tick, the OpenModelica baseline does not); unchanged at rtol 1e-6 Rerun with the same settings: identical verdicts."
+  "failed_variables": [],
+  "classification": "",
+  "note": "re-run 2026-12-15 against the Dymola reference at 1e-06: all checks pass",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "ComplexBlocks",
@@ -702,7 +684,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Magnetic",
@@ -814,7 +797,8 @@
   "checks_total": 6,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Mechanics",

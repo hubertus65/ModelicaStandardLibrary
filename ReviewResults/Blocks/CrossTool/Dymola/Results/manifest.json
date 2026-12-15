@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T15:29:47+00:00",
+  "utc": "2026-12-15T22:16:25+00:00",
   "rtol_factor": 100.0,
   "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 14,
-  "cases_this_run": 14,
+  "cases_this_run": 1,
   "failed_cases": 1,
-  "bytes": 214248
+  "bytes": 209003
  },
  "cases": [
   {
@@ -630,18 +630,18 @@
     "variance1.y"
    ],
    "metrics": {
-    "cpu_time": 0.016,
-    "steps": 634,
-    "function_evaluations": 870,
-    "jacobian_evaluations": 27,
-    "state_events": 215,
+    "cpu_time": 0.012,
+    "steps": 1181,
+    "function_evaluations": 1579,
+    "jacobian_evaluations": 38,
+    "state_events": 45,
     "time_events": 200,
-    "result_points": 1631,
+    "result_points": 1291,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 12.162009899970144,
-    "samples": 1631,
+    "rtol": 1e-07,
+    "wall_time": 7.1780994000146165,
+    "samples": 1291,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
     "spread_applied": true
@@ -649,15 +649,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 35074,
+   "bytes": 29829,
    "record": {
     "schema": 1,
-    "record_id": "fa20ea2d59557f17759c629bef1f1ea0fdfe48bef2b295b944dc36a6cf14e560",
+    "record_id": "aa0dac8a59a1f13a855201aa48b926d8bc12433e890b881b04f013b65ee7bbca",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "83ad084ea675a58a06aaa973e5d0e71755232d20467b3d28e70d99de9576a39f",
+     "case_entry_sha256": "dfae3c160f2de61dbe137c8e32ee17e4d1dd52a2d7386f149237c7501c46cf9e",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 99.99999999999999
     },
     "model": {
      "class": "ModelicaTest.Blocks.Statistics",
@@ -669,13 +669,13 @@
      ]
     },
     "result": {
-     "bytes": 35074,
+     "bytes": 29829,
      "file": "Statistics.npz",
      "format": "npz",
-     "sha256": "c65c4f8c2d0c7d12792a51b47f1a2ca3f373ce46c802d365484a166485b9d641"
+     "sha256": "fc993da740b23d21f7ebe427a3035fec870319b4505fcd12b5819736d45b5717"
     },
     "run": {
-     "utc": "2026-12-15T15:27:25+00:00",
+     "utc": "2026-12-15T22:16:22+00:00",
      "modcheck": {
       "api": 1
      }

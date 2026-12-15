@@ -59,7 +59,8 @@ cases:
     start_time: 0.0
     final_time: 4.0
     ncp: 2000
-    rtol: 1.0e-7
+    # reference stored with Dymola 2027x at 1.0e-8 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-8
     # the fast-spinning wheel rolls on a curved path whose position integrates the error of the angles; at 100x rtol (1e-4) wheel1.y drifts by 0.16 m, so the check run is capped at 1e-5
     max_rtol: 1.0e-6
     modifiers: {}
@@ -105,7 +106,8 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 1000
-    rtol: 1.0e-7
+    # reference stored with Dymola 2027x at 1.0e-9 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-9
     # variant 3 couples mass3a and mass3b by an undamped spring (c = 1e4) through position-only adaptors; mass3b.v deviates 1.4e-3 at rtol 1e-4 and 1e-5 alike, while rtol 1e-6, 1e-8 and 1e-10 agree to 2e-5, so the check run is capped at the store tolerance
     max_rtol: 1.0e-7
     modifiers: {}
@@ -150,7 +152,8 @@ cases:
     start_time: 0.0
     final_time: 2.0
     ncp: 2000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # the doubled mass on the spring-damper (c = 100) oscillates after the force pulse on piston 1; at 100x rtol (1e-4) cylinder1.H deviates by 4.6e-2 and springDamper.v_rel by 9.5e-4, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -167,7 +170,8 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 1000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # in variant 3 (heat-flow-to-temperature adaptors without derivatives, like variant 3 of the Translational GenerationOfFMUs) capacitor3a.T deviates by 0.10 K at 100x rtol (1e-4), so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -194,7 +198,8 @@ cases:
     start_time: 0.0
     final_time: 0.2
     ncp: 500
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # at 100x rtol (1e-4) the transient coil current of the sine-fed inductor deviates by 3.5e-3 A (coil.i), so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}

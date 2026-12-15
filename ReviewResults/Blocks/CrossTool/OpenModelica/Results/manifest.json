@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:51:53+00:00",
+  "utc": "2026-12-15T22:16:20+00:00",
   "rtol_factor": 100.0,
   "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 14,
   "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 256577
+  "bytes": 254742
  },
  "cases": [
   {
@@ -651,36 +651,36 @@
     "variance1.y"
    ],
    "metrics": {
-    "state_events": 83,
+    "state_events": 41,
     "time_events": 200,
-    "steps": 3075,
-    "function_evaluations": 4651,
-    "jacobian_evaluations": 279,
-    "error_test_failures": 66,
+    "steps": 4697,
+    "function_evaluations": 7036,
+    "jacobian_evaluations": 244,
+    "error_test_failures": 128,
     "convergence_failures": 0,
-    "cpu_time": 0.0205622,
-    "simulation_time": 0.0070988,
+    "cpu_time": 0.0151453,
+    "simulation_time": 0.0056088,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.1312599999946542,
-    "samples": 1351,
+    "wall_time": 0.05740610003704205,
+    "samples": 1281,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 1e-07
    },
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 28720,
+   "bytes": 26885,
    "record": {
     "schema": 1,
-    "record_id": "59e7a426e422546b907252ed0ba70df87e2ff275128d3c2fdc2171d8f6877a11",
+    "record_id": "cfecdf95d37e786faabf28a59a513636325e46e97539b8fd754e61306aee47fd",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "83ad084ea675a58a06aaa973e5d0e71755232d20467b3d28e70d99de9576a39f",
+     "case_entry_sha256": "dfae3c160f2de61dbe137c8e32ee17e4d1dd52a2d7386f149237c7501c46cf9e",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 99.99999999999999
     },
     "model": {
      "class": "ModelicaTest.Blocks.Statistics",
@@ -692,13 +692,13 @@
      ]
     },
     "result": {
-     "bytes": 28720,
+     "bytes": 26885,
      "file": "Statistics.npz",
      "format": "npz",
-     "sha256": "24558d99db4f725ee2062e57894f55ee2a2c7ae9b49b9352b66dd0fb8f7eb3af"
+     "sha256": "e55c54381ac38751f537811e7744216d8be42f8dbbebd17f8720af8db90c87ea"
     },
     "run": {
-     "utc": "2026-12-15T15:18:41+00:00",
+     "utc": "2026-12-15T22:16:15+00:00",
      "modcheck": {
       "api": 1
      }

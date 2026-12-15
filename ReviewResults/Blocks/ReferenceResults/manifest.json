@@ -781,72 +781,56 @@
       "variance1.y"
     ],
     "metrics": {
-      "solver": "CVode",
-      "linear_multistep_method": "BDF",
-      "nonlinear_solver": "Newton",
-      "linear_solver_type": "DENSE",
-      "atol": 1e-06,
-      "rtol": 1e-06,
-      "cpu_time": 0.29414044799341355,
-      "steps": 3355,
-      "rhs_evaluations": 6092,
-      "jacobian_evaluations": 367,
+      "cpu_time": 0.011,
+      "steps": 2070,
+      "function_evaluations": 2561,
+      "jacobian_evaluations": 51,
+      "state_events": 25,
       "time_events": 200,
-      "error_test_failures": 103,
-      "convergence_failures": 0,
-      "state_events": 167,
-      "kind": "dynamic"
+      "result_points": 1251,
+      "kind": "dynamic",
+      "solver": "Cvode",
+      "rtol": 1e-09,
+      "wall_time": 6.046596699976362,
+      "samples": 1251,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "impact workspace 'msl-coverage'",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 33092,
+    "bytes": 29287,
     "record": {
       "schema": 1,
-      "record_id": "af768e547a5349774fe50755969d92574cc9dfd6edb3da66ff7ed068f88f068a",
-      "executable": {
-        "fmi_version": "2.0",
-        "generation_date": "2026-11-02T22:01:24",
-        "generation_tool": "Optimica Compiler Toolkit",
-        "guid": "b2fd69d4102417735f7e0b594605d18d",
-        "impact_fmu_id": "modelicatest_blocks_statistics_20261102_220122_1f66dec",
-        "model_description_sha256": "59b5c090d18eabef48581443f1c07b9c00893fef301c6076aafb762cd75991bb"
-      },
+      "record_id": "70e69778fddc4bd67f80d64b44ef9228665e56af858c1dc54c4ae4a9a4b43a29",
+      "executable": {},
       "experiment": {
-        "case_entry_sha256": "83ad084ea675a58a06aaa973e5d0e71755232d20467b3d28e70d99de9576a39f",
-        "descriptor": "impact workspace 'msl-coverage'",
-        "engine": "impact",
-        "impact_case_id": "case_1",
-        "impact_experiment_id": "modelicatest_blocks_statistics_20261102_220121_47f592a",
-        "released": true,
-        "rtol_factor": 1.0,
-        "workspace": "msl-coverage",
-        "definition_sha256": "0021964cc4aaddde04c8c199c73629b7d3d617623aaff7d2bf2735ef38449248"
+        "case_entry_sha256": "dfae3c160f2de61dbe137c8e32ee17e4d1dd52a2d7386f149237c7501c46cf9e",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+        "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Blocks.Statistics",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 33092,
+        "bytes": 29287,
         "file": "Statistics.npz",
         "format": "npz",
-        "sha256": "711faa8917d9e1d01811673459d19be3cb0b3314a4b0d8f40e785f9c8824f203"
+        "sha256": "db0721ee4b43609b07249d801d7319a4b352083647a68b9765816ca430758f79"
       },
       "run": {
-        "utc": "2026-11-02T22:01:29+00:00",
+        "utc": "2026-12-15T22:16:06+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
-          "dirty": false
+          "api": 1
         }
       }
     }

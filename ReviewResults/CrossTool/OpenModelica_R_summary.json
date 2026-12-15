@@ -85,7 +85,8 @@
   "checks_total": 10,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-09"
  },
  {
   "list": "Blocks",
@@ -157,12 +158,15 @@
   "list": "Clocked",
   "case": "RealSamplersAndHolds",
   "model": "ModelicaTest.Clocked.RealSamplersAndHolds",
-  "verdict": "PASS",
-  "checks_passed": 15,
+  "verdict": "FAIL",
+  "checks_passed": 14,
   "checks_total": 15,
-  "failed_variables": [],
-  "classification": "",
-  "note": ""
+  "failed_variables": [
+   "hold11.y"
+  ],
+  "classification": "real tool difference: OpenModelica deviates from the block equations",
+  "note": "against the Dymola reference (2026-12-15) hold11.y fails (max 0.18): OpenModelica holds one value per slow tick after Clocked.RealSignals.Sampler.SuperSampleInterpolated (factor 4), where the block's equation y = u_preSuper + ticks/usedFactor*(u_super - u_preSuper) ramps over the 4 fast ticks, as Dymola does. With the earlier OpenModelica reference, Dymola failed this signal by the same amount. The tick-instant differences of the other signals no longer fail.",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
@@ -173,18 +177,22 @@
   "checks_total": 17,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
   "case": "IntegerSamplersAndHolds",
   "model": "ModelicaTest.Clocked.IntegerSamplersAndHolds",
-  "verdict": "PASS",
-  "checks_passed": 14,
+  "verdict": "FAIL",
+  "checks_passed": 13,
   "checks_total": 14,
-  "failed_variables": [],
-  "classification": "",
-  "note": ""
+  "failed_variables": [
+   "hold4.y"
+  ],
+  "classification": "real tool difference: OpenModelica deviates from the block equations",
+  "note": "against the Dymola reference (2026-12-15) hold4.y fails (max 6.99): after Clocked.IntegerSignals.Sampler.Utilities.UpSample (factor 4) OpenModelica holds u on every fast tick, where the block's equation y = if b_super <> previous(b_super) then u_super else 0 gives u on the first fast tick and 0 on the other three, as Dymola does. With the earlier OpenModelica reference, Dymola failed this signal by the same amount.",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
@@ -195,7 +203,8 @@
   "checks_total": 13,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
@@ -206,7 +215,8 @@
   "checks_total": 12,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Clocked",
@@ -217,7 +227,8 @@
   "checks_total": 2,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "Completion",
@@ -261,7 +272,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-08"
  },
  {
   "list": "Completion",
@@ -294,7 +306,8 @@
   "checks_total": 6,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-09"
  },
  {
   "list": "Completion",
@@ -327,7 +340,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion",
@@ -338,7 +352,8 @@
   "checks_total": 3,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion",
@@ -360,7 +375,8 @@
   "checks_total": 4,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion",
@@ -437,7 +453,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Completion/OpenModelica",
@@ -448,7 +465,8 @@
   "checks_total": 2,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-06"
  },
  {
   "list": "ComplexBlocks",
@@ -659,7 +677,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Magnetic",
@@ -769,7 +788,8 @@
   "checks_total": 6,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Mechanics",

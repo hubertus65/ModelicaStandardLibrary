@@ -8,7 +8,8 @@
     "checks_total": 26,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -21,7 +22,8 @@
       "variableInductor.i"
     ],
     "classification": "solver sensitivity",
-    "note": "re-run 2026-12-15 against the 1e-7 reference: at the check rtol 1e-6 (max_rtol cap) variableInductor.i fails (funnel err 3.3e-3; max |diff| 3.3e-2 A at t=0.0136 s, 1.7 % of range); emf.i now passes. At the reference rtol 1e-7 (--rtol-factor 1) all 12 checks pass."
+    "note": "re-run 2026-12-15 against its own Dymola reference at 1e-8: at the check rtol 1e-6 variableInductor.i still fails (funnel err 3.3e-3, same as against the Impact 1e-7 reference), so Dymola at 1e-6 is the outlier; Impact and OpenModelica at 1e-6 pass.",
+    "reference": "Dymola 2027x, rtol 1e-08"
   },
   {
     "list": "Electrical",
@@ -43,7 +45,8 @@
     "checks_total": 16,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -67,7 +70,8 @@
     "checks_total": 7,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -102,7 +106,8 @@
     "checks_total": 5,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -280,7 +285,8 @@
       "stack.cell[1,1].cell.capacitor[1].v"
     ],
     "classification": "solver sensitivity",
-    "note": "re-run 2026-12-15: the a[1, 1] name fix works, all 4 signals now matched; 3 pass. stack.cell[1,1].cell.capacitor[1].v (steady_state endpoint check) fails: the RC voltage has decayed to 6.2e-5 V at t=1200 s (0.2 % of its 0.03 V peak), Dymola ends at 5.5e-5 V (rtol 1e-5) / 6.24e-5 V (reference rtol 1e-6), against an endpoint tolerance of 6.2e-8 V; max |diff| over time 5.5e-5 V (1.8e-3 of range) at t=912 s. Still fails at rtol 1e-6 (err 5.7e-7): the relative endpoint check on a near-zero residual is too strict for any tool difference."
+    "note": "re-run 2026-12-15 against its own Dymola reference at 1e-7: stack.cell[1,1].cell.capacitor[1].v still fails the endpoint check (Dymola at the check rtol 1e-5 ends at 5.5e-5 V, the reference at 6.2e-5 V, endpoint tolerance 6.2e-8 V); Impact fails it too (err 2e-7). The relative endpoint check on a near-zero residual is too strict; a tighter reference does not help.",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -291,7 +297,8 @@
     "checks_total": 3,
     "failed_variables": [],
     "classification": "",
-    "note": "re-run 2026-12-15: the a[1, 1] name fix works, all 3 checks pass at the check rtol 1e-5."
+    "note": "re-run 2026-12-15: the a[1, 1] name fix works, all 3 checks pass at the check rtol 1e-5.",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -302,7 +309,8 @@
     "checks_total": 2,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-08"
   },
   {
     "list": "Electrical",
@@ -360,7 +368,8 @@
     "checks_total": 3,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -426,7 +435,8 @@
     "checks_total": 4,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",
@@ -459,7 +469,8 @@
     "checks_total": 3,
     "failed_variables": [],
     "classification": "",
-    "note": ""
+    "note": "",
+    "reference": "Dymola 2027x, rtol 1e-09"
   },
   {
     "list": "Electrical",
@@ -690,7 +701,8 @@
     "checks_total": 6,
     "failed_variables": [],
     "classification": "",
-    "note": "2026-12-15: passes 6/6 after the model card fix (MOSFET and JFET RD = RS = 1e-4 Ohm plus small gate capacitances) and the re-stored reference; before, Dymola stopped with a division by zero on 1/m_drainResistance."
+    "note": "2026-12-15: passes 6/6 after the model card fix (MOSFET and JFET RD = RS = 1e-4 Ohm plus small gate capacitances) and the re-stored reference; before, Dymola stopped with a division by zero on 1/m_drainResistance.",
+    "reference": "Dymola 2027x, rtol 1e-07"
   },
   {
     "list": "Electrical",

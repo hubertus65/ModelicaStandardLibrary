@@ -51,7 +51,8 @@ cases:
     start_time: 0.0
     final_time: 2.0
     ncp: 1000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # MassWithStopAndFriction hits its stops repeatedly (stick-slip with impacts); at 100x rtol (1e-4) the shifted impact instants change the velocity trajectory, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}

@@ -8,65 +8,56 @@
       "time"
     ],
     "metrics": {
-      "state_events": 11,
-      "time_events": 11,
-      "steps": 16601,
-      "function_evaluations": 16601,
-      "jacobian_evaluations": 0,
-      "error_test_failures": 0,
-      "convergence_failures": 0,
-      "cpu_time": 0.0054431,
-      "simulation_time": 0.003479,
+      "cpu_time": 0.001,
+      "steps": 80,
+      "function_evaluations": 140,
+      "jacobian_evaluations": 20,
+      "state_events": 0,
+      "time_events": 60,
+      "result_points": 561,
       "kind": "dynamic",
-      "solver": "cvode",
-      "wall_time": 0.1546046999283135,
-      "samples": 628,
-      "omc_version": "OpenModelica v1.27.1 (64-bit)",
-      "msl_version": "4.2.0 dev",
-      "spread_applied": true,
-      "rtol": 1e-06
+      "solver": "Cvode",
+      "rtol": 1e-06,
+      "wall_time": 5.911701900011394,
+      "samples": 561,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 2778,
+    "bytes": 2654,
     "record": {
       "schema": 1,
-      "record_id": "1a51ea6bc30a312a13ac823fa3fe7f8768167165ccf72635ded8d3a1445f4756",
+      "record_id": "9053944d652a844609d179540018da5166c1b0791098037d8cb1fdeb8922fb6e",
       "executable": {},
       "experiment": {
         "case_entry_sha256": "1897f308744a3f78744d17e7cd796c02e28fa7ee997f01a89650dfa1cce220aa",
-        "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
         "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Clocked.AssignClockToSquareWaveHold",
         "libraries": [
           {
-            "git_commit": "d124e82900796ebdb5d710f1015cc306b153d17a",
-            "git_dirty": true,
             "name": "ModelicaTest",
-            "uses": {
-              "Complex": "4.2.0 dev",
-              "Modelica": "4.2.0 dev"
-            },
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 2778,
+        "bytes": 2654,
         "file": "AssignClockToSquareWaveHold.npz",
         "format": "npz",
-        "sha256": "307e2d184c49546fc68dff2d417169644ed66e84a46fb21a6c54e5abe7feb1a3"
+        "sha256": "109513eded624f3c5896429aa4826a254dc11e407be3bd5d751f0d6a6a0ebb1f"
       },
       "run": {
-        "utc": "2026-10-31T18:24:09+00:00",
+        "utc": "2026-12-15T21:46:39+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "386763cc216f79a576b27342d1e97c157a698e46",
-          "dirty": false
+          "api": 1
         }
       }
     }
@@ -95,65 +86,56 @@
       "time"
     ],
     "metrics": {
-      "state_events": 15,
-      "time_events": 16,
-      "steps": 52566,
-      "function_evaluations": 52566,
-      "jacobian_evaluations": 0,
-      "error_test_failures": 0,
-      "convergence_failures": 0,
-      "cpu_time": 0.0062338,
-      "simulation_time": 0.0029375,
+      "cpu_time": 0.004,
+      "steps": 107,
+      "function_evaluations": 197,
+      "jacobian_evaluations": 30,
+      "state_events": 0,
+      "time_events": 206,
+      "result_points": 813,
       "kind": "dynamic",
-      "solver": "cvode",
-      "wall_time": 0.1409302999963984,
-      "samples": 1252,
-      "omc_version": "OpenModelica v1.27.1 (64-bit)",
-      "msl_version": "4.2.0 dev",
-      "spread_applied": true,
-      "rtol": 1e-06
+      "solver": "Cvode",
+      "rtol": 1e-06,
+      "wall_time": 6.864997999975458,
+      "samples": 813,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 7630,
+    "bytes": 7063,
     "record": {
       "schema": 1,
-      "record_id": "9cb6c810de30b50cdfa641bf5ee8187c4c4e7559e6c81c4a33ad0d8a22e68b5a",
+      "record_id": "ca17178bf5a5e56f7fbf549efbc2979cb050ffdb9862e546c82b3ac767ab02ab",
       "executable": {},
       "experiment": {
         "case_entry_sha256": "5edf0e6c026cb53781a327ca2127669c552076e717fcf7efb45dd353fbf21836",
-        "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
         "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Clocked.BooleanSamplersAndHolds",
         "libraries": [
           {
-            "git_commit": "ab530da30323c1856d4bcd86e8181822db8b2737",
-            "git_dirty": true,
             "name": "ModelicaTest",
-            "uses": {
-              "Complex": "4.2.0 dev",
-              "Modelica": "4.2.0 dev"
-            },
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 7630,
+        "bytes": 7063,
         "file": "BooleanSamplersAndHolds.npz",
         "format": "npz",
-        "sha256": "bd18fc50bc2e3493e096844c3d18a56922bad5f00af6c2e195225877d10f0a6f"
+        "sha256": "95ea2001e6fb25b7188822ea4bff7d47b6a23afb44191d70c27bf9b798511207"
       },
       "run": {
-        "utc": "2026-10-31T05:47:08+00:00",
+        "utc": "2026-12-15T21:46:12+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "386763cc216f79a576b27342d1e97c157a698e46",
-          "dirty": false
+          "api": 1
         }
       }
     }
@@ -177,65 +159,56 @@
       "time"
     ],
     "metrics": {
-      "state_events": 15,
-      "time_events": 7,
-      "steps": 33572,
-      "function_evaluations": 33572,
-      "jacobian_evaluations": 0,
-      "error_test_failures": 0,
-      "convergence_failures": 0,
-      "cpu_time": 0.0053045,
-      "simulation_time": 0.0023342,
+      "cpu_time": 0.005,
+      "steps": 81,
+      "function_evaluations": 150,
+      "jacobian_evaluations": 23,
+      "state_events": 9,
+      "time_events": 110,
+      "result_points": 668,
       "kind": "dynamic",
-      "solver": "cvode",
-      "wall_time": 0.11011040001176298,
-      "samples": 995,
-      "omc_version": "OpenModelica v1.27.1 (64-bit)",
-      "msl_version": "4.2.0 dev",
-      "spread_applied": true,
-      "rtol": 1e-06
+      "solver": "Cvode",
+      "rtol": 1e-06,
+      "wall_time": 6.949774399981834,
+      "samples": 668,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 7756,
+    "bytes": 7261,
     "record": {
       "schema": 1,
-      "record_id": "9705e5df88fd8142765807417de36bc7fc55dd22b3623433d507d5e352efbfd2",
+      "record_id": "da8d99b2e5e4ea1f70035d55cf02d525b3a4d26525b632ed786a0c526f5300a1",
       "executable": {},
       "experiment": {
         "case_entry_sha256": "17c066ff6bda502e78a9763eb724dcc7b4e6778ca2a844179f215f40cb5a27e9",
-        "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
         "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Clocked.Clocks",
         "libraries": [
           {
-            "git_commit": "ab530da30323c1856d4bcd86e8181822db8b2737",
-            "git_dirty": true,
             "name": "ModelicaTest",
-            "uses": {
-              "Complex": "4.2.0 dev",
-              "Modelica": "4.2.0 dev"
-            },
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 7756,
+        "bytes": 7261,
         "file": "Clocks.npz",
         "format": "npz",
-        "sha256": "dd284652c614037788229f049ba4866437ff5924d9430c73d456ba14afa16526"
+        "sha256": "d41291ecbf36dbc7940dc92e877d5c75868380aebcb1633c2698e2f5ded68bc6"
       },
       "run": {
-        "utc": "2026-10-31T05:47:25+00:00",
+        "utc": "2026-12-15T21:46:33+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "386763cc216f79a576b27342d1e97c157a698e46",
-          "dirty": false
+          "api": 1
         }
       }
     }
@@ -261,65 +234,56 @@
       "time"
     ],
     "metrics": {
-      "state_events": 1,
-      "time_events": 0,
-      "steps": 13559,
-      "function_evaluations": 13559,
-      "jacobian_evaluations": 0,
-      "error_test_failures": 0,
-      "convergence_failures": 0,
-      "cpu_time": 0.0050029,
-      "simulation_time": 0.0021626,
+      "cpu_time": 0.004,
+      "steps": 21,
+      "function_evaluations": 36,
+      "jacobian_evaluations": 5,
+      "state_events": 0,
+      "time_events": 200,
+      "result_points": 801,
       "kind": "dynamic",
-      "solver": "cvode",
-      "wall_time": 0.12431290000677109,
-      "samples": 819,
-      "omc_version": "OpenModelica v1.27.1 (64-bit)",
-      "msl_version": "4.2.0 dev",
-      "spread_applied": true,
-      "rtol": 1e-06
+      "solver": "Cvode",
+      "rtol": 1e-06,
+      "wall_time": 7.531016299966723,
+      "samples": 801,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 5662,
+    "bytes": 5904,
     "record": {
       "schema": 1,
-      "record_id": "6ba80beac2660d69fe63172994808c266b0b0b334b99ef95eb2f79b3837d04b2",
+      "record_id": "34da17a04e92a8bd54a64e84133ac9fce208135b5e355671d8b90777cf0682a5",
       "executable": {},
       "experiment": {
         "case_entry_sha256": "ac8a7e266794db43761fcc043757197467853feae1b3f53a188c1b9b45076143",
-        "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
         "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Clocked.IntegerSamplersAndHolds",
         "libraries": [
           {
-            "git_commit": "ab530da30323c1856d4bcd86e8181822db8b2737",
-            "git_dirty": true,
             "name": "ModelicaTest",
-            "uses": {
-              "Complex": "4.2.0 dev",
-              "Modelica": "4.2.0 dev"
-            },
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 5662,
+        "bytes": 5904,
         "file": "IntegerSamplersAndHolds.npz",
         "format": "npz",
-        "sha256": "5f83c916c7aa8f6418f19991deab1e0eeb340200747f4847eddbba7766a46bf7"
+        "sha256": "5af6b6e5f9fbeae3651b4774bc38ab2173693d89ceb6b6b8752aefc135b9352c"
       },
       "run": {
-        "utc": "2026-10-31T05:47:14+00:00",
+        "utc": "2026-12-15T21:46:20+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "386763cc216f79a576b27342d1e97c157a698e46",
-          "dirty": false
+          "api": 1
         }
       }
     }
@@ -344,65 +308,56 @@
       "time"
     ],
     "metrics": {
+      "cpu_time": 0.002,
+      "steps": 6,
+      "function_evaluations": 9,
+      "jacobian_evaluations": 1,
       "state_events": 0,
-      "time_events": 0,
-      "steps": 13302,
-      "function_evaluations": 13302,
-      "jacobian_evaluations": 0,
-      "error_test_failures": 0,
-      "convergence_failures": 0,
-      "cpu_time": 0.0046355,
-      "simulation_time": 0.0027173,
+      "time_events": 50,
+      "result_points": 551,
       "kind": "dynamic",
-      "solver": "cvode",
-      "wall_time": 0.09383929998148233,
-      "samples": 605,
-      "omc_version": "OpenModelica v1.27.1 (64-bit)",
-      "msl_version": "4.2.0 dev",
-      "spread_applied": true,
-      "rtol": 1e-06
+      "solver": "Cvode",
+      "rtol": 1e-06,
+      "wall_time": 5.867553099989891,
+      "samples": 551,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 8343,
+    "bytes": 8151,
     "record": {
       "schema": 1,
-      "record_id": "f801d68c1e149b00137db699eaf4b4f4cfab680575a8a5b388922d38e75b683b",
+      "record_id": "f3ab0e038e6b785b183f14047abe4a200ca18d8a79ea154351ef7a565da70aa8",
       "executable": {},
       "experiment": {
         "case_entry_sha256": "4c77d9ef8a2d6bf105135a6c3b13f51206cc9b8aa47be0f6ff667377c2613914",
-        "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
         "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Clocked.RealClockedBlocksAndSources",
         "libraries": [
           {
-            "git_commit": "ab530da30323c1856d4bcd86e8181822db8b2737",
-            "git_dirty": true,
             "name": "ModelicaTest",
-            "uses": {
-              "Complex": "4.2.0 dev",
-              "Modelica": "4.2.0 dev"
-            },
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 8343,
+        "bytes": 8151,
         "file": "RealClockedBlocksAndSources.npz",
         "format": "npz",
-        "sha256": "45bd06e8b236e2e10c478b02b0ab1b4e45700582bb60ffd5e05260ec3d08bbfd"
+        "sha256": "27edb290df2269a1aba8ed3b95aed504c7be4ab621e49d2f09df45cbea6729d4"
       },
       "run": {
-        "utc": "2026-10-31T05:47:19+00:00",
+        "utc": "2026-12-15T21:46:26+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "386763cc216f79a576b27342d1e97c157a698e46",
-          "dirty": false
+          "api": 1
         }
       }
     }
@@ -429,65 +384,56 @@
       "time"
     ],
     "metrics": {
+      "cpu_time": 0.007,
+      "steps": 6,
+      "function_evaluations": 9,
+      "jacobian_evaluations": 1,
       "state_events": 0,
-      "time_events": 0,
-      "steps": 46052,
-      "function_evaluations": 46052,
-      "jacobian_evaluations": 0,
-      "error_test_failures": 0,
-      "convergence_failures": 0,
-      "cpu_time": 0.0072403,
-      "simulation_time": 0.0013338,
+      "time_events": 200,
+      "result_points": 801,
       "kind": "dynamic",
-      "solver": "cvode",
-      "wall_time": 0.16037559998221695,
-      "samples": 1268,
-      "omc_version": "OpenModelica v1.27.1 (64-bit)",
-      "msl_version": "4.2.0 dev",
-      "spread_applied": true,
-      "rtol": 1e-06
+      "solver": "Cvode",
+      "rtol": 1e-06,
+      "wall_time": 8.160863000026438,
+      "samples": 801,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 10108,
+    "bytes": 9855,
     "record": {
       "schema": 1,
-      "record_id": "eec9fa9f674b46e3fcc689ba21b1b9aaffcdb5bcd2b08ed039935eae4ed1832a",
+      "record_id": "44e590f5d42be132bb8e11351b53952cd6f884ff9af96a092783e0ab3952575d",
       "executable": {},
       "experiment": {
         "case_entry_sha256": "10ff1790b6e0b067de49b497c12081dfc441885cbaeb23387c74e6c42e1a5b8f",
-        "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
         "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Clocked.RealSamplersAndHolds",
         "libraries": [
           {
-            "git_commit": "ab530da30323c1856d4bcd86e8181822db8b2737",
-            "git_dirty": true,
             "name": "ModelicaTest",
-            "uses": {
-              "Complex": "4.2.0 dev",
-              "Modelica": "4.2.0 dev"
-            },
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 10108,
+        "bytes": 9855,
         "file": "RealSamplersAndHolds.npz",
         "format": "npz",
-        "sha256": "75e0a4e1947f2c4f27ecd85ccb7d23059d106fe3cc31b252dbfe9dcbe4e5c002"
+        "sha256": "f5a3b8a9a4506de6100d276aa375428e38f8658051b25d2efda49ab13e3ff18d"
       },
       "run": {
-        "utc": "2026-10-31T05:47:02+00:00",
+        "utc": "2026-12-15T21:46:05+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "386763cc216f79a576b27342d1e97c157a698e46",
-          "dirty": false
+          "api": 1
         }
       }
     }

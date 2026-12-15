@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:53:28+00:00",
+  "utc": "2026-12-15T21:58:57+00:00",
   "rtol_factor": 100.0,
   "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 7,
   "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 214177
+  "bytes": 214206
  },
  "cases": [
   {
@@ -191,21 +191,21 @@
    "metrics": {
     "state_events": 2,
     "time_events": 0,
-    "steps": 3916,
-    "function_evaluations": 4472,
-    "jacobian_evaluations": 75,
-    "error_test_failures": 17,
+    "steps": 3704,
+    "function_evaluations": 4254,
+    "jacobian_evaluations": 71,
+    "error_test_failures": 16,
     "convergence_failures": 0,
-    "cpu_time": 0.202974,
-    "simulation_time": 0.162917,
+    "cpu_time": 0.128054,
+    "simulation_time": 0.106453,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.5841033000033349,
+    "wall_time": 0.3693376000155695,
     "samples": 756,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 9.999999999999999e-06
    },
    "units": {
     "imsQS.wMechanical": "rad/s",
@@ -219,15 +219,15 @@
     "ims.wMechanical": "rev/min"
    },
    "format": "npz",
-   "bytes": 28497,
+   "bytes": 28526,
    "record": {
     "schema": 1,
-    "record_id": "16d6e7ce5785403d46a9898e7457e494e5df69ab21d01170a4f7ec93a31ccc16",
+    "record_id": "437ba0b478397f9a00546cbd4cdf3a2699c5d03da42476040e404aee87efb0e9",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "47a241d4e3a94a6963ae5f4a3631d9c0b9327970a2f4019de2399bc527f5d7c9",
+     "case_entry_sha256": "203c0a27773ee7fd0417426889220e94a1366dca173df8f08c8179a5ef1a4ff4",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
@@ -239,13 +239,13 @@
      ]
     },
     "result": {
-     "bytes": 28497,
+     "bytes": 28526,
      "file": "IMS_StartLowLoadHighResistance.npz",
      "format": "npz",
-     "sha256": "4a4c91b8e1cf0f5fc322b4259e81a5bb98f518a9f5006935d3849d8ba1b4e6d2"
+     "sha256": "5256c0779a3f8b9e4811ec4edddc46f006a1fd52363b40af12a1c66ed983241f"
     },
     "run": {
-     "utc": "2026-12-15T15:31:34+00:00",
+     "utc": "2026-12-15T21:58:53+00:00",
      "modcheck": {
       "api": 1
      }

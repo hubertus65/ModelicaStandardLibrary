@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T16:23:01+00:00",
+  "utc": "2026-12-15T21:52:56+00:00",
   "rtol_factor": 100.0,
   "descriptor": "impact workspace 'msl-coverage'",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 19,
-  "cases_this_run": 7,
+  "cases_this_run": 5,
   "failed_cases": 0,
-  "bytes": 710210
+  "bytes": 710194
  },
  "cases": [
   {
@@ -110,7 +110,7 @@
     "linear_solver_type": "DENSE",
     "atol": 1e-07,
     "rtol": 1e-07,
-    "cpu_time": 0.09595969197107479,
+    "cpu_time": 0.09324693604139611,
     "steps": 1013,
     "rhs_evaluations": 1025,
     "jacobian_evaluations": 18,
@@ -131,23 +131,23 @@
    "bytes": 48797,
    "record": {
     "schema": 1,
-    "record_id": "c686f79bd1dd9a9b76ad614b720dd4dd0f86ccd37de47dd4b204f0d76eac3b57",
+    "record_id": "c7c75a631d7cd21ac226a5fbd3ee3ca8855c8129c8c858889ae891763a028242",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-12-15T16:22:51",
+     "generation_date": "2026-12-15T21:52:24",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "abcbaa954c17d1fd0253da6b240c6edb",
-     "impact_fmu_id": "modelicatest_translational_generationoffmus_3hz_20261215_162249_20fe835",
-     "model_description_sha256": "d31014f42bc7df8586da8fd6cf11b72e03b4d0f81f9205c92a4515944449f4f3"
+     "impact_fmu_id": "modelicatest_translational_generationoffmus_3hz_20261215_215220_769e914",
+     "model_description_sha256": "507b1fa85d23ca76e4142c6cbe7edbee60b584855c5942902128db302fdbd919"
     },
     "experiment": {
-     "case_entry_sha256": "5d3dbbb354a7aed096929c6a1301cda67aa1ff6892efbd24ddfa9b2bea9188f2",
+     "case_entry_sha256": "f914f16fa9697a84b5f9c1bbdcb85f628877351b0a12187144047b2657d61c05",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_translational_generationoffmus_3hz_20261215_162249_ae52c84",
+     "impact_experiment_id": "modelicatest_translational_generationoffmus_3hz_20261215_215220_bc20947",
      "released": true,
-     "rtol_factor": 1.0,
+     "rtol_factor": 99.99999999999999,
      "workspace": "msl-coverage",
      "definition_sha256": "0f748454610c2e4793930961f2a7eb4d12958e452f0ef90ff41d75172b9004bd"
     },
@@ -155,8 +155,8 @@
      "class": "ModelicaTest.Translational.GenerationOfFMUs_3Hz",
      "libraries": [
       {
-       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
-       "git_dirty": true,
+       "git_commit": "8bbc56a3022d6a1ae034eba3caca9fca4e0110f2",
+       "git_dirty": false,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
@@ -169,10 +169,10 @@
      "sha256": "97c7efac35380ab41b845543fbb50daa33164f3b3ba9c5106f7c252a8941c69c"
     },
     "run": {
-     "utc": "2026-12-15T16:22:55+00:00",
+     "utc": "2026-12-15T21:52:28+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
+      "commit": "0e64f678c858fa53b63daaf52c717f88f18ae095",
       "dirty": false
      }
     }
@@ -192,9 +192,9 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 0.003,
-    "rtol": 1e-05,
-    "cpu_time": 0.10035013701417483,
+    "atol": 0.0029999999999999996,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.10390652698697522,
     "steps": 1001,
     "rhs_evaluations": 1006,
     "jacobian_evaluations": 17,
@@ -216,31 +216,31 @@
    "bytes": 25134,
    "record": {
     "schema": 1,
-    "record_id": "a7bda03a5fce55f84df344a93e2cf199f478858f9e214cfe45685b69953ac1c4",
+    "record_id": "6e2ff19cb4131b204c679f53793f3f6f48b02455618a69df5ac778d9c04ed3d9",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T22:37:30",
+     "generation_date": "2026-12-15T21:52:41",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "eb9fccd4b29bcc5da5056df1409fde0a",
-     "impact_fmu_id": "_licatest_thermal_heattransfergenerationoffmus_3hz_20261103_223728_5b1e7bc",
-     "model_description_sha256": "38956f1ca774e8e9fa16e1b39f276f37be7b401c119599c3344f1c05b9201f80"
+     "impact_fmu_id": "_licatest_thermal_heattransfergenerationoffmus_3hz_20261215_215238_2f4bc3e",
+     "model_description_sha256": "652477425ee8e7a51897c8d4480a9bf372cec5089d1df838e0fc3eb21c42255f"
     },
     "experiment": {
-     "case_entry_sha256": "9ef069967b2c2fb279176488390ff4367773a52eb219d343e95d3ad271e67f90",
+     "case_entry_sha256": "9fcfc9f1470f99e5ba2249ae323594095964ec8a7bd95ecf9f9b5babb05624ac",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_licatest_thermal_heattransfergenerationoffmus_3hz_20261103_223727_e7566e9",
+     "impact_experiment_id": "_licatest_thermal_heattransfergenerationoffmus_3hz_20261215_215237_d4460ab",
      "released": true,
-     "rtol_factor": 10.000000000000002,
+     "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "63adb92cd35301988b80e128f8a56b58452c74669037f47eda5756c112a7883b"
+     "definition_sha256": "e68ad8bfc7afd325f156fbf8451f150822281d1e753e428963e692fea14f4b2e"
     },
     "model": {
      "class": "ModelicaTest.Thermal.HeatTransferGenerationOfFMUs_3Hz",
      "libraries": [
       {
-       "git_commit": "5df776c097ced7023140be53c72de826460c9ad6",
+       "git_commit": "8bbc56a3022d6a1ae034eba3caca9fca4e0110f2",
        "git_dirty": false,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
@@ -251,13 +251,13 @@
      "bytes": 25134,
      "file": "HeatTransferGenerationOfFMUs_3Hz.npz",
      "format": "npz",
-     "sha256": "e8aa0efd238a19a85bb5f768a40a5dc8407ef14049bd2db49f8004a9f0da6c11"
+     "sha256": "21fcc9fb9cd5c0bdb5357453e8b991a4241d6a67f3309284f28108b7b2ebafe1"
     },
     "run": {
-     "utc": "2026-11-03T22:37:33+00:00",
+     "utc": "2026-12-15T21:52:45+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "8ec35178b7493dfa4e31cc0ad68c3ab04d716750",
+      "commit": "0e64f678c858fa53b63daaf52c717f88f18ae095",
       "dirty": false
      }
     }
@@ -278,11 +278,11 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 1e-05,
-    "rtol": 1e-05,
-    "cpu_time": 0.0847529089951422,
+    "atol": 9.999999999999999e-06,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.09282115998212248,
     "steps": 599,
-    "rhs_evaluations": 695,
+    "rhs_evaluations": 692,
     "jacobian_evaluations": 20,
     "time_events": 10,
     "error_test_failures": 0,
@@ -296,34 +296,34 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 15238,
+   "bytes": 15240,
    "record": {
     "schema": 1,
-    "record_id": "f48cd87276906d4fada04221dccd58217df02eb0b245ff12023d5f84d9f2698b",
+    "record_id": "07b7452089e8d03c5dc6a40f5a4f33c6fc466b26619c300434b7b158f722803b",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T22:38:34",
+     "generation_date": "2026-12-15T21:52:52",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "891ba872d97d3a044f743b436ab558fb",
-     "impact_fmu_id": "_magnetic_quasistatic_fluxtubes_linearinductor_r10_20261103_223831_ecad629",
-     "model_description_sha256": "89f2ab44c41ba2b2cfe662c6414b09829638538ace82659a7065fe7e64469521"
+     "impact_fmu_id": "_magnetic_quasistatic_fluxtubes_linearinductor_r10_20261215_215246_61b1c7c",
+     "model_description_sha256": "ca58b95f1d022b1f6649241562762176d7f71caf9d038d4c9b3c1db16c5069d2"
     },
     "experiment": {
-     "case_entry_sha256": "ee77cd4af71182ebb09d5dec26234fa829aa88bcc7f3c5afd029b8ea9b3fa27f",
+     "case_entry_sha256": "99faadbddaa521df93c692fc437537202b905ddf1a53fd70c595d3ca0af1c94e",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "_magnetic_quasistatic_fluxtubes_linearinductor_r10_20261103_223830_24ed573",
+     "impact_experiment_id": "_magnetic_quasistatic_fluxtubes_linearinductor_r10_20261215_215246_0f6c7f1",
      "released": true,
-     "rtol_factor": 10.000000000000002,
+     "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "182d40cc9b7e3783b44e27304da0507df4ee3c71f7628cc13a6ac5c4974a8bb6"
+     "definition_sha256": "f8cba8536f0cf5f5f753c3880abee3eaa539f94a87ab409a68a1784e30b8edf1"
     },
     "model": {
      "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.LinearInductor_R10",
      "libraries": [
       {
-       "git_commit": "5df776c097ced7023140be53c72de826460c9ad6",
+       "git_commit": "8bbc56a3022d6a1ae034eba3caca9fca4e0110f2",
        "git_dirty": false,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
@@ -331,16 +331,16 @@
      ]
     },
     "result": {
-     "bytes": 15238,
+     "bytes": 15240,
      "file": "LinearInductor_R10.npz",
      "format": "npz",
-     "sha256": "a85defd37e9b08b93a99344841e652c4e3142b7300e50dd53048f129c30fd9ce"
+     "sha256": "1eec0b1e7c636248761e9fb49a45be878856e8434ef023af6a22129b608a1fcf"
     },
     "run": {
-     "utc": "2026-11-03T22:38:38+00:00",
+     "utc": "2026-12-15T21:52:56+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "8ec35178b7493dfa4e31cc0ad68c3ab04d716750",
+      "commit": "0e64f678c858fa53b63daaf52c717f88f18ae095",
       "dirty": false
      }
     }
@@ -791,7 +791,7 @@
     "linear_solver_type": "DENSE",
     "atol": 1e-06,
     "rtol": 1e-06,
-    "cpu_time": 0.2774179050466046,
+    "cpu_time": 0.2680951390066184,
     "steps": 2249,
     "rhs_evaluations": 2383,
     "jacobian_evaluations": 38,
@@ -814,23 +814,23 @@
    "bytes": 81993,
    "record": {
     "schema": 1,
-    "record_id": "83c071ac033e7306ba34330dd7856e641ebf32c66146ab6322ae78db8d92af7b",
+    "record_id": "5239fd15ff700aa90e5477102aa5a8a1c3e66a20e4511ad772840c0bfa03154d",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-12-15T16:22:38",
+     "generation_date": "2026-12-15T21:52:15",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "4c974741c7522b8e2de5532abe7ffd3e",
-     "impact_fmu_id": "modelicatest_multibody_rollingwheel_fastspin_20261215_162233_022a5be",
-     "model_description_sha256": "e823f56206cc8482a816b08a55bdc6b60c15706927395521c5ec50d0110929a2"
+     "impact_fmu_id": "modelicatest_multibody_rollingwheel_fastspin_20261215_215206_12a56b2",
+     "model_description_sha256": "878b5d59e044622709d2987141d3ba5f5b8fffed36981a3e34a01fae36b251b8"
     },
     "experiment": {
-     "case_entry_sha256": "331cca9d0eda784e8a03f877d1ca62b313c0ac2c2775403a4664b500019dbee0",
+     "case_entry_sha256": "dbe8f438184c9b46e375a3d06a6260b5668068df75b95bfa9abf151045dc90a1",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_multibody_rollingwheel_fastspin_20261215_162233_7d526a0",
+     "impact_experiment_id": "modelicatest_multibody_rollingwheel_fastspin_20261215_215206_4369120",
      "released": true,
-     "rtol_factor": 10.0,
+     "rtol_factor": 100.0,
      "workspace": "msl-coverage",
      "definition_sha256": "b2a112277749af578708c4c47dd216ae2fe2f025369dfd7cddf472b1966ffe86"
     },
@@ -838,8 +838,8 @@
      "class": "ModelicaTest.MultiBody.RollingWheel_FastSpin",
      "libraries": [
       {
-       "git_commit": "adc67857eeccdb4a1f235ea4beac0fd877261f1f",
-       "git_dirty": true,
+       "git_commit": "8bbc56a3022d6a1ae034eba3caca9fca4e0110f2",
+       "git_dirty": false,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
       }
@@ -852,10 +852,10 @@
      "sha256": "ff4ee103c8f3a53fdbb22ea5341fdbf69c80886447c4cdfeedab28b71418a5f4"
     },
     "run": {
-     "utc": "2026-12-15T16:22:42+00:00",
+     "utc": "2026-12-15T21:52:19+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "4ca7ce9c00173f58fffba4c953fea8609301438d",
+      "commit": "0e64f678c858fa53b63daaf52c717f88f18ae095",
       "dirty": false
      }
     }
@@ -1293,8 +1293,8 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "rtol": 1e-05,
-    "cpu_time": 0.20061720299418084,
+    "rtol": 9.999999999999999e-06,
+    "cpu_time": 0.1801694250316359,
     "steps": 2015,
     "rhs_evaluations": 2055,
     "jacobian_evaluations": 39,
@@ -1313,34 +1313,34 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 71351,
+   "bytes": 71333,
    "record": {
     "schema": 1,
-    "record_id": "318dc945b77e736b07228db580ff3fc9cf30de97507dbeeadbd207b80150836c",
+    "record_id": "4bfa763030d1601d5aa3d906e919df512460d0052799ac3d898be0ba7968c400",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-03T22:37:23",
+     "generation_date": "2026-12-15T21:52:33",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "f44731b43508b4dfa7b32fa1a31a4de",
-     "impact_fmu_id": "modelicatest_thermal_testcylinder_mass2_20261103_223720_ce56e65",
-     "model_description_sha256": "25c08d7fb0fab3c815c17d58a4f0d85071289c71afcdc95a4f8a8d0a163b5ad7"
+     "impact_fmu_id": "modelicatest_thermal_testcylinder_mass2_20261215_215229_7f59a42",
+     "model_description_sha256": "814790b2bae80654aaa37f3075933a3c6c905c6d388f46f22b18b577d096eb1b"
     },
     "experiment": {
-     "case_entry_sha256": "edf5e5c72d70d72b2cff382ba4e7bdb55ad0bd7022150f392f7065f7ef577f7d",
+     "case_entry_sha256": "03b386578746a2bcc738f5e757422a74c3930f5a19190d3b391be07bc870147b",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_thermal_testcylinder_mass2_20261103_223720_53bb495",
+     "impact_experiment_id": "modelicatest_thermal_testcylinder_mass2_20261215_215229_144f7e1",
      "released": true,
-     "rtol_factor": 10.000000000000002,
+     "rtol_factor": 100.0,
      "workspace": "msl-coverage",
-     "definition_sha256": "d33449418b7a0ceb1f11a51fd264b1a5b8acd2c0b136569677c2ecb4509144b1"
+     "definition_sha256": "5b4611351c77351a949a214035f7e3c5ee52cf418944171db4f3ad45453c9efe"
     },
     "model": {
      "class": "ModelicaTest.Thermal.TestCylinder_Mass2",
      "libraries": [
       {
-       "git_commit": "5df776c097ced7023140be53c72de826460c9ad6",
+       "git_commit": "8bbc56a3022d6a1ae034eba3caca9fca4e0110f2",
        "git_dirty": false,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
@@ -1348,16 +1348,16 @@
      ]
     },
     "result": {
-     "bytes": 71351,
+     "bytes": 71333,
      "file": "TestCylinder_Mass2.npz",
      "format": "npz",
-     "sha256": "f9b489755bd564dafe858e7385bf306e1a225e4d0404dd3285bee5701b66f51a"
+     "sha256": "7947fe9b075432c4495e7b892e5093e82bc98e3641ee646f20e9842490b0be9b"
     },
     "run": {
-     "utc": "2026-11-03T22:37:27+00:00",
+     "utc": "2026-12-15T21:52:37+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "8ec35178b7493dfa4e31cc0ad68c3ab04d716750",
+      "commit": "0e64f678c858fa53b63daaf52c717f88f18ae095",
       "dirty": false
      }
     }

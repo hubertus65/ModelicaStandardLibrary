@@ -5,12 +5,13 @@
 # omc loads the libraries of this repository (MSL 4.2.0 dev) through loadModel(Modelica, {"4.2.0 dev"}):
 # OPENMODELICALIBRARY must contain 'Modelica 4.2.0 dev', 'ModelicaServices 4.2.0 dev' (junctions to
 # this repository's copies) and 'Complex 4.2.0 dev.mo'.
+# The references of this list are stored with Dymola 2027x on Windows (2026-12-15); OpenModelica is checked against them.
 library: ModelicaTest
 workspace: msl-coverage
 custom_function: dynamic
 tolerance: 0.001
 reference_dir: ../../ReferenceResults
-reference_tool: openmodelica
+reference_tool: dymola
 
 sources:
   default:
@@ -26,6 +27,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     modifiers: {}
     variables:
@@ -51,6 +53,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     modifiers: {}
     variables:
@@ -78,6 +81,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     modifiers: {}
     variables:
@@ -102,6 +106,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     modifiers: {}
     variables:
@@ -125,6 +130,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     modifiers: {}
     variables:
@@ -147,6 +153,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     modifiers: {}
     variables:

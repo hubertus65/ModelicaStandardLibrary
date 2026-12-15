@@ -5,12 +5,13 @@
 # omc loads the libraries of this repository (MSL 4.2.0 dev) through loadModel(Modelica, {"4.2.0 dev"}):
 # OPENMODELICALIBRARY must contain 'Modelica 4.2.0 dev', 'ModelicaServices 4.2.0 dev' (junctions to
 # this repository's copies) and 'Complex 4.2.0 dev.mo'.
+# The references of this list are stored with Dymola 2027x on Windows (2026-12-15); OpenModelica is checked against them.
 library: ModelicaTest
 workspace: msl-coverage
 custom_function: dynamic
 tolerance: 0.001
 reference_dir: ../../ReferenceResults
-reference_tool: openmodelica
+reference_tool: dymola
 
 sources:
   default:
@@ -26,7 +27,8 @@ cases:
     start_time: 0.0
     final_time: 10.0
     ncp: 2000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # runs on OpenModelica: OCT (Modelon Impact) does not keep the orientation of bodyOfConstraint consistent with the UniversalConstraint (also in the unmodified MSL example): at t = 1 s R.T[2,3] is 0.875 at rtol 1e-6 and 0.477 at 1e-8, OpenModelica gives 0.501 at both; see hubertus65/ModelicaStandardLibrary#6 (ImpactFailures.UniversalConstraintOrientationDrift)
     # on OpenModelica the angular velocity bodyOfConstraint.body.w_a of the body behind the constraint deviates by 1.6e-3 over 10 s at 100x rtol (1e-4), so the check run is capped at 1e-5
     max_rtol: 1.0e-5
@@ -44,6 +46,7 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
+    # reference stored with Dymola 2027x at 1.0e-6 (2026-12-15), two decades below its check rtol
     rtol: 1.0e-6
     # runs on OpenModelica: Modelon Impact's MSL has no Modelica.Clocked
     modifiers: {}

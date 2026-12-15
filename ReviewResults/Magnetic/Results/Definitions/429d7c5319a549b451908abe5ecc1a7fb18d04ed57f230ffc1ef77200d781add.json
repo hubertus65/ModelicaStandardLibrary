@@ -9,7 +9,7 @@
      },
      {
       "name": "final_time",
-      "value": 0.002
+      "value": 1.5
      },
      {
       "name": "interval",
@@ -19,11 +19,11 @@
     "simulationLogLevel": "WARNING",
     "simulationOptions": {
      "dynamic_diagnostics": false,
-     "filter": "['time', 'cl.v', 're.v', 'rj.v', 'rd.v', 'cs.v', 'rs.i']",
-     "ncp": 500
+     "filter": "['time', 'imsQS.wMechanical', 'imsQS.tauElectrical', 'Iqs', 'ims.wMechanical', 'Itr']",
+     "ncp": 750
     },
     "solverOptions": {
-     "rtol": 1e-05
+     "rtol": 9.999999999999999e-06
     },
     "type": "dynamic"
    },
@@ -32,7 +32,7 @@
    },
    "model": {
     "modelica": {
-     "className": "ModelicaTest.Electrical.Spice3.Spice3Modelcards",
+     "className": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
      "compilerLogLevel": "warning",
      "compilerOptions": {
       "generate_html_diagnostics": false,

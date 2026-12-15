@@ -206,80 +206,56 @@
       "time"
     ],
     "metrics": {
-      "solver": "CVode",
-      "linear_multistep_method": "BDF",
-      "nonlinear_solver": "Newton",
-      "linear_solver_type": "DENSE",
-      "atol": 1e-06,
-      "rtol": 1e-06,
-      "cpu_time": 0.3510598190041492,
-      "steps": 3323,
-      "rhs_evaluations": 3425,
-      "jacobian_evaluations": 58,
+      "cpu_time": 0.251,
+      "steps": 4692,
+      "function_evaluations": 4884,
+      "jacobian_evaluations": 84,
+      "state_events": 0,
       "time_events": 2,
-      "error_test_failures": 2,
-      "convergence_failures": 0,
-      "kind": "dynamic"
+      "result_points": 753,
+      "kind": "dynamic",
+      "solver": "Cvode",
+      "rtol": 1e-07,
+      "wall_time": 11.92012749996502,
+      "samples": 753,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "impact workspace 'msl-coverage'",
-    "units": {
-      "Itr": "A",
-      "Iqs": "A",
-      "ims.wMechanical": "rad/s",
-      "imsQS.wMechanical": "rad/s",
-      "imsQS.tauElectrical": "N.m"
-    },
-    "display_units": {
-      "ims.wMechanical": "rev/min",
-      "imsQS.wMechanical": "rev/min"
-    },
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
+    "units": {},
+    "display_units": {},
     "format": "npz",
-    "bytes": 28228,
+    "bytes": 28282,
     "record": {
       "schema": 1,
-      "record_id": "704ecb5a0e670c43624f91a5045ec2ca9bc6d931af44be854c18956c638357e6",
-      "executable": {
-        "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:45:39",
-        "generation_tool": "Optimica Compiler Toolkit",
-        "guid": "8efdcff9c70439cdf6e9347287dfa8c3",
-        "impact_fmu_id": "_ic_fundamentalwave_ims_startlowloadhighresistance_20261103_024528_63532ac",
-        "model_description_sha256": "37847d90735a14fe60623043c16fe8beca6cfe3e4f7a8f591f9ff5ed8955f001"
-      },
+      "record_id": "7ed22a0de117a7304df31cae3c302121fddd97e1db12460ff1dc41617be19441",
+      "executable": {},
       "experiment": {
-        "case_entry_sha256": "47a241d4e3a94a6963ae5f4a3631d9c0b9327970a2f4019de2399bc527f5d7c9",
-        "descriptor": "impact workspace 'msl-coverage'",
-        "engine": "impact",
-        "impact_case_id": "case_1",
-        "impact_experiment_id": "_ic_fundamentalwave_ims_startlowloadhighresistance_20261103_024528_e1a224f",
-        "released": true,
-        "rtol_factor": 1.0,
-        "workspace": "msl-coverage",
-        "definition_sha256": "63b3070149533d0ccc222ff9f0bc6672f3cba0049d5a97266fcb35f6e640cdc1"
+        "case_entry_sha256": "203c0a27773ee7fd0417426889220e94a1366dca173df8f08c8179a5ef1a4ff4",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+        "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 28228,
+        "bytes": 28282,
         "file": "IMS_StartLowLoadHighResistance.npz",
         "format": "npz",
-        "sha256": "923cf960234dbb0c7befdd24e6c43c24a2c3da8437f536c46b81a434284804f0"
+        "sha256": "65541119282b983ca8a22c607c6d14e244b64f5bfac9bbd3a4710a1b366c3e74"
       },
       "run": {
-        "utc": "2026-11-03T02:45:45+00:00",
+        "utc": "2026-12-15T21:49:37+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
-          "dirty": false
+          "api": 1
         }
       }
     }

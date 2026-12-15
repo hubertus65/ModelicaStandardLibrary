@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T15:27:25+00:00",
+  "utc": "2026-12-15T21:55:06+00:00",
   "rtol_factor": 100.0,
   "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-  "reference_descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
   "cases": 2,
   "cases_this_run": 2,
   "failed_cases": 0,
-  "bytes": 85538
+  "bytes": 85526
  },
  "cases": [
   {
@@ -26,11 +26,11 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0037603,
-    "simulation_time": 0.0003719,
+    "cpu_time": 0.0223017,
+    "simulation_time": 8.7e-05,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.10878099995898083,
+    "wall_time": 0.4390776999644004,
     "samples": 604,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -66,7 +66,7 @@
      "sha256": "c1e26ae2e2562dc62e337acd3d9e4193c5869e300d7dec1f5b03cba27ac3aae1"
     },
     "run": {
-     "utc": "2026-12-15T15:27:25+00:00",
+     "utc": "2026-12-15T21:55:06+00:00",
      "modcheck": {
       "api": 1
      }
@@ -92,16 +92,16 @@
     "jacobian_evaluations": 49,
     "error_test_failures": 22,
     "convergence_failures": 0,
-    "cpu_time": 0.108819,
-    "simulation_time": 0.0860805,
+    "cpu_time": 0.128318,
+    "simulation_time": 0.101063,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.3480474000098184,
+    "wall_time": 0.3320351000293158,
     "samples": 2002,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 9.999999999999999e-06
    },
    "units": {
     "bodyOfConstraint.body.w_a[1]": "rad/s",
@@ -115,15 +115,15 @@
     "joint.phi_b": "deg"
    },
    "format": "npz",
-   "bytes": 82088,
+   "bytes": 82076,
    "record": {
     "schema": 1,
-    "record_id": "0966ad2aa2885bd2d7ab277735191a869bc4ed45b00b9e5e91cff66d75646348",
+    "record_id": "7aa94ecb44e6419277ff936b27b29ed2df787624a43b23f6a557026e68925977",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "9b7e36c2ac3942e8c25d2ffea1b53b331d66433fcae1575286ac3088972cc412",
+     "case_entry_sha256": "36d9a49bd50f92dcc382df102d03977399602557ff07c9c5ab447791e5504086",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.MultiBody.UniversalConstraint_StiffSpring",
@@ -135,13 +135,13 @@
      ]
     },
     "result": {
-     "bytes": 82088,
+     "bytes": 82076,
      "file": "UniversalConstraint_StiffSpring.npz",
      "format": "npz",
-     "sha256": "aacc7d4cbff3c9a14496455b4deb4fc41c5b998c531801b9d9391c1cdbcbbd0f"
+     "sha256": "7e3bb7fd89f6c3d7567a988126c3fbcf3f6958313e73795fe3f41ee9f2863827"
     },
     "run": {
-     "utc": "2026-12-15T15:27:14+00:00",
+     "utc": "2026-12-15T21:53:30+00:00",
      "modcheck": {
       "api": 1
      }

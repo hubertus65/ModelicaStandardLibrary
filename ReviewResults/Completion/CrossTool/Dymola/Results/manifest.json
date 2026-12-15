@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:55:22+00:00",
+  "utc": "2026-12-15T21:57:27+00:00",
   "rtol_factor": 100.0,
   "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 19,
-  "cases_this_run": 7,
+  "cases_this_run": 5,
   "failed_cases": 0,
-  "bytes": 702874
+  "bytes": 702884
  },
  "cases": [
   {
@@ -95,7 +95,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 1e-07,
-    "wall_time": 5.883681900042575,
+    "wall_time": 11.045640100026503,
     "samples": 1001,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -107,12 +107,12 @@
    "bytes": 49094,
    "record": {
     "schema": 1,
-    "record_id": "88f7b242eb2b16e897a9d0c19c8124bece60442498e7adabd017b842104b8a96",
+    "record_id": "b759e6cc5ff6ae5c6597d53a72bbda8129b46280562abf955ca028ce62333f34",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "5d3dbbb354a7aed096929c6a1301cda67aa1ff6892efbd24ddfa9b2bea9188f2",
+     "case_entry_sha256": "f914f16fa9697a84b5f9c1bbdcb85f628877351b0a12187144047b2657d61c05",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 1.0
+     "rtol_factor": 99.99999999999999
     },
     "model": {
      "class": "ModelicaTest.Translational.GenerationOfFMUs_3Hz",
@@ -130,7 +130,7 @@
      "sha256": "04a6d01f20dd1424289ee87c473ade63b5a79ce8c7742b5ef84bfd9f1c047d8c"
     },
     "run": {
-     "utc": "2026-12-15T17:55:14+00:00",
+     "utc": "2026-12-15T21:56:44+00:00",
      "modcheck": {
       "api": 1
      }
@@ -147,7 +147,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.003,
+    "cpu_time": 0.002,
     "steps": 83,
     "function_evaluations": 97,
     "jacobian_evaluations": 2,
@@ -156,8 +156,8 @@
     "result_points": 1001,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 12.067096600017976,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 12.381135199975688,
     "samples": 1001,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -166,15 +166,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 25458,
+   "bytes": 25455,
    "record": {
     "schema": 1,
-    "record_id": "0a6cb0946b2193f780d18ef781e50a6e99c84e1bea4ac96dfca6e77f5d47264a",
+    "record_id": "737dba34e9cbe7c321b52a4adbeed8e52ea6f7ab4c7b15b8b3fc8d6d17ce7de7",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "9ef069967b2c2fb279176488390ff4367773a52eb219d343e95d3ad271e67f90",
+     "case_entry_sha256": "9fcfc9f1470f99e5ba2249ae323594095964ec8a7bd95ecf9f9b5babb05624ac",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Thermal.HeatTransferGenerationOfFMUs_3Hz",
@@ -186,13 +186,13 @@
      ]
     },
     "result": {
-     "bytes": 25458,
+     "bytes": 25455,
      "file": "HeatTransferGenerationOfFMUs_3Hz.npz",
      "format": "npz",
-     "sha256": "c26514329f23e459c0872b6c978284a590878d67fb862b50f3ca3ea9dd2d9e05"
+     "sha256": "0347a5ab68a4451118926ff25669c23787311bcc6679f01dfc5ab4fd4cf7f3eb"
     },
     "run": {
-     "utc": "2026-12-15T15:35:45+00:00",
+     "utc": "2026-12-15T21:57:09+00:00",
      "modcheck": {
       "api": 1
      }
@@ -210,7 +210,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.016,
+    "cpu_time": 0.005,
     "steps": 439,
     "function_evaluations": 607,
     "jacobian_evaluations": 11,
@@ -219,8 +219,8 @@
     "result_points": 512,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 12.829681699979119,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 18.06026679999195,
     "samples": 512,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -229,15 +229,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 15174,
+   "bytes": 15180,
    "record": {
     "schema": 1,
-    "record_id": "21264092b5dfcb1c58f2ac256443d5d26572fd31f5989dfa29d7031fc9f25e85",
+    "record_id": "7a9eafb462e3eaa4aad9e111120bc2fb6ee4ac3c3f4e25757085f170ce2c61d1",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "ee77cd4af71182ebb09d5dec26234fa829aa88bcc7f3c5afd029b8ea9b3fa27f",
+     "case_entry_sha256": "99faadbddaa521df93c692fc437537202b905ddf1a53fd70c595d3ca0af1c94e",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Magnetic.QuasiStatic.FluxTubes.LinearInductor_R10",
@@ -249,13 +249,13 @@
      ]
     },
     "result": {
-     "bytes": 15174,
+     "bytes": 15180,
      "file": "LinearInductor_R10.npz",
      "format": "npz",
-     "sha256": "f61dff936b14e0ba0be9c65b484e383c37602fc3c3a1ccf4122e014dd98d9a04"
+     "sha256": "67c5753245fb729a73f70033ebd9e48803125f0081cc2ead100e40c2d8250c71"
     },
     "run": {
-     "utc": "2026-12-15T15:36:56+00:00",
+     "utc": "2026-12-15T21:57:27+00:00",
      "modcheck": {
       "api": 1
      }
@@ -590,7 +590,7 @@
     "wheel1.y"
    ],
    "metrics": {
-    "cpu_time": 0.032,
+    "cpu_time": 0.062,
     "steps": 1483,
     "function_evaluations": 1783,
     "jacobian_evaluations": 26,
@@ -600,7 +600,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 1e-06,
-    "wall_time": 5.999414199963212,
+    "wall_time": 11.183332599990536,
     "samples": 2001,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -612,12 +612,12 @@
    "bytes": 81968,
    "record": {
     "schema": 1,
-    "record_id": "0c0dee246d1b7dc4e3b0b48df27aec82f2f45af2ee373a1fd3ccf0786880ae18",
+    "record_id": "0a0e01008a3cb8533253a927a01021783258cb2da5a2424414e5f2b642fa1c51",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "331cca9d0eda784e8a03f877d1ca62b313c0ac2c2775403a4664b500019dbee0",
+     "case_entry_sha256": "dbe8f438184c9b46e375a3d06a6260b5668068df75b95bfa9abf151045dc90a1",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.0
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.MultiBody.RollingWheel_FastSpin",
@@ -635,7 +635,7 @@
      "sha256": "5ba9dc9dcf610eed04a99880240b9348081712710f2893d91309bd6c40b93056"
     },
     "run": {
-     "utc": "2026-12-15T17:55:02+00:00",
+     "utc": "2026-12-15T21:56:29+00:00",
      "modcheck": {
       "api": 1
      }
@@ -973,7 +973,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.008,
+    "cpu_time": 0.004,
     "steps": 110,
     "function_evaluations": 146,
     "jacobian_evaluations": 4,
@@ -982,8 +982,8 @@
     "result_points": 2004,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 8.667396600008942,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 12.211131300020497,
     "samples": 2004,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -992,15 +992,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 71070,
+   "bytes": 71077,
    "record": {
     "schema": 1,
-    "record_id": "e70a951ef5c273ccc5b0b6bbf0e90e104f310b6486189a630eb41513d4035185",
+    "record_id": "4c574c08875e244ccb303782ee6582566386385d0107c99128db968303b142ee",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "edf5e5c72d70d72b2cff382ba4e7bdb55ad0bd7022150f392f7065f7ef577f7d",
+     "case_entry_sha256": "03b386578746a2bcc738f5e757422a74c3930f5a19190d3b391be07bc870147b",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Thermal.TestCylinder_Mass2",
@@ -1012,13 +1012,13 @@
      ]
     },
     "result": {
-     "bytes": 71070,
+     "bytes": 71077,
      "file": "TestCylinder_Mass2.npz",
      "format": "npz",
-     "sha256": "336ea950953771e2abab693c332a3f04b1485823d10c436b760f44930ca0b349"
+     "sha256": "1b53441cb168b2bbea8a17672c8df35daaaa848aeba0c4af10d59fbf0f3d7da3"
     },
     "run": {
-     "utc": "2026-12-15T15:35:32+00:00",
+     "utc": "2026-12-15T21:56:57+00:00",
      "modcheck": {
       "api": 1
      }

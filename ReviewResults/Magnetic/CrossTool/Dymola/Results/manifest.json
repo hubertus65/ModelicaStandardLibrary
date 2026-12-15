@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:56:24+00:00",
+  "utc": "2026-12-15T22:00:16+00:00",
   "rtol_factor": 100.0,
   "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 7,
   "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 213493
+  "bytes": 213512
  },
  "cases": [
   {
@@ -171,17 +171,17 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.194,
-    "steps": 2154,
-    "function_evaluations": 2212,
-    "jacobian_evaluations": 37,
+    "cpu_time": 0.172,
+    "steps": 2409,
+    "function_evaluations": 2549,
+    "jacobian_evaluations": 42,
     "state_events": 0,
     "time_events": 2,
     "result_points": 753,
     "kind": "dynamic",
     "solver": "Cvode",
-    "rtol": 1e-05,
-    "wall_time": 15.51492370001506,
+    "rtol": 9.999999999999999e-06,
+    "wall_time": 9.070807100040838,
     "samples": 753,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -190,15 +190,15 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 28513,
+   "bytes": 28532,
    "record": {
     "schema": 1,
-    "record_id": "c3011fe715d047a3c23f7538324b1b77df640a00b59ce69f1ea067776a4b0762",
+    "record_id": "b855bf74db2e40c61eb830e75ce8e9525b9280917c8dcad08058cb6fc2107dda",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "47a241d4e3a94a6963ae5f4a3631d9c0b9327970a2f4019de2399bc527f5d7c9",
+     "case_entry_sha256": "203c0a27773ee7fd0417426889220e94a1366dca173df8f08c8179a5ef1a4ff4",
      "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Magnetic.QuasiStatic.FundamentalWave.IMS_StartLowLoadHighResistance",
@@ -210,13 +210,13 @@
      ]
     },
     "result": {
-     "bytes": 28513,
+     "bytes": 28532,
      "file": "IMS_StartLowLoadHighResistance.npz",
      "format": "npz",
-     "sha256": "091072dca1d94f7874459339859244b884a9780e7dbd9835e804f141599e9134"
+     "sha256": "af767e9d233ee8dd28a5a4a3dec9da19e15d7d70ce48c48658c967cb70c2a614"
     },
     "run": {
-     "utc": "2026-12-15T15:45:06+00:00",
+     "utc": "2026-12-15T22:00:13+00:00",
      "modcheck": {
       "api": 1
      }

@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T17:53:50+00:00",
+  "utc": "2026-12-15T21:59:15+00:00",
   "rtol_factor": 100.0,
   "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 8,
-  "cases_this_run": 2,
+  "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 262571
+  "bytes": 262573
  },
  "cases": [
   {
@@ -193,16 +193,16 @@
     "jacobian_evaluations": 40,
     "error_test_failures": 2,
     "convergence_failures": 0,
-    "cpu_time": 0.02405,
-    "simulation_time": 0.0163386,
+    "cpu_time": 0.0172217,
+    "simulation_time": 0.0110681,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.16706800000974908,
+    "wall_time": 0.11603539995849133,
     "samples": 1060,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
     "spread_applied": true,
-    "rtol": 1e-05
+    "rtol": 9.999999999999999e-06
    },
    "units": {
     "mass3.s": "m",
@@ -214,15 +214,15 @@
    },
    "display_units": {},
    "format": "npz",
-   "bytes": 30258,
+   "bytes": 30260,
    "record": {
     "schema": 1,
-    "record_id": "16855cfa85fbd3fcafdd69dd7adb591474b69be7b9161a1710bb09a9badef355",
+    "record_id": "0d7428e336498e1d5117eabe25bbe6ebaf132e8a9e431f998191ea4d51a51b87",
     "executable": {},
     "experiment": {
-     "case_entry_sha256": "b3e4e16eb42e9c1655b33ff84022f9332584e03b64dfa76b8ca48b1f21b61bfa",
+     "case_entry_sha256": "5adb5acf93c62ebc38609952e3bcbbb5fff80ca0e5f1d2610ee0eb2c5973f2d7",
      "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-     "rtol_factor": 10.000000000000002
+     "rtol_factor": 100.0
     },
     "model": {
      "class": "ModelicaTest.Translational.FrictionStopsAndInitialization",
@@ -234,13 +234,13 @@
      ]
     },
     "result": {
-     "bytes": 30258,
+     "bytes": 30260,
      "file": "FrictionStopsAndInitialization.npz",
      "format": "npz",
-     "sha256": "eeb2723c7123b29e6d26d734df24e656cab7f958f0ec0bf54bae2a419c451bc8"
+     "sha256": "11b61daf6cb8ee2afd118619973b54eb4ad7688636a966268b93169eb92d6216"
     },
     "run": {
-     "utc": "2026-12-15T15:33:35+00:00",
+     "utc": "2026-12-15T21:59:11+00:00",
      "modcheck": {
       "api": 1
      }

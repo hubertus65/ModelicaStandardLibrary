@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T15:32:06+00:00",
+  "utc": "2026-12-15T21:53:11+00:00",
   "rtol_factor": 100.0,
   "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
-  "reference_descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
   "cases": 6,
   "cases_this_run": 6,
   "failed_cases": 0,
-  "bytes": 40889
+  "bytes": 40888
  },
  "cases": [
   {
@@ -19,7 +19,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.004,
+    "cpu_time": 0.002,
     "steps": 80,
     "function_evaluations": 140,
     "jacobian_evaluations": 20,
@@ -29,7 +29,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 9.999999999999999e-05,
-    "wall_time": 10.751822099962737,
+    "wall_time": 6.708216099999845,
     "samples": 561,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -64,7 +64,7 @@
      "sha256": "109513eded624f3c5896429aa4826a254dc11e407be3bd5d751f0d6a6a0ebb1f"
     },
     "run": {
-     "utc": "2026-12-15T15:32:06+00:00",
+     "utc": "2026-12-15T21:53:11+00:00",
      "modcheck": {
       "api": 1
      }
@@ -105,7 +105,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 9.999999999999999e-05,
-    "wall_time": 17.621521599998232,
+    "wall_time": 12.975240700005088,
     "samples": 813,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -140,7 +140,7 @@
      "sha256": "95ea2001e6fb25b7188822ea4bff7d47b6a23afb44191d70c27bf9b798511207"
     },
     "run": {
-     "utc": "2026-12-15T15:31:16+00:00",
+     "utc": "2026-12-15T21:52:41+00:00",
      "modcheck": {
       "api": 1
      }
@@ -166,7 +166,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.009,
+    "cpu_time": 0.005,
     "steps": 81,
     "function_evaluations": 150,
     "jacobian_evaluations": 23,
@@ -176,7 +176,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 9.999999999999999e-05,
-    "wall_time": 9.604729899961967,
+    "wall_time": 7.128819500037935,
     "samples": 668,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -211,7 +211,7 @@
      "sha256": "d41291ecbf36dbc7940dc92e877d5c75868380aebcb1633c2698e2f5ded68bc6"
     },
     "run": {
-     "utc": "2026-12-15T15:31:55+00:00",
+     "utc": "2026-12-15T21:53:04+00:00",
      "modcheck": {
       "api": 1
      }
@@ -239,7 +239,7 @@
     "time"
    ],
    "metrics": {
-    "cpu_time": 0.007,
+    "cpu_time": 0.004,
     "steps": 21,
     "function_evaluations": 36,
     "jacobian_evaluations": 5,
@@ -249,7 +249,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 9.999999999999999e-05,
-    "wall_time": 15.057626800029539,
+    "wall_time": 9.204964499978814,
     "samples": 801,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -284,7 +284,7 @@
      "sha256": "5af6b6e5f9fbeae3651b4774bc38ab2173693d89ceb6b6b8752aefc135b9352c"
     },
     "run": {
-     "utc": "2026-12-15T15:31:33+00:00",
+     "utc": "2026-12-15T21:52:50+00:00",
      "modcheck": {
       "api": 1
      }
@@ -321,7 +321,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 9.999999999999999e-05,
-    "wall_time": 12.578615400008857,
+    "wall_time": 6.327041199954692,
     "samples": 551,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -330,10 +330,10 @@
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 8152,
+   "bytes": 8151,
    "record": {
     "schema": 1,
-    "record_id": "a6cdca844031b6ab44c4e9118dfb9c561bb40363e24a32df5098537815899f82",
+    "record_id": "29aa797ae57db8b58186237ecc4f6d6f5311411c2f8469297e091d8f59525e30",
     "executable": {},
     "experiment": {
      "case_entry_sha256": "4c77d9ef8a2d6bf105135a6c3b13f51206cc9b8aa47be0f6ff667377c2613914",
@@ -350,13 +350,13 @@
      ]
     },
     "result": {
-     "bytes": 8152,
+     "bytes": 8151,
      "file": "RealClockedBlocksAndSources.npz",
      "format": "npz",
-     "sha256": "c5e1686bf1b2ffff410986665a0843ac716808fa16936dff768f446a125def78"
+     "sha256": "27edb290df2269a1aba8ed3b95aed504c7be4ab621e49d2f09df45cbea6729d4"
     },
     "run": {
-     "utc": "2026-12-15T15:31:45+00:00",
+     "utc": "2026-12-15T21:52:57+00:00",
      "modcheck": {
       "api": 1
      }
@@ -395,7 +395,7 @@
     "kind": "dynamic",
     "solver": "Cvode",
     "rtol": 9.999999999999999e-05,
-    "wall_time": 12.876672199985478,
+    "wall_time": 9.313423799991142,
     "samples": 801,
     "dymola_version": "Dymola Version 2027x, 2026-10-28",
     "msl_version": "4.1.0 (Dymola's own)",
@@ -430,7 +430,7 @@
      "sha256": "f5a3b8a9a4506de6100d276aa375428e38f8658051b25d2efda49ab13e3ff18d"
     },
     "run": {
-     "utc": "2026-12-15T15:30:53+00:00",
+     "utc": "2026-12-15T21:52:23+00:00",
      "modcheck": {
       "api": 1
      }

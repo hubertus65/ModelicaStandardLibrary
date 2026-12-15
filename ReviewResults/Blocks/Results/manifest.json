@@ -1,13 +1,13 @@
 {
  "run": {
-  "utc": "2026-12-15T16:01:29+00:00",
+  "utc": "2026-12-15T22:16:21+00:00",
   "rtol_factor": 100.0,
   "descriptor": "impact workspace 'msl-coverage'",
-  "reference_descriptor": "impact workspace 'msl-coverage'",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode / impact workspace 'msl-coverage'",
   "cases": 14,
   "cases_this_run": 1,
   "failed_cases": 0,
-  "bytes": 267760
+  "bytes": 262545
  },
  "cases": [
   {
@@ -786,49 +786,49 @@
     "linear_multistep_method": "BDF",
     "nonlinear_solver": "Newton",
     "linear_solver_type": "DENSE",
-    "atol": 1e-05,
-    "rtol": 1e-05,
-    "cpu_time": 0.3495410140021704,
-    "steps": 2960,
-    "rhs_evaluations": 6184,
-    "jacobian_evaluations": 573,
+    "atol": 1e-07,
+    "rtol": 1e-07,
+    "cpu_time": 0.3232289740117267,
+    "steps": 4335,
+    "rhs_evaluations": 7486,
+    "jacobian_evaluations": 380,
     "time_events": 200,
-    "error_test_failures": 85,
+    "error_test_failures": 119,
     "convergence_failures": 0,
-    "state_events": 373,
+    "state_events": 177,
     "kind": "dynamic"
    },
    "units": {},
    "display_units": {},
    "format": "npz",
-   "bytes": 38407,
+   "bytes": 33192,
    "record": {
     "schema": 1,
-    "record_id": "6e9f0e4519240823001255002b71f32ec348ac0d2b81823227182958643259d8",
+    "record_id": "ffe4a127b5549b90c565026a065ab1001a426d64b14505406915287b30d6e05b",
     "executable": {
      "fmi_version": "2.0",
-     "generation_date": "2026-11-02T22:04:00",
+     "generation_date": "2026-12-15T22:16:16",
      "generation_tool": "Optimica Compiler Toolkit",
      "guid": "b2fd69d4102417735f7e0b594605d18d",
-     "impact_fmu_id": "modelicatest_blocks_statistics_20261102_220357_3e43a28",
-     "model_description_sha256": "2bcd5834414cd3a7e784cec9cc89905770d5390f1fa0b0e25de96d82f77b48e8"
+     "impact_fmu_id": "modelicatest_blocks_statistics_20261215_221612_b287c0a",
+     "model_description_sha256": "dfb753ed274efd84fa664c50a4ca15570460905b2963792d86045a8b119b8739"
     },
     "experiment": {
-     "case_entry_sha256": "83ad084ea675a58a06aaa973e5d0e71755232d20467b3d28e70d99de9576a39f",
+     "case_entry_sha256": "dfae3c160f2de61dbe137c8e32ee17e4d1dd52a2d7386f149237c7501c46cf9e",
      "descriptor": "impact workspace 'msl-coverage'",
      "engine": "impact",
      "impact_case_id": "case_1",
-     "impact_experiment_id": "modelicatest_blocks_statistics_20261102_220357_8c6437f",
+     "impact_experiment_id": "modelicatest_blocks_statistics_20261215_221611_98e4163",
      "released": true,
-     "rtol_factor": 10.000000000000002,
+     "rtol_factor": 99.99999999999999,
      "workspace": "msl-coverage",
-     "definition_sha256": "0a0c1e67afba8ff5849bd8910c54a86dbed528f71a5ff5eb5f19e31fe5e476eb"
+     "definition_sha256": "7a614705e6b13161bcb24ef4bece5143784611badc1581b9d280ca32001b0db6"
     },
     "model": {
      "class": "ModelicaTest.Blocks.Statistics",
      "libraries": [
       {
-       "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
+       "git_commit": "8bbc56a3022d6a1ae034eba3caca9fca4e0110f2",
        "git_dirty": false,
        "name": "ModelicaTest",
        "version": "4.2.0 dev"
@@ -836,16 +836,16 @@
      ]
     },
     "result": {
-     "bytes": 38407,
+     "bytes": 33192,
      "file": "Statistics.npz",
      "format": "npz",
-     "sha256": "0f180e16a2fa65cff83e3a5d901ef38a4634965eaf379eb437d7a3ac3df70e23"
+     "sha256": "f11387ad3edd70a6f928b28e98cf18c3d640a0f131a7e776452c0f01620eca49"
     },
     "run": {
-     "utc": "2026-11-02T22:04:04+00:00",
+     "utc": "2026-12-15T22:16:21+00:00",
      "modcheck": {
       "api": 1,
-      "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+      "commit": "0e64f678c858fa53b63daaf52c717f88f18ae095",
       "dirty": false
      }
     }

@@ -202,79 +202,56 @@
       "time"
     ],
     "metrics": {
-      "solver": "CVode",
-      "linear_multistep_method": "BDF",
-      "nonlinear_solver": "Newton",
-      "linear_solver_type": "DENSE",
-      "atol": 1e-06,
-      "rtol": 1e-06,
-      "cpu_time": 0.11316944900318049,
-      "steps": 1041,
-      "rhs_evaluations": 1142,
-      "jacobian_evaluations": 25,
+      "cpu_time": 0.009,
+      "steps": 307,
+      "function_evaluations": 438,
+      "jacobian_evaluations": 12,
+      "state_events": 9,
       "time_events": 1,
-      "error_test_failures": 8,
-      "convergence_failures": 0,
-      "state_events": 11,
-      "kind": "dynamic"
+      "result_points": 1020,
+      "kind": "dynamic",
+      "solver": "Cvode",
+      "rtol": 1e-07,
+      "wall_time": 7.943385499995202,
+      "samples": 1020,
+      "dymola_version": "Dymola Version 2027x, 2026-10-28",
+      "msl_version": "4.1.0 (Dymola's own)",
+      "spread_applied": true
     },
-    "descriptor": "impact workspace 'msl-coverage'",
-    "units": {
-      "mass3.s": "m",
-      "mass3.v": "m/s",
-      "massWithStop1.s": "m",
-      "massWithStop1.v": "m/s",
-      "mass4.v": "m/s",
-      "mass4.s": "m"
-    },
+    "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+    "tool": "dymola",
+    "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 27836,
+    "bytes": 28320,
     "record": {
       "schema": 1,
-      "record_id": "e1197b2a75dd5e7f5e4afb5b626c292fb30929b3cd7049937da28bf30d89fa16",
-      "executable": {
-        "fmi_version": "2.0",
-        "generation_date": "2026-11-03T02:48:19",
-        "generation_tool": "Optimica Compiler Toolkit",
-        "guid": "4a85d036269d2c0819dc342b5f266021",
-        "impact_fmu_id": "_test_translational_frictionstopsandinitialization_20261103_024816_9388b1f",
-        "model_description_sha256": "50eee3d8a2867d24d4ab814ccb0406bd4ed764d4095e85c70e87a4617f58869e"
-      },
+      "record_id": "a10485d83dc46eeba0cbf458f91ab8857977f403986020262f008a00695cd0c2",
+      "executable": {},
       "experiment": {
-        "case_entry_sha256": "b3e4e16eb42e9c1655b33ff84022f9332584e03b64dfa76b8ca48b1f21b61bfa",
-        "descriptor": "impact workspace 'msl-coverage'",
-        "engine": "impact",
-        "impact_case_id": "case_1",
-        "impact_experiment_id": "_test_translational_frictionstopsandinitialization_20261103_024816_39a4ad0",
-        "released": true,
-        "rtol_factor": 1.0,
-        "workspace": "msl-coverage",
-        "definition_sha256": "c23d6271aa686dbada8f309c127b03c9af8f8b245228f87c53d5a12e7f4453fe"
+        "case_entry_sha256": "5adb5acf93c62ebc38609952e3bcbbb5fff80ca0e5f1d2610ee0eb2c5973f2d7",
+        "descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
+        "rtol_factor": 1.0
       },
       "model": {
         "class": "ModelicaTest.Translational.FrictionStopsAndInitialization",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 27836,
+        "bytes": 28320,
         "file": "FrictionStopsAndInitialization.npz",
         "format": "npz",
-        "sha256": "536fc18388033d41a3d3a75a6ecd72dbddf1200b941e182472670b574fa1e60a"
+        "sha256": "8b691f32a492f7bbc6ec16241737d65015e10f28b39069e696ad0b87591ed67d"
       },
       "run": {
-        "utc": "2026-11-03T02:48:23+00:00",
+        "utc": "2026-12-15T21:49:52+00:00",
         "modcheck": {
-          "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
-          "dirty": false
+          "api": 1
         }
       }
     }

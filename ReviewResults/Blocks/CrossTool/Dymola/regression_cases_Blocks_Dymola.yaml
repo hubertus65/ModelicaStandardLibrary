@@ -169,9 +169,12 @@ cases:
     start_time: 0.0
     final_time: 2.0
     ncp: 1000
-    rtol: 1.0e-6
-    # mean/variance/THD integrate the signal; at 100x rtol (1e-4) the accumulated integration error reaches 1e-3 relative, so the check run is capped at 1e-5
-    max_rtol: 1.0e-5
+    # reference stored with Dymola 2027x at 1.0e-9 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-9
+    # Variance and StandardDeviation divide their integral by the elapsed time, so in the first 15 ms the solver error is
+    # amplified by 1/t: runs at 1e-5 and 1e-6 miss variance1.y and standardDeviation1.y there (Impact, Dymola and OpenModelica
+    # alike), a run at 1e-7 matches, so the check run is capped at 1e-7
+    max_rtol: 1.0e-7
     modifiers: {}
     variables:
       - time

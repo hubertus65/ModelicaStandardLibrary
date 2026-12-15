@@ -27,7 +27,8 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 500
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # the variable-frequency sources integrate their phase; at 100x rtol (1e-4) the phase error accumulates to 3 % of the sine outputs, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -65,7 +66,8 @@ cases:
     start_time: 0.0
     final_time: 0.1
     ncp: 500
-    rtol: 1.0e-7
+    # reference stored with Dymola 2027x at 1.0e-8 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-8
     # emf.i is sensitive to the integration error of the coupled EMF/inertia states at 100x rtol (1e-4); converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-6
     modifiers: {}
@@ -112,7 +114,8 @@ cases:
     start_time: 0.0
     final_time: 0.04
     ncp: 500
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # the bipolar transistor switching instants shift with the tolerance at 100x rtol (1e-4); converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -173,7 +176,8 @@ cases:
     start_time: 0.0
     final_time: 0.002
     ncp: 500
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # strongly nonlinear Spice3 transistor stages: cl.v deviates at 100x rtol (1e-4) and converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -253,7 +257,8 @@ cases:
     start_time: 0.0
     final_time: 0.003
     ncp: 2500
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # opAmp.v_in is a microvolt-level differential input of the detailed op amp, resolved only at tight tolerance; converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -452,7 +457,8 @@ cases:
     start_time: 0.0
     final_time: 1200.0
     ncp: 5000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # the CCCV charger holds the cell SOC close to SOCmax; at 100x rtol (1e-4) the SOC overshoots and triggers the MSL assert 'Battery overcharged!', so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -468,7 +474,8 @@ cases:
     start_time: 0.0
     final_time: 1200.0
     ncp: 5000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # the CCCV charger holds the cell SOC close to SOCmax; at 100x rtol (1e-4) the SOC overshoots and triggers the MSL assert 'Battery overcharged!', so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -483,7 +490,8 @@ cases:
     start_time: 0.0
     final_time: 720.0
     ncp: 5000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-8 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-8
     # energy.y ends at +3.2e4 after swinging to -5.4e5, so its final value is a small residual of a large integral; the steady-state check of that residual passes only at the reference tolerance (1e-6)
     max_rtol: 1.0e-6
     modifiers: {}
@@ -560,7 +568,8 @@ cases:
     start_time: 0.0
     final_time: 0.32
     ncp: 3200
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # rotor-angle-dependent signals (Hall sensor, space phasors) accumulate an angle error during the fast speed ramp at 100x rtol (1e-4); converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -646,7 +655,8 @@ cases:
     start_time: 0.0
     final_time: 0.1
     ncp: 10000
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # 2 kHz PWM switching: the switching instants shift with the tolerance at 100x rtol (1e-4); converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
@@ -690,9 +700,11 @@ cases:
     start_time: 0.0
     final_time: 1.0
     ncp: 2000
-    rtol: 1.0e-6
-    # iAC.mean2.y is the mean of a current component that is nearly zero, so it is ill-conditioned; it passes only at the reference tolerance (1e-6)
-    max_rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-9 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-9
+    # iAC.mean2.y is the mean of a current component that is nearly zero, so it is ill-conditioned: a run at 1e-6 leaves an offset of
+    # up to 1e-3 of its range (Impact, Dymola and OpenModelica alike), so the check run is capped at 1e-7
+    max_rtol: 1.0e-7
     modifiers: {}
     variables:
       - time
@@ -1080,7 +1092,8 @@ cases:
     start_time: 0.0
     final_time: 0.002
     ncp: 500
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # strongly nonlinear Spice3 transistor stages: cl.v deviates at 100x rtol (1e-4) and converges at 1e-5, so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}

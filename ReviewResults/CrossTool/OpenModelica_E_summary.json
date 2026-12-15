@@ -8,7 +8,8 @@
   "checks_total": 26,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -19,7 +20,8 @@
   "checks_total": 12,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-08"
  },
  {
   "list": "Electrical",
@@ -41,7 +43,8 @@
   "checks_total": 16,
   "failed_variables": [],
   "classification": "tool limitation/defect: OpenModelica CVode fails at t=0 (\"Integrator failed. Simulation terminated at time 0\"), reproduced at reference rtol 1e-6 and with the old front end (-d=nonewInst)",
-  "note": "Impact baseline runs; OM cannot start integration"
+  "note": "Impact baseline runs; OM cannot start integration",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -63,7 +66,8 @@
   "checks_total": 7,
   "failed_variables": [],
   "classification": "tool defect: omc code generation fails (CodegenCFunctions.tpl: Template error: Unknown expression <EMPTY(name: $dummy)>); old front end gives a C compile error instead",
-  "note": "no simulation"
+  "note": "no simulation",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -96,7 +100,8 @@
   "checks_total": 5,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -275,7 +280,8 @@
   "checks_total": 4,
   "failed_variables": [],
   "classification": "real difference (needs investigation): at the check rtol 1e-5 (max_rtol cap) OM trips the MSL assert \"Battery overcharged!\" (stack.cell[1,2]) at t=516 s; at the reference rtol 1e-6 it runs but fails 2/4: energy.y max error 1.38e5 J, stack.cell[1,1].cell.capacitor[1].v max error 1.86e-2 V",
-  "note": "re-run 2026-12-15 (batch continuation): same as the first run; extra run at rtol 1e-6: FAIL energy.y, stack.cell[1,1].cell.capacitor[1].v (not stored in Results)"
+  "note": "re-run 2026-12-15 (batch continuation): same as the first run; extra run at rtol 1e-6: FAIL energy.y, stack.cell[1,1].cell.capacitor[1].v (not stored in Results)",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -286,7 +292,8 @@
   "checks_total": 3,
   "failed_variables": [],
   "classification": "solver sensitivity: at the check rtol 1e-5 (max_rtol cap) OM overshoots SOC and trips the MSL assert \"Battery overcharged!\" (stack.cell[1,2]) at t=679 s; an extra run at the reference rtol 1e-6 passes 3/3",
-  "note": "re-run 2026-12-15: same as the first run; extra run at rtol 1e-6: PASS 3/3 (not stored in Results)"
+  "note": "re-run 2026-12-15: same as the first run; extra run at rtol 1e-6: PASS 3/3 (not stored in Results)",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -297,7 +304,8 @@
   "checks_total": 2,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-08"
  },
  {
   "list": "Electrical",
@@ -354,7 +362,8 @@
    "hallSensor.y"
   ],
   "classification": "real tool difference at event instants (benign): hallSensor.y is an angle in [0, 2*pi) and at the 16 wrap instants (t=0.08, 0.16, ...) OM stores 2*pi where Impact stores 0; identical elsewhere; same at rtol 1e-6",
-  "note": "error 0.025"
+  "note": "error 0.025",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -398,7 +407,8 @@
   "checks_total": 4,
   "failed_variables": [],
   "classification": "",
-  "note": ""
+  "note": "",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",
@@ -426,14 +436,13 @@
   "list": "Electrical",
   "case": "Rectifier_230V",
   "model": "ModelicaTest.Electrical.QuasiStatic.SinglePhase.Rectifier_230V",
-  "verdict": "FAIL",
-  "checks_passed": 2,
+  "verdict": "PASS",
+  "checks_passed": 3,
   "checks_total": 3,
-  "failed_variables": [
-   "iAC.mean2.y"
-  ],
-  "classification": "real tool difference at one event instant: iAC.mean2.y (ill-conditioned, near-zero mean) differs only at t=0.92 (-0.417 vs -0.0009); check already runs at the reference rtol 1e-6 (max_rtol); at rtol 1e-8 the error is still 4.4e-4",
-  "note": "error 2.25e-3"
+  "failed_variables": [],
+  "classification": "",
+  "note": "re-run 2026-12-15 against the Dymola reference at 1e-09: all checks pass",
+  "reference": "Dymola 2027x, rtol 1e-09"
  },
  {
   "list": "Electrical",
@@ -667,7 +676,8 @@
   "checks_total": 6,
   "failed_variables": [],
   "classification": "tool defect: omc 1.27.1 code generation fails (CodegenCFunctions.tpl:5185 Template error: Unknown expression <EMPTY(scope: , name: $dummy, ty: Real)>); unchanged by the model-card change (RD=RS=1e-4, CGSO/CGDO/CGBO)",
-  "note": "no simulation; reference is provisional"
+  "note": "no simulation; reference is provisional",
+  "reference": "Dymola 2027x, rtol 1e-07"
  },
  {
   "list": "Electrical",

@@ -1,9 +1,9 @@
 {
  "run": {
-  "utc": "2026-12-15T15:21:48+00:00",
+  "utc": "2026-12-15T21:52:46+00:00",
   "rtol_factor": 100.0,
   "descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
-  "reference_descriptor": "openmodelica v1.27.1 (64-bit), MSL 4.2.0 dev, cvode",
+  "reference_descriptor": "dymola 2027x, 2026-10-28, MSL 4.1.0 (Dymola's own), Cvode",
   "cases": 6,
   "cases_this_run": 6,
   "failed_cases": 0,
@@ -26,11 +26,11 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0030084,
-    "simulation_time": 0.0002142,
+    "cpu_time": 0.0026202,
+    "simulation_time": 0.0002574,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.10702860000310466,
+    "wall_time": 0.0977710000006482,
     "samples": 628,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -66,7 +66,7 @@
      "sha256": "551c0ace89f4006c41bd31e38bcdfcc418c01f7bf5cc25b8a3881f23c8a13e40"
     },
     "run": {
-     "utc": "2026-12-15T15:21:48+00:00",
+     "utc": "2026-12-15T21:52:46+00:00",
      "modcheck": {
       "api": 1
      }
@@ -104,11 +104,11 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0081604,
-    "simulation_time": 0.0004979,
+    "cpu_time": 0.0033729,
+    "simulation_time": 7.62e-05,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.14416529994923621,
+    "wall_time": 0.08105189999332651,
     "samples": 1252,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -144,7 +144,7 @@
      "sha256": "a485a86c818ea854a1b45b7da3e3fce68a8262f39ae19fbd215f5c5da52b5fee"
     },
     "run": {
-     "utc": "2026-12-15T15:21:26+00:00",
+     "utc": "2026-12-15T21:52:29+00:00",
      "modcheck": {
       "api": 1
      }
@@ -177,11 +177,11 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.003733,
-    "simulation_time": 0.0002348,
+    "cpu_time": 0.004059,
+    "simulation_time": 0.0005094,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.08299419999821112,
+    "wall_time": 0.07645219995174557,
     "samples": 995,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -217,7 +217,7 @@
      "sha256": "4102df36b1dc27dcd4717a024463a90dcb53f53d92842d5e58c7147b251a0115"
     },
     "run": {
-     "utc": "2026-12-15T15:21:43+00:00",
+     "utc": "2026-12-15T21:52:42+00:00",
      "modcheck": {
       "api": 1
      }
@@ -252,11 +252,11 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0028757,
-    "simulation_time": 7.01e-05,
+    "cpu_time": 0.0045605,
+    "simulation_time": 7.7e-05,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.11105160001898184,
+    "wall_time": 0.10409239999717101,
     "samples": 819,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -292,7 +292,7 @@
      "sha256": "4539787b979d9a688c4426aa3ba3b82cac1d4d27cf8899af2fc6f2b97d699ace"
     },
     "run": {
-     "utc": "2026-12-15T15:21:31+00:00",
+     "utc": "2026-12-15T21:52:33+00:00",
      "modcheck": {
       "api": 1
      }
@@ -326,11 +326,10 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.0029526,
-    "simulation_time": 0.0003035,
+    "cpu_time": 0.0029297,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.09281350002856925,
+    "wall_time": 0.07802880002418533,
     "samples": 605,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -366,7 +365,7 @@
      "sha256": "45bd06e8b236e2e10c478b02b0ab1b4e45700582bb60ffd5e05260ec3d08bbfd"
     },
     "run": {
-     "utc": "2026-12-15T15:21:38+00:00",
+     "utc": "2026-12-15T21:52:38+00:00",
      "modcheck": {
       "api": 1
      }
@@ -402,11 +401,11 @@
     "jacobian_evaluations": 0,
     "error_test_failures": 0,
     "convergence_failures": 0,
-    "cpu_time": 0.004338,
-    "simulation_time": 4.25e-05,
+    "cpu_time": 0.003671,
+    "simulation_time": 1.93e-05,
     "kind": "dynamic",
     "solver": "cvode",
-    "wall_time": 0.09509810002055019,
+    "wall_time": 0.07155440002679825,
     "samples": 1268,
     "omc_version": "OpenModelica v1.27.1 (64-bit)",
     "msl_version": "4.2.0 dev",
@@ -442,7 +441,7 @@
      "sha256": "75e0a4e1947f2c4f27ecd85ccb7d23059d106fe3cc31b252dbfe9dcbe4e5c002"
     },
     "run": {
-     "utc": "2026-12-15T15:21:16+00:00",
+     "utc": "2026-12-15T21:52:21+00:00",
      "modcheck": {
       "api": 1
      }

@@ -183,7 +183,8 @@ cases:
     start_time: 0.0
     final_time: 1.5
     ncp: 750
-    rtol: 1.0e-6
+    # reference stored with Dymola 2027x at 1.0e-7 (2026-12-15), two decades below its check rtol
+    rtol: 1.0e-7
     # the RMS current Itr of the transient machine (simulated beside the quasi-static one) deviates by 1 % at 100x rtol (1e-4), so the check run is capped at 1e-5
     max_rtol: 1.0e-5
     modifiers: {}
