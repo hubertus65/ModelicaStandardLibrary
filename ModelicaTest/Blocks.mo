@@ -2744,7 +2744,7 @@ outputs <code>outOfRangeValue</code> = -10.
 
     Modelica.Blocks.Sources.Sine sine1(f=2)
       annotation (Placement(transformation(extent={{-90,30},{-70,50}})));
-    Modelica.Blocks.Sources.Ramp ramp1(height=0.4, duration=1, startTime=0.2)
+    Modelica.Blocks.Sources.Ramp ramp1(height=0.4, duration=1, offset=1e-3, startTime=0.2)
       annotation (Placement(transformation(extent={{-90,-30},{-70,-10}})));
     Modelica.Blocks.Nonlinear.FixedDelay fixedDelay1(delayTime=0.2)
       annotation (Placement(transformation(extent={{-30,30},{-10,50}})));
@@ -2759,9 +2759,10 @@ outputs <code>outOfRangeValue</code> = -10.
 <p>
 A 2 Hz sine is delayed by a constant 0.2 s
 (<a href=\"modelica://Modelica.Blocks.Nonlinear.FixedDelay\">FixedDelay</a>)
-and by a delay that ramps from 0 to 0.4 s
+and by a delay that ramps from 1 ms to 0.401 s
 (<a href=\"modelica://Modelica.Blocks.Nonlinear.VariableDelay\">VariableDelay</a>,
-<code>delayMax</code> = 0.5 s).
+<code>delayMax</code> = 0.5 s). The delay time starts at 1 ms, not 0: the Modelica
+Specification requires <code>delayTime</code> &gt; 0 (modelica/ModelicaSpecification#3874).
 </p>
 </html>"));
   end Delays;

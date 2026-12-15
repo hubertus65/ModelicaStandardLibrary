@@ -14,37 +14,39 @@
       "linear_solver_type": "DENSE",
       "atol": 1e-06,
       "rtol": 1e-06,
-      "cpu_time": 0.08812445298826788,
-      "steps": 753,
-      "rhs_evaluations": 765,
-      "jacobian_evaluations": 14,
+      "cpu_time": 0.07876817299984396,
+      "steps": 755,
+      "rhs_evaluations": 771,
+      "jacobian_evaluations": 15,
       "time_events": 2,
       "error_test_failures": 0,
       "convergence_failures": 0,
+      "state_events": 1,
       "kind": "dynamic"
     },
     "descriptor": "impact workspace 'msl-coverage'",
+    "tool": "impact",
     "units": {},
     "display_units": {},
     "format": "npz",
-    "bytes": 11548,
+    "bytes": 11729,
     "record": {
       "schema": 1,
-      "record_id": "d8965e76084a9917a41403897514a3907d5abdb4ecd76c59428e5282f1a2a322",
+      "record_id": "35ff0c293ebab552092cccc0f16f880466da34a01f845b80c613d90cca0ed6af",
       "executable": {
         "fmi_version": "2.0",
-        "generation_date": "2026-11-02T22:01:45",
+        "generation_date": "2026-12-15T16:01:17",
         "generation_tool": "Optimica Compiler Toolkit",
-        "guid": "f59adf6de743a57fc8866b4ddaeeab40",
-        "impact_fmu_id": "modelicatest_blocks_delays_20261102_220144_837a777",
-        "model_description_sha256": "f8092727d5274eafb8c4ea948dd39a98ddbfa3b0be4eb32e26d85cfe88c2834c"
+        "guid": "9f346ae9c574de22d6ef2db7377d4f8b",
+        "impact_fmu_id": "modelicatest_blocks_delays_20261215_160114_129136c",
+        "model_description_sha256": "56192513071bdda1e1f9faf38164b06da25d79c5e85d658567b371ac20c5e673"
       },
       "experiment": {
         "case_entry_sha256": "f27d570b6059e412cff25779df42f3a7455b5a0550eca91f15e082557654e841",
         "descriptor": "impact workspace 'msl-coverage'",
         "engine": "impact",
         "impact_case_id": "case_1",
-        "impact_experiment_id": "modelicatest_blocks_delays_20261102_220143_263be4b",
+        "impact_experiment_id": "modelicatest_blocks_delays_20261215_160114_98c23fc",
         "released": true,
         "rtol_factor": 1.0,
         "workspace": "msl-coverage",
@@ -54,24 +56,24 @@
         "class": "ModelicaTest.Blocks.Delays",
         "libraries": [
           {
-            "git_commit": "76aa9445b1bc6531b0fee14ba9b0e6a317798278",
-            "git_dirty": false,
+            "git_commit": "3bf62d5e0a813f4f738798ac788c80fe2af949a5",
+            "git_dirty": true,
             "name": "ModelicaTest",
             "version": "4.2.0 dev"
           }
         ]
       },
       "result": {
-        "bytes": 11548,
+        "bytes": 11729,
         "file": "Delays.npz",
         "format": "npz",
-        "sha256": "14f7503e2d776e1acec0ba4ee11cb9567819fbef0889574a6d12f7d3040e8918"
+        "sha256": "b055e2ca999d56ac55514879c7a2363122ed16110554ddf4761686a426f0a7c4"
       },
       "run": {
-        "utc": "2026-11-02T22:01:48+00:00",
+        "utc": "2026-12-15T16:01:20+00:00",
         "modcheck": {
           "api": 1,
-          "commit": "2c0b181dcdd00e86cc2197cfeac596f13aa7815a",
+          "commit": "b09b9d3f9e74bf379e83d49456af16bc45f97c9b",
           "dirty": false
         }
       }
